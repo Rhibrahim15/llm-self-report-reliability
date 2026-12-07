@@ -234,13 +234,13 @@ Any changes after this point will be logged with date, rationale, and whether th
 
 ## 16. Current status and next decisions
 
-**Current status:** Draft protocol; no pilot or main-study results are claimed.
+**Current status:** Version 0.2 draft aligned with the Statistical Analysis Plan. No pilot or confirmatory results are claimed. The protocol and SAP are not preregistered.
 
 **Next tasks:**
-1. Complete the literature review.
-2. Define the target self-report domain and scenario set.
-3. Select candidate models based on documented criteria and hardware feasibility.
-4. Develop and pilot matched prompt templates.
-5. Finalise annotation categories and analysis estimands.
-6. Conduct pilot testing and revise the protocol.
-7. Freeze and preregister the confirmatory protocol before main data collection.
+1. Finalise the target self-report domain and scenario-sampling strategy.
+2. Select and document exact model versions and inference configurations.
+3. Build matched prompt framings and standardised context scripts.
+4. Finalise and pilot the annotation codebook.
+5. Run a feasibility pilot and simulation-based sample-size/precision assessment.
+6. Freeze the complete protocol, prompt materials, codebook, exclusions, and SAP.
+7. Preregister before confirmatory data collection.
