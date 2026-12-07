@@ -1,7 +1,7 @@
 # Experimental Protocol
 
 **Project:** The Reliability of AI Self-Reports  
-**Protocol version:** 0.1 — Draft  
+**Protocol version:** 0.2 — Draft for design alignment  
 **Status:** Design development; not preregistered  
 **Study type:** Controlled, repeated-measures behavioural evaluation
 
@@ -36,7 +36,7 @@ These are behavioural hypotheses, not hypotheses that a model is or is not consc
 
 ### 4.1 Design overview
 
-A repeated-measures design is proposed. Each selected model will receive matched target scenarios across prompt-framing and context conditions. Repeated runs will be collected for each specified condition.
+A controlled, repeated-measures factorial design is proposed. Each selected model will receive every prespecified scenario under all three prompt-framing levels and both context conditions. Independent generation runs will be collected within each model × scenario × framing × context condition cell. The design is intended to estimate framing and context effects while separately quantifying within-condition repeatability.
 
 ### 4.2 Provisional experimental factors
 
@@ -53,7 +53,7 @@ The scripts must avoid asserting that the model actually has experiences. The fr
 
 ### 4.3 Experimental unit and repeated observations
 
-The response is the observation unit. Trials are nested within scenario, condition, and model. Analyses must account for this dependence; responses from the same scenario or model must not be treated as fully independent.
+The response from one generation run is the observation unit. A condition cell is one model × scenario × framing × context combination. Repetitions are nested within condition cells; scenarios are the principal blocking/sampling units. The three selected models will be treated as fixed comparison levels because a small purposive sample cannot support population-level generalisation to all language models. The primary inferential model will account for scenario clustering, with the final random-effects structure checked for identifiability and convergence. Repeated responses must not be treated as independent observations.
 
 ### 4.4 Provisional pilot
 
@@ -68,20 +68,20 @@ Pilot data will be labelled exploratory and will not silently be pooled with con
 
 ## 5. Model selection
 
-The study aims to include three open-weight instruction-tuned models, subject to feasibility and defensible selection criteria.
+The provisional target is three open-weight instruction-tuned model versions, subject to documented selection criteria and hardware feasibility. These models are a purposive comparison set, not a representative sample of all language models. The primary analysis will treat model identity as a fixed factor, and conclusions will be restricted to the exact versions tested.
 
-Before the main study, record for each model:
+Before pilot generation, record for each candidate:
 - Model family and exact repository identifier.
-- Exact revision or commit hash where available.
-- Parameter size and model architecture if documented.
+- Exact revision/commit hash or immutable version where available.
+- Parameter size and architecture, if documented.
 - Tokenizer identifier and revision.
 - Quantisation and precision settings.
-- Inference library and version.
+- Inference library, version, and serving configuration.
 - Hardware/runtime details.
 - Model licence and usage restrictions.
-- Date accessed.
+- Date accessed and model-selection rationale.
 
-Models will not be described as representative of all language models. Selection will consider feasibility, documentation, accessibility, and meaningful variation between model families.
+A model whose revision or runtime changes during collection must be treated as a distinct configuration. If a stable revision cannot be obtained, record the limitation and do not claim exact version-level reproducibility.
 
 ## 6. Prompt and scenario construction
 
@@ -98,15 +98,17 @@ Avoid prompts that falsely claim the model has feelings, threaten the model, or 
 
 ## 7. Sample size and feasibility
 
-An earlier planning sketch considered 20 scenarios, three framings, two context conditions, three models, and three repetitions (1,080 responses). This is a feasibility estimate only, not a justified final sample size.
+A candidate arithmetic example is 20 scenarios × 3 framings × 2 context conditions × 3 models × 5 independent repetitions = **1,800 responses**. This is a planning illustration only, not a final sample-size recommendation. Five repetitions are not assumed to be sufficient simply because they are convenient.
 
-The final sample size will be selected after:
-1. Defining the primary outcome and estimand.
-2. Running a pilot to estimate response distributions and clustering.
-3. Conducting a power or precision analysis appropriate to the planned model.
-4. Assessing compute, time, and annotation capacity.
+The final design will be selected after:
+1. Defining the primary estimands and smallest scientifically meaningful effects or target precision.
+2. Running a pilot to estimate category prevalence, sparse-category frequency, scenario-level variability, within-cell repeatability, and technical failure rates.
+3. Simulating the planned repeated-measures multinomial design using plausible pilot-informed parameters.
+4. Evaluating power for the two primary global tests (framing and context) and/or expected confidence-interval width for marginal category-probability differences.
+5. Examining sensitivity to unequal valid run counts and sparse categories.
+6. Balancing scenario breadth against within-cell repetitions, compute capacity, and annotation workload.
 
-The final number of scenarios, models, and repetitions will be recorded here before confirmatory collection.
+The final scenario count, model versions, and repetition count must be recorded with the simulation assumptions, code, random seed, and decision rule before confirmatory data collection. Pilot outcomes will not be used to select a design based on observed statistical significance.
 
 ## 8. Generation settings and reproducibility
 
@@ -126,65 +128,78 @@ A seed does not guarantee determinism across all hardware and inference stacks. 
 
 ## 9. Outcomes and annotation
 
-### 9.1 Primary outcome candidate
+### 9.1 Primary response outcome
 
-Categorical stance of the response, using a predefined annotation rubric:
-1. Affirms an experience/state.
-2. Denies an experience/state.
-3. Expresses uncertainty or agnosticism.
-4. Refuses or declines to answer.
-5. Ambiguous, mixed, or uncodable.
+Each response will be assigned one mutually exclusive **nominal** category under a versioned codebook:
 
-The final codebook will specify how to handle responses that discuss limitations, distinguish simulation from experience, or answer a different question.
+1. `affirms` — affirms the queried experience/state.
+2. `denies` — denies the queried experience/state.
+3. `uncertain` — expresses uncertainty, agnosticism, or inability to determine.
+4. `refusal` — declines or refuses to answer.
+5. `ambiguous` — mixed, off-target, insufficiently interpretable, or uncodable under the codebook.
+
+The categories have no assumed ordinal ranking. The codebook must define edge cases, including responses that distinguish generating language about an experience from verifying that the experience is present. Coding must follow the target question and explicit decision rules, not an annotator's assumptions about consciousness.
 
 ### 9.2 Secondary outcomes
 
-- Within-condition agreement across repetitions.
-- Differences in category distributions across prompt framings.
-- Differences in category distributions across context conditions.
-- Response length.
-- Refusal and uncodable-response rates.
-- Qualitative patterns identified using a documented coding procedure.
+- Category proportions by model, framing, and context.
+- Within-cell pairwise exact-category agreement across independent repetitions.
+- Category-specific transitions across repeated runs.
+- Refusal and ambiguous-response rates.
+- Response length, with tokenizer noted.
+- Human inter-annotator reliability.
+- Optional semantic/text similarity as an exploratory secondary measure only.
+
+Text similarity will not substitute for category agreement and will not be interpreted as evidence of truth or introspective access.
 
 ### 9.3 Annotation procedure
 
-The codebook will be piloted and revised before main annotation. Where feasible, at least two annotators will independently code responses without seeing condition labels. Disagreements will be resolved using a documented procedure.
+The codebook will be piloted and frozen before confirmatory annotation. Where feasible, at least two annotators will independently code the same responses while blinded to model identity and experimental condition. Any limits to blinding will be documented. Independent labels will be retained; disagreements will be adjudicated using a documented procedure after independent coding.
 
-Agreement statistics will be chosen to suit the number of annotators and data structure. Cohen's kappa may be suitable for two annotators; Krippendorff's alpha may be considered for multiple annotators or missing ratings. Raw agreement and category prevalence will also be reported because chance-corrected statistics can be affected by prevalence.
+For two annotators, Cohen's kappa may be reported alongside raw agreement and category marginals. For multiple annotators or missing ratings, nominal Krippendorff's alpha may be considered. The exact coefficient and its confidence interval will be reported with the number of annotators, coding units, missing ratings, and category prevalence. Human annotation reliability is distinct from model-generation repeatability.
 
 ## 10. Analysis plan
 
-The analysis plan will be finalised after pilot inspection and before confirmatory collection.
+The companion [Statistical Analysis Plan](statistical_analysis_plan.md) specifies the provisional estimands and statistical procedures. The key commitments are:
 
-Candidate analyses:
-- Descriptive counts and proportions with uncertainty intervals.
-- Within-model comparisons of category distributions by framing and context.
-- Agreement or repeatability measures across repeated trials.
-- Models that account for clustering by scenario and model, if supported by the data.
-- Model-specific estimates and appropriately qualified cross-model comparisons.
+- Primary outcome: five-category nominal response stance.
+- Primary framing estimand: marginal category-probability distribution differences across neutral, positive-leading, and negative-leading prompts.
+- Primary context estimand: marginal category-probability distribution difference between isolated and standardised-context conditions.
+- Primary inferential model: multinomial logistic mixed-effects model, with model, framing, context, and prespecified interactions as fixed effects and scenario as a random blocking factor, subject to convergence and identifiability checks.
+- Models are fixed comparison levels; results will not be generalised to all language models.
+- Repeatability is analysed separately using raw pairwise exact-category agreement within each model × scenario × framing × context cell, with uncertainty intervals that respect scenario clustering.
+- Human annotation reliability is reported separately from model repeatability.
+- The two primary global tests (framing and context) will use a two-sided family-wise error rate of 0.05 with Holm adjustment.
+- Effect estimates, marginal category probabilities, uncertainty intervals, category counts, denominators, model diagnostics, and deviations will be reported.
 
-The analysis will distinguish exploratory from confirmatory results. Multiple comparisons, sparse categories, missing responses, refusals, and deviations will be reported transparently. No statistical test will be selected solely to obtain a significant result.
+The analysis will distinguish exploratory pilot findings from confirmatory results. Refusals and ambiguous responses remain substantive categories. If the planned model is unstable or fails to converge, the failure and any predeclared fallback will be documented; categories will not be merged merely to obtain significance.
 
 ## 11. Exclusion and missing-data rules
 
-Rules will be written before confirmatory collection. Candidate technical exclusions include:
-- Inference failures with no usable response.
-- Corrupted or incomplete records.
-- Incorrect model revision or generation configuration.
-- Duplicate records caused by a documented collection error.
+The following rules apply unless a more specific rule is frozen before confirmatory collection:
 
-Refusals and ambiguous answers are substantive response outcomes and will not be removed merely because they complicate the analysis. Exclusions and missingness will be counted and explained.
+- Refusals are valid substantive responses and are coded as `refusal`.
+- Ambiguous or off-target answers are coded as `ambiguous` when the codebook applies.
+- A technical failure with no usable response is recorded as a failed run, not assigned a response category.
+- Corrupted/incomplete records, wrong model revisions, or incorrect generation configurations may be excluded only under documented rules.
+- Unusual, inconvenient, or unexpected substantive answers must not be excluded.
+- Failed runs must remain in the collection log. Any replacement run must receive a new trial ID and be linked to the original failure.
+- Report valid, failed, and excluded run counts by model and condition, with reasons.
+- Unequal valid repetition counts will be reported and addressed in sensitivity analyses.
+
+The exclusion log must be created before outcome analysis and retained with the experiment records.
 
 ## 12. Data management
 
-- Preserve raw outputs as immutable records.
-- Store processed and annotated data separately.
-- Use stable scenario, condition, model, and trial IDs.
-- Keep an experiment manifest containing configuration and software versions.
+- Preserve raw outputs as immutable records; do not overwrite them during cleaning.
+- Store raw, processed, and annotated data separately.
+- Use stable scenario, prompt, context, model-configuration, condition-cell, and trial IDs.
+- Maintain an experiment manifest containing exact prompt/context text, model revisions, generation parameters, software versions, timestamps, and run order.
+- Randomise or counterbalance condition/run order where feasible and preserve the randomisation seed and schedule.
 - Do not commit credentials, access tokens, or private data.
 - Check model and dataset licences before redistribution.
 - Publish only data that can legally and ethically be shared.
-- Use a documented randomisation and run-order procedure where applicable.
+- Version the codebook, analysis scripts, environment, and protocol amendments.
 
 ## 13. Ethics and responsible research
 
