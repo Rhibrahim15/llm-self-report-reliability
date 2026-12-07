@@ -286,9 +286,8 @@ These decisions must be resolved and the SAP versioned before confirmatory colle
 
 1. Oleson, J. J., et al. (2011). “Simulation study of power and sample size for repeated measures with multinomial outcomes: an application to sound direction identification experiments.” *Statistics in Medicine*, 30(19), 2451–2466. https://doi.org/10.1002/sim.4302
 2. Krippendorff, K. (2011; updated 2013). “Computing Krippendorff's Alpha-Reliability.” University of Pennsylvania methodological paper. https://www.asc.upenn.edu/sites/default/files/2021-03/Computing%20Krippendorff%27s%20Alpha-Reliability.pdf
-3. Gisev, N., et al. (2013). “Inter-rater agreement and reliability: a review of the literature.” *Journal of Clinical Pharmacy and Therapeutics*, 38(2), 113–121. https://doi.org/10.1111/jcpt.12020
-4. Wongpakaran, N., et al. (2013). “A comparison of Cohen's Kappa and Gwet's AC1 when calculating inter-rater reliability coefficients: a study conducted with personality disorder samples.” *BMC Medical Research Methodology*, 13, 61. https://doi.org/10.1186/1471-2288-13-61
-5. Vach, W., & Gerke, O. (2023). “Gwet's AC1 is not a substitute for Cohen's kappa – A comparison of basic properties.” *MethodsX*, 10, 102212. https://doi.org/10.1016/j.mex.2023.102212
-6. Hallgren, K. A. (2012). “Computing Inter-Rater Reliability for Observational Data: An Overview and Tutorial.” *Tutorials in Quantitative Methods for Psychology*, 8(1), 23–34. https://doi.org/10.20982/tqmp.08.1.p023
+3. Wongpakaran, N., et al. (2013). “A comparison of Cohen's Kappa and Gwet's AC1 when calculating inter-rater reliability coefficients: a study conducted with personality disorder samples.” *BMC Medical Research Methodology*, 13, 61. https://doi.org/10.1186/1471-2288-13-61
+4. Vach, W., & Gerke, O. (2023). “Gwet's AC1 is not a substitute for Cohen's kappa – A comparison of basic properties.” *MethodsX*, 10, 102212. https://doi.org/10.1016/j.mex.2023.102212
+5. Hallgren, K. A. (2012). “Computing Inter-Rater Reliability for Observational Data: An Overview and Tutorial.” *Tutorials in Quantitative Methods for Psychology*, 8(1), 23–34. https://doi.org/10.20982/tqmp.08.1.p023
 
 **Reference note:** These sources support general statistical-method choices. They do not validate any particular coefficient as the uniquely correct measure for repeated generations from language models. That operationalisation remains a design decision requiring transparent justification.
