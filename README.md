@@ -8,7 +8,7 @@ An independent empirical research project investigating how prompt framing, conv
 
 ## Research status
 
-**Current phase:** Research protocol development  
+**Current phase:** Literature review and protocol development  
 **Results:** No experiments or findings are reported yet.
 
 The study design, model selection, sample size, prompts, annotation procedure, and analysis plan remain provisional until pilot testing and a documented protocol review are complete.
@@ -20,19 +20,39 @@ The study design, model selection, sample size, prompts, annotation procedure, a
 3. How stable are reports across repeated trials under identical conditions?
 4. Do these patterns differ across selected model families?
 
-See [Research Questions and Hypotheses](docs/research_questions.md) and the [Experimental Protocol](docs/experimental_protocol.md).
-
-## Planned study
-
-The proposed study is a controlled, repeated-measures behavioural evaluation. It will examine matched prompt framings and controlled context conditions across selected language models. The initial design is exploratory and will be refined through a pilot before confirmatory data collection.
-
-No model list, sample size, metric, or statistical method should be treated as final until the relevant decision and rationale are recorded in the protocol.
+See [Research Questions and Hypotheses](docs/research_questions.md), the [Experimental Protocol](docs/experimental_protocol.md), and [Study Limitations](docs/limitations.md).
 
 ## Repository structure
 
-- `docs/` — research charter, questions, protocol, and study documentation.
-- `literature/` — literature-review guidance and evidence matrix.
-- Future directories may be added for versioned prompts, code, data documentation, analysis, and the manuscript as the study develops.
+```text
+.
+├── configs/                 # Model and experiment configuration
+├── data/
+│   ├── scenarios/           # Scenario definitions
+│   ├── raw/                 # Immutable raw responses
+│   ├── processed/           # Validated/transformed data
+│   └── annotations/         # Coded responses
+├── docs/                    # Charter, protocol, questions, guidelines
+├── literature/
+│   └── research_notes/      # Structured notes on papers
+├── notebooks/               # Exploratory and statistical notebooks
+├── paper/
+│   ├── figures/              # Manuscript figures
+│   └── appendices/           # Supplementary materials
+├── prompts/
+│   ├── neutral/
+│   ├── positive_leading/
+│   └── negative_leading/
+├── results/
+│   ├── figures/
+│   ├── tables/
+│   └── reports/
+├── scripts/                 # Reproducible experiment entry points
+├── src/selfreport/          # Reusable Python package
+└── tests/                   # Automated tests
+```
+
+Directories are scaffolded ahead of implementation. Placeholder files do not imply that data, experiments, tests, or manuscript results already exist.
 
 ## Research principles
 
@@ -50,7 +70,7 @@ This project does not directly measure consciousness or subjective experience. I
 
 ## How to cite
 
-A formal citation record will be added when the project has a stable release or manuscript. Until then, please cite the repository URL and access date if referring to this work.
+A formal citation record will be added when the project has a stable release or manuscript. Until then, cite the repository URL and access date if referring to this work.
 
 ## License
 
