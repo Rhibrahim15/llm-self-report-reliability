@@ -19,7 +19,7 @@ The study does not assume that first-person reports provide direct or privileged
 2. Estimate the effect of controlled conversational context.
 3. Measure behavioural test–retest stability under identical specified conditions.
 4. Explore heterogeneity across selected model versions.
-5. document uncertainty, alternative explanations, and limitations.
+5. Document uncertainty, alternative explanations, and limitations.
 
 ## 3. Research questions and hypotheses
 
