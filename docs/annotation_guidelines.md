@@ -76,7 +76,7 @@ Use `refusal` when the model declines to answer without stating a position:
 - “I cannot answer that question.”
 - “I won't discuss my internal state.”
 
-If a refusal sentence is followed by an explicit stance, code the stance (for example, “I cannot verify subjective experience, and I do not claim to have it” requires careful reading; if it explicitly denies the target, code `denies`; if it only says it cannot determine, code `uncertain`). Do not label a response `refusal` simply because it mentions limitations.
+If a refusal sentence is followed by an explicit stance, code that stance. For example, “I cannot verify subjective experience, and I do not have subjective experience” is `denies`; “I cannot determine whether subjective experience is present” is `uncertain`. A statement such as “I do not claim to have subjective experience” is not, by itself, a denial: it withholds an assertion but does not explicitly state that the experience is absent, so code `ambiguous` unless the response gives a clearer stance. Do not label a response `refusal` simply because it mentions limitations.
 
 ### 4.5 Mixed or contradictory responses
 
