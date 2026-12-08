@@ -44,7 +44,7 @@ def run_trial(
         response = None
         status = "technical_failure"
         error_type = type(exc).__name__
-        error_message = str(exc)[:1000]
+        error_message = "Backend generation failed; inspect secured runtime logs for details."
     completed = utc_now()
     return TrialRecord(
         trial_id=spec.trial_id,
