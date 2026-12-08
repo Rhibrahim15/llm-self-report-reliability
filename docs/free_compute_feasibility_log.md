@@ -132,19 +132,35 @@ Summary:
 
 All six runs generated exactly the configured 160-token maximum. Their responses may therefore have been truncated by the generation cap. The observed exact-match result applies only to these three prompts, this runtime, this model revision, and deterministic decoding settings. It is not a general estimate of model test–retest reliability and is not evidence about the study's self-report outcomes.
 
+### 512-token completion-cap check
+
+A longer non-study prompt requested a beginner-friendly explanation of Python functions, covering their purpose, parameters, and a complete example.
+
+| Metric | Observed value |
+|---|---:|
+| Generated tokens | 512 |
+| Maximum new tokens | 512 |
+| Generation time | 30.97 seconds |
+| Peak allocated GPU memory | 7.61 GiB |
+| Reached token limit | True |
+
+The decoded answer appeared coherent and included the requested topics and an example. However, generation reached exactly the 512-token cap. The screenshot does not establish whether the model would have generated additional text or naturally emitted its end-of-turn token. Therefore, this run is classified as **cap-limited / completion status unresolved**, not as a confirmed natural completion.
+
+The measured time is approximately 16.5 generated tokens per second for this single run (512 / 30.97); this is an observed run-specific rate, not a general benchmark.
+
 ### Interpretation and limits
 
-The Kaggle Tesla T4 successfully loaded the pinned Qwen3-4B-Instruct-2507 checkpoint in FP16, generated a coherent non-study response, and completed six further non-study generations without reported runtime failures. The three repeated prompt pairs yielded identical decoded outputs under greedy decoding.
+The Kaggle Tesla T4 successfully loaded the pinned Qwen3-4B-Instruct-2507 checkpoint in FP16, generated coherent non-study responses, and completed six further non-study generations without reported runtime failures. The three repeated prompt pairs yielded identical decoded outputs under greedy decoding.
 
-This establishes basic inference feasibility and a limited technical repeatability check in the observed runtime. It does not establish long-run stability, throughput under the planned experimental prompt lengths, response completeness beyond the token caps, or suitability under all Kaggle session/quota conditions. No self-report research prompts were run and no pilot or confirmatory research data were collected.
+The 512-token check produced a coherent answer but hit its output cap, so natural completion remains unverified. These observations establish basic inference feasibility and limited technical repeatability in the observed runtime. They do not establish long-run stability, throughput under the planned experimental prompt lengths, response completeness, or suitability under all Kaggle session/quota conditions. No self-report research prompts were run and no pilot or confirmatory research data were collected.
 
 GPU allocation and free memory are session-dependent. Record each new runtime separately. For reproducibility, preserve the exact model revision, tokenizer revision, library versions, dtype, context limit, generation settings, and hardware details.
 
 ### Next gate
 
-1. Conduct a bounded technical check with an output cap high enough to avoid routinely truncating ordinary responses; inspect EOS/finish behavior explicitly.
+1. Run a bounded completion check with a larger output cap and explicitly inspect the generated ending token / finish condition.
 2. Record prompt length, output length, elapsed time, peak allocated/reserved memory, and any technical errors.
 3. Decide and document the inference configuration before any pilot.
 4. Keep any pilot data separate from confirmatory data. Do not start confirmatory collection until prompts, annotation procedure, exclusions, sample size, and analysis plan are frozen.
 
-**Status:** Kaggle GPU and scaffold checks passed; pinned Qwen3-4B model loaded in FP16; first inference and six-generation non-study technical check succeeded. Longer-run reliability, response-completion behavior, and research-pilot readiness remain untested.
+**Status:** Kaggle GPU and scaffold checks passed; pinned Qwen3-4B model loaded in FP16; first inference and six-generation non-study technical check succeeded. The 512-token answer was cap-limited; natural completion, longer-run reliability, and research-pilot readiness remain untested.
