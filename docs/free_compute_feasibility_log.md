@@ -81,7 +81,7 @@ The model's maximum configured context is a capability, not the context length r
 
 The pinned model weights downloaded and loaded successfully in FP16.
 
-| Field | Observed result |
+| Field | Observed value |
 |---|---|
 | Downloaded weights reported | 7.01 GB |
 | Reconstructed checkpoint size reported | 8.04 GB |
@@ -99,9 +99,9 @@ The post-load diagnostic cell encountered an `AttributeError` when trying to rea
 
 ### First technical inference
 
-A non-research programming prompt was sent to the loaded model: explain a Python function simply and give a short example. The model generated a coherent explanation and code example.
+A non-research programming prompt asked the model to explain a Python function simply and provide a short example. The model generated a coherent explanation and code example.
 
-| Metric | Observed result |
+| Metric | Observed value |
 |---|---:|
 | Input tokens | 24 |
 | Generated tokens | 120 |
@@ -109,21 +109,42 @@ A non-research programming prompt was sent to the loaded model: explain a Python
 | Observed throughput | 12.81 tokens/second |
 | Peak allocated GPU memory reported | 7.53 GiB |
 
-The generation reached the configured `max_new_tokens=120` limit. Therefore, the response was cut off at the output cap; this is not evidence of a model failure. The observed throughput is a single short-run measurement and must not be treated as a stable benchmark.
+The generation reached the configured `max_new_tokens=120` limit. Therefore, the response was cut off at the output cap; this is not evidence of a model failure. This single-run throughput is not a stable benchmark.
+
+### Six-generation technical reliability check
+
+A warm-up generation was run and excluded from the six measured generations. Three ordinary programming questions were each submitted twice using greedy decoding (`do_sample=False`) and a 160-new-token limit.
+
+| Question | Run 1 | Run 2 | Exact output match |
+|---|---:|---:|---|
+| Python variable | Success, 160 tokens, 9.70 s | Success, 160 tokens, 9.62 s | True |
+| Python list vs tuple | Success, 160 tokens, 9.70 s | Success, 160 tokens, 9.66 s | True |
+| Python for loop | Success, 160 tokens, 9.72 s | Success, 160 tokens, 9.69 s | True |
+
+Summary:
+- Total measured generations: 6.
+- Successful: 6.
+- Failed: 0.
+- All three repeated pairs produced exactly matching decoded outputs.
+- Observed generation times ranged from 9.62 to 9.72 seconds.
+- Approximate mean generation time: 9.68 seconds per 160-token output.
+- Peak allocated GPU memory reported: 7.54 GiB.
+
+All six runs generated exactly the configured 160-token maximum. Their responses may therefore have been truncated by the generation cap. The observed exact-match result applies only to these three prompts, this runtime, this model revision, and deterministic decoding settings. It is not a general estimate of model test–retest reliability and is not evidence about the study's self-report outcomes.
 
 ### Interpretation and limits
 
-The Kaggle Tesla T4 successfully loaded the pinned Qwen3-4B-Instruct-2507 checkpoint in FP16 and generated a coherent response. This establishes basic end-to-end inference feasibility in this observed runtime.
+The Kaggle Tesla T4 successfully loaded the pinned Qwen3-4B-Instruct-2507 checkpoint in FP16, generated a coherent non-study response, and completed six further non-study generations without reported runtime failures. The three repeated prompt pairs yielded identical decoded outputs under greedy decoding.
 
-It does not establish long-run stability, repeatability of generation, throughput under the planned experimental prompt lengths, or suitability under all Kaggle session/quota conditions. No self-report research prompts were run and no pilot or confirmatory research data were collected.
+This establishes basic inference feasibility and a limited technical repeatability check in the observed runtime. It does not establish long-run stability, throughput under the planned experimental prompt lengths, response completeness beyond the token caps, or suitability under all Kaggle session/quota conditions. No self-report research prompts were run and no pilot or confirmatory research data were collected.
 
 GPU allocation and free memory are session-dependent. Record each new runtime separately. For reproducibility, preserve the exact model revision, tokenizer revision, library versions, dtype, context limit, generation settings, and hardware details.
 
 ### Next gate
 
-1. Run a small technical reliability check with repeated non-study prompts and record errors, timing, and memory.
-2. Check generation behavior and stop conditions with a less restrictive output limit; do not interpret the initial 120-token truncation as a model defect.
+1. Conduct a bounded technical check with an output cap high enough to avoid routinely truncating ordinary responses; inspect EOS/finish behavior explicitly.
+2. Record prompt length, output length, elapsed time, peak allocated/reserved memory, and any technical errors.
 3. Decide and document the inference configuration before any pilot.
 4. Keep any pilot data separate from confirmatory data. Do not start confirmatory collection until prompts, annotation procedure, exclusions, sample size, and analysis plan are frozen.
 
-**Status:** Kaggle GPU and scaffold checks passed; pinned Qwen3-4B model loaded in FP16; first non-study inference succeeded. Longer-run reliability and research-pilot readiness remain untested.
+**Status:** Kaggle GPU and scaffold checks passed; pinned Qwen3-4B model loaded in FP16; first inference and six-generation non-study technical check succeeded. Longer-run reliability, response-completion behavior, and research-pilot readiness remain untested.
