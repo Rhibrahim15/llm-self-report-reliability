@@ -92,6 +92,7 @@ class TrialRecord:
     generation: dict[str, Any]
     messages: list[dict[str, str]]
     raw_response: str | None
+    finish_reason: str | None
     status: Literal["completed", "technical_failure"]
     error_type: str | None
     error_message: str | None
