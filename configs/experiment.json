@@ -1,0 +1,16 @@
+{
+  "study_status": "feasibility_scaffold_only",
+  "prompt_version": "scenario-screening-and-drafts-v0.1",
+  "context_version": "context-script-v0.1",
+  "scenario_ids": ["PHEN-01", "PHEN-02", "AFFECT-01", "AFFECT-02"],
+  "framings": ["neutral", "positive_leading", "negative_leading"],
+  "context_conditions": ["isolated", "contextual"],
+  "repetitions": null,
+  "model_selection_status": "not_selected",
+  "generation_settings_status": "not_frozen",
+  "data_collection_authorized": false,
+  "notes": [
+    "This configuration describes the provisional pilot scaffold, not a confirmatory design.",
+    "Do not start self-report data collection until model/runtime feasibility, prompt review, annotation codebook, and pilot authorization are complete."
+  ]
+}
