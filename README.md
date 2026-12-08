@@ -11,7 +11,7 @@ An independent empirical research project investigating how prompt framing, conv
 **Current phase:** Protocol development and software feasibility scaffold  
 **Results:** No experiments or findings are reported yet.
 
-The study design, model selection, sample size, prompts, annotation procedure, and analysis plan remain provisional until pilot testing and a documented protocol review are complete.
+The pilot uses one pinned Qwen3-4B-Instruct-2507 configuration and 72 planned generations (4 candidate scenarios × 3 framings × 2 contexts × 3 repetitions). This is exploratory only. Confirmatory model selection, sample size, prompts, annotation procedure, and analysis plan remain provisional pending pilot review and documented protocol freeze.
 
 ## Research questions
 
