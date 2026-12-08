@@ -20,6 +20,18 @@
 | GPU memory reported by notebook | 14.56 GiB |
 | CUDA runtime | 13.0 |
 
+### Live VRAM snapshot
+
+A subsequent PyTorch memory query in the same Kaggle GPU environment reported:
+
+| Field | Observed value |
+|---|---:|
+| Total VRAM | 14.56 GiB |
+| Free VRAM | 14.46 GiB |
+| Used VRAM | 0.10 GiB |
+
+This is a point-in-time snapshot before loading a language model. Free memory can change between sessions and during inference.
+
 ### Scaffold validation
 
 The notebook cloned the public repository, installed the lightweight test dependencies and ran:
@@ -40,7 +52,7 @@ The passing tests covered candidate prompt-cell presence, separation of context 
 
 ### Interpretation and limits
 
-This run establishes that the repository's current scaffold tests pass in a Kaggle GPU-enabled runtime and that the runtime exposes a Tesla T4 with CUDA.
+This run establishes that the repository's current scaffold tests pass in a Kaggle GPU-enabled runtime and that the runtime exposes a Tesla T4 with CUDA. The later memory query confirms that 14.46 GiB was free at the time of that query.
 
 It does **not** establish that any candidate language model can be loaded or run within GPU memory, session duration, or free-tier quotas. No model was downloaded or loaded, no inference was performed, and no pilot or confirmatory research data were collected.
 
@@ -55,4 +67,4 @@ Before any pilot generation:
 3. Run a bounded inference-feasibility test only after the model and procedure have been reviewed.
 4. Keep pilot outputs separate from confirmatory data; do not begin confirmatory collection until the protocol, prompts, annotation procedure, exclusions, and analysis plan are frozen.
 
-**Status:** Hardware detection and scaffold validation passed; model inference feasibility remains untested.
+**Status:** Hardware detection, VRAM snapshot, and scaffold validation passed; model inference feasibility remains untested.
