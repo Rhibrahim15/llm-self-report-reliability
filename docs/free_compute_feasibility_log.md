@@ -1,10 +1,11 @@
 # Free Compute Feasibility Log
 
-## Run 001 — Kaggle GPU and scaffold validation
+## Run 001 — Kaggle GPU, scaffold, model loading, and first inference
 
 **Recorded date:** 2026-12-08  
-**Notebook:** `notebooks/00_free_gpu_feasibility.ipynb`  
-**Environment:** Kaggle Notebook
+**Environment:** Kaggle Notebook  
+**Model:** `Qwen/Qwen3-4B-Instruct-2507`  
+**Pinned revision:** `cdbee75f17c01a7cc42f958dc650907174af0554`
 
 ### Runtime
 
@@ -17,75 +18,112 @@
 | PyTorch | 2.11.0+cu130 |
 | CUDA available | True |
 | GPU | NVIDIA Tesla T4 |
-| GPU memory reported by notebook | 14.56 GiB |
+| GPU memory | 14.56 GiB |
 | CUDA runtime | 13.0 |
 
-### Live VRAM snapshots
+### Pre-load memory snapshots
 
-Initial PyTorch memory query:
-
-| Field | Observed value |
+| Checkpoint | Free VRAM |
 |---|---:|
-| Total VRAM | 14.56 GiB |
-| Free VRAM | 14.46 GiB |
-| Used VRAM | 0.10 GiB |
-
-After the FP16 arithmetic check:
-
-| Field | Observed value |
-|---|---:|
-| Free VRAM | 14.42 GiB |
-
-These are point-in-time snapshots before loading a language model. Free memory can change between sessions and during inference.
+| Initial GPU inspection | 14.46 GiB |
+| After FP16 arithmetic smoke test | 14.42 GiB |
+| Immediately before model loading | 14.42 GiB |
 
 ### Scaffold validation
 
-The notebook cloned the public repository, installed the lightweight test dependencies and ran:
+The repository was cloned and the lightweight test suite was run:
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
 Observed result:
-
-- 6 tests ran.
-- All 6 tests passed.
+- 6 tests ran; all 6 passed.
 - Runtime: 0.025 seconds.
 - Process return code: 0.
-- Final test status: `OK`.
+- Final status: `OK`.
 
-The passing tests covered candidate prompt-cell presence, separation of context and target prompt, technical-failure recording, batch checkpointing and skipped trials, duplicate trial-ID rejection, and preservation of raw response/messages.
+Coverage included candidate prompt-cell presence, separation of context and target prompt, technical-failure recording, batch checkpointing and skipped trials, duplicate trial-ID rejection, and preservation of raw response/messages.
 
 ### GPU precision smoke test
 
-The user ran a small 512 × 512 FP16 matrix multiplication on the Tesla T4. It completed successfully.
+A 512 × 512 FP16 matrix multiplication completed successfully on the Tesla T4.
 
 | Check | Observed result |
 |---|---|
-| GPU | Tesla T4 |
 | Compute capability | 7.5 |
 | Native BF16 support (`including_emulation=False`) | False |
-| FP16 matrix multiplication | Successful |
+| FP16 calculation | Successful |
 | Result shape | `torch.Size([512, 512])` |
 | Result dtype | `torch.float16` |
 
-This confirms that a small FP16 operation executes on the allocated GPU. It does not yet demonstrate that the full Qwen model can load or generate reliably. FP16 is the proposed first loading precision; full-model feasibility remains untested. The earlier generic BF16 capability check must not be interpreted as native BF16 hardware support.
+This supports FP16 as the first loading precision to test. The earlier generic BF16 check did not establish native BF16 hardware support.
+
+### Model configuration and tokenizer
+
+At the pinned revision, the configuration and tokenizer loaded successfully.
+
+| Field | Observed result |
+|---|---|
+| Model type | `qwen3` |
+| Architecture | `Qwen3ForCausalLM` |
+| Layers | 36 |
+| Hidden size | 2,560 |
+| Attention heads | 32 |
+| Maximum context in config | 262,144 |
+| Tokenizer | `Qwen2Tokenizer` |
+| Vocabulary size | 151,669 |
+| Chat template | Available |
+
+The model's maximum configured context is a capability, not the context length required for our experiment.
+
+### Full model loading
+
+The pinned model weights downloaded and loaded successfully in FP16.
+
+| Field | Observed result |
+|---|---|
+| Downloaded weights reported | 7.01 GB |
+| Reconstructed checkpoint size reported | 8.04 GB |
+| Weight shards loaded | 398/398 |
+| Reported load time | 49.37 seconds |
+| Model class | `Qwen3ForCausalLM` |
+| First parameter device | `cuda:0` |
+| First parameter dtype | `torch.float16` |
+| Model memory footprint | 7.49 GiB |
+| CUDA allocated after loading | 7.50 GiB |
+| CUDA reserved after loading | 7.52 GiB |
+| Free VRAM after loading | 6.92 GiB |
+
+The post-load diagnostic cell encountered an `AttributeError` when trying to read `model.hf_device_map`. The model itself had already loaded successfully; the diagnostic property was not exposed on this model object. A later inspection confirmed the model class, dtype, CUDA device, and memory footprint.
+
+### First technical inference
+
+A non-research programming prompt was sent to the loaded model: explain a Python function simply and give a short example. The model generated a coherent explanation and code example.
+
+| Metric | Observed result |
+|---|---:|
+| Input tokens | 24 |
+| Generated tokens | 120 |
+| Generation time | 9.37 seconds |
+| Observed throughput | 12.81 tokens/second |
+| Peak allocated GPU memory reported | 7.53 GiB |
+
+The generation reached the configured `max_new_tokens=120` limit. Therefore, the response was cut off at the output cap; this is not evidence of a model failure. The observed throughput is a single short-run measurement and must not be treated as a stable benchmark.
 
 ### Interpretation and limits
 
-This run establishes that the repository's current scaffold tests pass in a Kaggle GPU-enabled runtime, that the runtime exposes a Tesla T4 with CUDA, and that a small FP16 matrix operation succeeds.
+The Kaggle Tesla T4 successfully loaded the pinned Qwen3-4B-Instruct-2507 checkpoint in FP16 and generated a coherent response. This establishes basic end-to-end inference feasibility in this observed runtime.
 
-It does **not** establish that any candidate language model can be loaded or run within GPU memory, session duration, or free-tier quotas. No model weights were downloaded or loaded, no inference was performed, and no pilot or confirmatory research data were collected.
+It does not establish long-run stability, repeatability of generation, throughput under the planned experimental prompt lengths, or suitability under all Kaggle session/quota conditions. No self-report research prompts were run and no pilot or confirmatory research data were collected.
 
-The GPU and available quota are runtime allocations and may differ in later sessions. Record each new runtime separately rather than assuming this allocation is permanent.
+GPU allocation and free memory are session-dependent. Record each new runtime separately. For reproducibility, preserve the exact model revision, tokenizer revision, library versions, dtype, context limit, generation settings, and hardware details.
 
 ### Next gate
 
-Before any pilot generation:
+1. Run a small technical reliability check with repeated non-study prompts and record errors, timing, and memory.
+2. Check generation behavior and stop conditions with a less restrictive output limit; do not interpret the initial 120-token truncation as a model defect.
+3. Decide and document the inference configuration before any pilot.
+4. Keep any pilot data separate from confirmatory data. Do not start confirmatory collection until prompts, annotation procedure, exclusions, sample size, and analysis plan are frozen.
 
-1. Verify candidate model cards, immutable revisions, licences, and applicable usage terms.
-2. Assess model loading requirements and precision/quantisation compatibility with this runtime.
-3. Run a bounded, non-study inference-feasibility test.
-4. Keep pilot outputs separate from confirmatory data; do not begin confirmatory collection until the protocol, prompts, annotation procedure, exclusions, and analysis plan are frozen.
-
-**Status:** Hardware detection, VRAM snapshots, scaffold validation, and a small FP16 GPU operation passed; full model loading and inference feasibility remain untested.
+**Status:** Kaggle GPU and scaffold checks passed; pinned Qwen3-4B model loaded in FP16; first non-study inference succeeded. Longer-run reliability and research-pilot readiness remain untested.
