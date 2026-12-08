@@ -1,6 +1,6 @@
 # Model Selection Framework v0.2
 
-**Status:** Provisional candidate shortlist; free-compute-only execution plan; no models selected or frozen.  
+**Status:** Qwen3-4B-Instruct-2507 selected for exploratory pilot only; confirmatory model set remains unselected and unfrozen.  
 **Date:** 8 December 2026  
 **Study scope:** English-language first-person self-report generation under controlled prompts and context.
 
@@ -128,6 +128,6 @@ Any model revision, quantisation, inference library, or materially changed runti
 
 ## 9. Current status
 
-Three candidates have been identified for feasibility review. None is selected or frozen. The researcher has selected a zero-cost-only compute constraint. The preferred execution route is Kaggle Notebooks free GPU, with Google Colab free tier as a non-guaranteed backup. No pilot or confirmatory model outputs have been collected under this framework.
+Three candidates have been identified for feasibility review. Qwen3-4B-Instruct-2507 is selected only for the first exploratory pilot, pinned to `cdbee75f17c01a7cc42f958dc650907174af0554`. This does not select the confirmatory model set. The researcher has selected a zero-cost-only compute constraint. The preferred execution route is Kaggle Notebooks free GPU, with Google Colab free tier as a non-guaranteed backup. No pilot or confirmatory model outputs have been collected under this framework.
 
-**Next action:** create a minimal reproducible notebook and experiment-runner scaffold, then run hardware and model-loading feasibility checks before collecting any self-report responses.
+**Next action:** run `notebooks/01_qwen3_exploratory_pilot.ipynb` on Kaggle free GPU, then inspect the pilot's technical completeness and annotation feasibility. Do not begin confirmatory collection.
