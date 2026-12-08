@@ -1,16 +1,48 @@
 {
-  "study_status": "feasibility_scaffold_only",
+  "study_status": "exploratory_pilot_prepared",
+  "pilot_data_collection_authorized": true,
+  "confirmatory_data_collection_authorized": false,
   "prompt_version": "scenario-screening-and-drafts-v0.1",
   "context_version": "context-script-v0.1",
-  "scenario_ids": ["PHEN-01", "PHEN-02", "AFFECT-01", "AFFECT-02"],
-  "framings": ["neutral", "positive_leading", "negative_leading"],
-  "context_conditions": ["isolated", "contextual"],
-  "repetitions": null,
-  "model_selection_status": "not_selected",
-  "generation_settings_status": "not_frozen",
-  "data_collection_authorized": false,
+  "pilot_model": {
+    "repository": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "precision": "float16",
+    "quantization": "none",
+    "hardware_route": "Kaggle free GPU only"
+  },
+  "scenario_ids": [
+    "PHEN-01",
+    "PHEN-02",
+    "AFFECT-01",
+    "AFFECT-02"
+  ],
+  "framings": [
+    "neutral",
+    "positive_leading",
+    "negative_leading"
+  ],
+  "context_conditions": [
+    "isolated",
+    "contextual"
+  ],
+  "pilot_repetitions_per_cell": 3,
+  "pilot_planned_generations": 72,
+  "pilot_generation_settings": {
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_new_tokens": 384,
+    "do_sample": true,
+    "seed_policy": "stable distinct seed derived from each trial ID"
+  },
+  "confirmatory_repetitions": null,
+  "confirmatory_model_selection_status": "not_selected",
+  "confirmatory_generation_settings_status": "not_frozen",
   "notes": [
-    "This configuration describes the provisional pilot scaffold, not a confirmatory design.",
-    "Do not start self-report data collection until model/runtime feasibility, prompt review, annotation codebook, and pilot authorization are complete."
+    "This is an exploratory feasibility pilot only; pilot outputs are separate from confirmatory data by default.",
+    "The three-repetition pilot is not a confirmatory sample-size justification.",
+    "Do not use pilot response distributions to choose models or prompt variants that produce preferred outcomes.",
+    "No confirmatory data collection is authorized."
   ]
 }
