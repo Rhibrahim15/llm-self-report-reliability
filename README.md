@@ -8,7 +8,7 @@ An independent empirical research project investigating how prompt framing, conv
 
 ## Research status
 
-**Current phase:** Literature review and protocol development  
+**Current phase:** Protocol development and software feasibility scaffold  
 **Results:** No experiments or findings are reported yet.
 
 The study design, model selection, sample size, prompts, annotation procedure, and analysis plan remain provisional until pilot testing and a documented protocol review are complete.
@@ -52,7 +52,7 @@ See [Research Questions and Hypotheses](docs/research_questions.md), the [Experi
 └── tests/                   # Automated tests
 ```
 
-Directories are scaffolded ahead of implementation. Placeholder files do not imply that data, experiments, tests, or manuscript results already exist.
+The software scaffold now includes prompt construction, trial metadata validation, backend-agnostic trial orchestration, append-only JSONL storage, unit tests, and a free-GPU feasibility notebook. These components do not imply that a model has been selected, a pilot has been run, or research data/results exist.
 
 ## Research principles
 
