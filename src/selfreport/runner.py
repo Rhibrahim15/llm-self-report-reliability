@@ -38,10 +38,12 @@ def run_trial(
         if not isinstance(result, GenerationResult):
             raise TypeError("Backend must return GenerationResult")
         response = result.text
+        finish_reason = result.finish_reason
         status = "completed"
         error_type = error_message = None
     except Exception as exc:  # preserve failed run as a technical failure record
         response = None
+        finish_reason = None
         status = "technical_failure"
         error_type = type(exc).__name__
         error_message = "Backend generation failed; inspect secured runtime logs for details."
@@ -58,6 +60,7 @@ def run_trial(
         generation=generation.__dict__,
         messages=messages,
         raw_response=response,
+        finish_reason=finish_reason,
         status=status,
         error_type=error_type,
         error_message=error_message,
