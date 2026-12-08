@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local experiment outputs and runtime metadata (review before publishing)
+data/raw/*.jsonl
+data/raw/*.json
+*.runtime.log
+.env*
+!.env.example
