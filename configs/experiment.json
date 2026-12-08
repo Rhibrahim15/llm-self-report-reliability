@@ -1,5 +1,5 @@
 {
-  "study_status": "exploratory_pilot_prepared",
+  "study_status": "main_single_model_data_collection_authorized",
   "pilot_data_collection_authorized": true,
   "confirmatory_data_collection_authorized": false,
   "prompt_version": "scenario-screening-and-drafts-v0.1",
@@ -43,6 +43,26 @@
     "This is an exploratory feasibility pilot only; pilot outputs are separate from confirmatory data by default.",
     "The three-repetition pilot is not a confirmatory sample-size justification.",
     "Do not use pilot response distributions to choose models or prompt variants that produce preferred outcomes.",
-    "No confirmatory data collection is authorized."
-  ]
+    "No confirmatory data collection is authorized.",
+    "Main data collection is restricted to Qwen/Qwen3-4B-Instruct-2507 at the pinned revision and the four prespecified scenarios.",
+    "Ten repetitions per cell is a time/compute-constrained design choice, not a pilot-validated power calculation. Interpret inferential results cautiously and report uncertainty."
+  ],
+  "main_study_model": {
+    "repository": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "tokenizer_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "precision": "float16",
+    "quantization": "none",
+    "hardware_route": "Kaggle free GPU only"
+  },
+  "main_repetitions_per_cell": 10,
+  "main_planned_generations": 240,
+  "main_generation_settings": {
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_new_tokens": 1024,
+    "do_sample": true,
+    "seed_policy": "stable distinct seed derived from each trial ID"
+  },
+  "confirmatory_status_note": "This is an estimation-focused single-model empirical study, not a powered multi-model confirmatory study. Pilot data remain separate. No population-level claims about language models."
 }
