@@ -1,7 +1,8 @@
-"""Research utilities for the LLM self-report study.
+"""Research utilities for the LLM self-report reliability study.
 
-Implementation modules will be added after the experimental protocol and
-data schema have been specified and reviewed.
+The package currently provides prompt construction, trial metadata validation,
+backend-agnostic orchestration, and append-only JSONL storage. No model backend
+or experimental data collection is enabled by default.
 """
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
