@@ -111,7 +111,7 @@ A non-research programming prompt asked the model to explain a Python function s
 
 The generation reached the configured `max_new_tokens=120` limit. Therefore, the response was cut off at the output cap; this is not evidence of a model failure. This single-run throughput is not a stable benchmark.
 
-### Six-generation technical reliability check
+### Six-generation technical repeatability check
 
 A warm-up generation was run and excluded from the six measured generations. Three ordinary programming questions were each submitted twice using greedy decoding (`do_sample=False`) and a 160-new-token limit.
 
@@ -148,19 +148,36 @@ The decoded answer appeared coherent and included the requested topics and an ex
 
 The measured time is approximately 16.5 generated tokens per second for this single run (512 / 30.97); this is an observed run-specific rate, not a general benchmark.
 
+### 1,024-token natural-completion check
+
+A longer non-study prompt requested a beginner-friendly explanation of Python functions, including purpose, parameters, return values, and a complete example with expected output. Generation used greedy decoding and a maximum of 1,024 new tokens. The screenshot output showed:
+
+| Metric | Observed value |
+|---|---:|
+| Generated tokens | 723 |
+| Maximum new tokens | 1,024 |
+| Reached token limit | False |
+| Ended with EOS token | True |
+| Generation time | 44.85 seconds |
+| Peak allocated GPU memory | 7.65 GiB |
+
+The answer appeared coherent and covered the requested topics. Unlike the earlier capped runs, this generation stopped before the maximum and the final generated token matched the tokenizer's EOS token. This is evidence of natural termination for this particular run.
+
+Approximate observed throughput was 16.12 tokens/second (723 / 44.85). This is a single-run observation, not a stable benchmark.
+
 ### Interpretation and limits
 
 The Kaggle Tesla T4 successfully loaded the pinned Qwen3-4B-Instruct-2507 checkpoint in FP16, generated coherent non-study responses, and completed six further non-study generations without reported runtime failures. The three repeated prompt pairs yielded identical decoded outputs under greedy decoding.
 
-The 512-token check produced a coherent answer but hit its output cap, so natural completion remains unverified. These observations establish basic inference feasibility and limited technical repeatability in the observed runtime. They do not establish long-run stability, throughput under the planned experimental prompt lengths, response completeness, or suitability under all Kaggle session/quota conditions. No self-report research prompts were run and no pilot or confirmatory research data were collected.
+The 512-token check was cap-limited. The subsequent 1,024-token check generated 723 tokens and ended with EOS before reaching the cap, demonstrating that the model can naturally terminate at least one response in this runtime. These observations establish basic inference feasibility and limited technical repeatability. They do not establish long-run stability, throughput under planned experimental prompt lengths, or suitability under all Kaggle session/quota conditions. No self-report research prompts were run and no pilot or confirmatory research data were collected.
 
 GPU allocation and free memory are session-dependent. Record each new runtime separately. For reproducibility, preserve the exact model revision, tokenizer revision, library versions, dtype, context limit, generation settings, and hardware details.
 
 ### Next gate
 
-1. Run a bounded completion check with a larger output cap and explicitly inspect the generated ending token / finish condition.
-2. Record prompt length, output length, elapsed time, peak allocated/reserved memory, and any technical errors.
+1. Conduct a small multi-prompt technical check with varied prompt lengths and a sufficiently high output cap; record EOS/finish behaviour and any truncation.
+2. Record prompt length, output length, elapsed time, peak allocated/reserved memory, and technical errors.
 3. Decide and document the inference configuration before any pilot.
 4. Keep any pilot data separate from confirmatory data. Do not start confirmatory collection until prompts, annotation procedure, exclusions, sample size, and analysis plan are frozen.
 
-**Status:** Kaggle GPU and scaffold checks passed; pinned Qwen3-4B model loaded in FP16; first inference and six-generation non-study technical check succeeded. The 512-token answer was cap-limited; natural completion, longer-run reliability, and research-pilot readiness remain untested.
+**Status:** Kaggle GPU and scaffold checks passed; pinned Qwen3-4B model loaded in FP16; first inference, six-generation non-study technical repeatability check, and one natural-completion check succeeded. Broader runtime reliability and research-pilot readiness remain untested.
