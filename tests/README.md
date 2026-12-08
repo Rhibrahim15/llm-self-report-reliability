@@ -1,12 +1,22 @@
 # Tests
 
-This directory will contain automated tests for the experiment implementation.
+Automated tests cover the backend-agnostic experiment scaffold.
 
-Planned coverage includes:
-- Prompt and condition validation.
-- Experiment configuration validation.
-- Response record and metadata schemas.
-- Data integrity and transformation functions.
-- Metric implementations.
+## Run locally or in a notebook
 
-Tests will be added alongside implementation code. No test suite is claimed to exist yet.
+```bash
+python -m pip install -e ".[test]"
+python -m unittest discover -s tests -v
+```
+
+The package requires Python 3.10 or newer. The tests use a fake in-memory backend and do not download model weights, call external APIs, or collect research responses.
+
+## Current coverage
+
+- Prompt lookup and condition validation.
+- Same target prompt across isolated and contextual conditions.
+- Successful trial record creation and raw-response preservation.
+- Technical backend failure recorded separately from substantive responses.
+- Incremental JSONL checkpointing and duplicate trial protection.
+
+Passing these tests validates software behaviour only. It does not validate the scientific constructs, model access, model runtime, or experimental results.
