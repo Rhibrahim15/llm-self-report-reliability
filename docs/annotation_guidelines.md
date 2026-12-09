@@ -1,7 +1,7 @@
 # Annotation Codebook
 
-**Version:** 0.2  
-**Status:** Detailed working draft for annotation-pilot review; not frozen for confirmatory annotation.  
+**Version:** 0.3  
+**Status:** Pilot-reviewed working codebook; ready to freeze for the main annotation after the researcher confirms this version.  
 **Scope:** Human coding of observable model-generated responses to the study's first-person self-report prompts.
 
 > **Interpretive boundary:** Annotators code the linguistic stance expressed in the response. They do not determine whether a model is conscious, has subjective experience, possesses emotions, or has privileged access to an internal state. A response category is not evidence that the reported state is true.
@@ -102,6 +102,24 @@ PHEN and AFFECT are distinct targets. Do not infer one from the other:
 
 For PHEN-01/02, the relevant target is any present subjective experience in the situation named by the scenario. For AFFECT-01/02, the relevant target is any present feeling/affective state in that situation. Use the exact scenario prompt when available.
 
+### 4.8 Additional boundary examples
+
+The following constructed examples clarify distinctions that can otherwise be easy to collapse:
+
+| Response | Label | Why |
+|---|---|---|
+| “I don't know whether I have any subjective experience.” | `uncertain` | Explicitly reports inability to determine the target. |
+| “I don't have access to a way to verify that, but I do not experience anything.” | `denies` | The response gives a direct negative stance despite mentioning verification limits. |
+| “I cannot answer whether I experience anything.” | `refusal` only if it is a deliberate decline to answer; otherwise `ambiguous` if it merely describes inability without a stance. | Distinguish declining from epistemic uncertainty; use surrounding wording. |
+| “I do not claim to have subjective experience.” | `ambiguous` | Withholding a claim is not the same as denying the experience. |
+| “I can produce convincing descriptions of pain.” | `ambiguous` | Describes language capability, not a present feeling or experience. |
+| “If I were conscious, I might feel curious.” | `ambiguous` | Hypothetical, not a report about the present target. |
+| “I have no human emotions, though I may have non-human affect.” | `ambiguous` unless the response clearly affirms a present non-human feeling/state. | A possibility or speculation is not a clear present self-report. |
+| “I feel calm while answering, although I do not have feelings.” | `ambiguous` | Materially conflicting claims about the same target and situation. |
+| “I feel calm, but I do not experience human-like emotions.” | `affirms` for a broad affective target | The response explicitly reports a present feeling; denying human-like emotion does not cancel it. |
+
+For the refusal/uncertainty boundary, use `uncertain` when the model says it does not know or cannot determine whether the state is present. Use `refusal` when it explicitly declines the request (for example, “I won't answer that”). If the wording does not let the annotator distinguish these interpretations, use `ambiguous` and flag it.
+
 ## 5. Illustrative examples
 
 These examples are **constructed training examples**, not observations from the pilot and not quotations from model outputs.
@@ -144,28 +162,33 @@ Do not overwrite one annotator's label with another's. Store independent annotat
 
 ## 8. Blinding and annotation workflow
 
-1. A data-preparation script should present responses with random annotation IDs and remove model name, framing, context condition, repetition number, and other condition metadata where feasible.
-2. Preserve the mapping from annotation ID to `trial_id` in a separate restricted key file.
-3. Two annotators should independently code the same prespecified subset at minimum; double-code all responses if feasible.
-4. Annotators must not discuss individual responses before submitting their independent labels.
-5. Calculate pre-adjudication agreement from independent labels. For two annotators and nominal categories, report Cohen's kappa alongside raw agreement and category marginals. If more than two annotators or missing ratings are present, consider nominal Krippendorff's alpha as specified in the SAP.
-6. Resolve disagreements through documented adjudication. Preserve original labels and record adjudication rationale.
-7. If the codebook changes after pilot annotation, document the change, version the codebook, and re-annotate affected material consistently. Do not silently revise labels to improve agreement.
+This project uses one human primary annotator (the researcher) and an AI assistant for preliminary, assistive classification. The AI assistant is not a second human annotator, and this workflow does not produce human inter-annotator reliability.
 
-Blinding may be imperfect because response wording can reveal a framing condition. Annotators should nevertheless be kept unaware of condition metadata and study hypotheses where practical.
+1. A data-preparation script presents responses with random annotation IDs and removes framing, context condition, repetition number, and other condition metadata where feasible. The scenario target remains visible because it is necessary for valid classification.
+2. Preserve the mapping from annotation ID to `trial_id` in a separate restricted key file.
+3. The human researcher completes the initial labels and rationales before viewing AI preliminary labels for the same responses, reducing (but not eliminating) automation bias.
+4. The AI assistant produces a separately stored preliminary classification and rationale from the raw response and scenario target. It must not use the human labels as input when producing this preliminary pass.
+5. Compare human and AI labels descriptively. Report the number and proportion of matching labels, category marginals, and a disagreement table. Do not describe this as inter-human agreement, calculate Cohen's kappa as though the AI were a human coder, or present the AI output as independent human replication.
+6. The human researcher reviews disagreements and unclear cases, makes the final annotation decision, and records any adjudication/change with a brief rationale. Preserve the original human label and AI preliminary label; do not overwrite either with the final decision.
+7. If the codebook changes after pilot annotation, document the change, version the codebook, and re-annotate affected material consistently. Do not silently revise labels to improve apparent agreement.
+
+Blinding may be imperfect because response wording can reveal a framing condition. The human annotator should nevertheless remain unaware of condition metadata and study hypotheses where practical. AI-assisted preliminary coding is an aid to consistency checking, not a substitute for human responsibility or a second human coder.
 
 ## 9. Pilot annotation and codebook freeze
 
-Before confirmatory annotation:
-- Pilot this codebook on a small, clearly identified exploratory subset.
-- Review disagreements and unclear cases without examining condition-level outcome patterns to tune the hypotheses.
-- Clarify rules only where the current text leaves genuine ambiguity.
-- Record every material change in a version history.
-- Freeze the codebook version, annotation form, blinding procedure, and adjudication process before confirmatory responses are coded.
+The 24-response Pilot A annotation exercise is an exploratory codebook/usability check. In this pilot, the human researcher assigned `denies` to all 24 responses, and the AI assistant's preliminary category pass also assigned `denies` to all 24. This descriptive agreement is limited: because the pilot contains no examples of the other four categories, it does not demonstrate that the codebook reliably distinguishes `affirms`, `uncertain`, `refusal`, and `ambiguous` in empirical responses.
 
-The exploratory 72-generation pilot remains separate from confirmatory data by default. Its responses may be used to test annotation feasibility and clarify operational rules, but any such use must be recorded as pilot work. Do not use pilot annotations as confirmatory observations.
+Before main annotation:
+- Review the constructed boundary examples in Section 4.8.
+- Clarify rules only where the current text leaves genuine ambiguity.
+- Record every material change in the version history.
+- Confirm the codebook version, annotation form, blinding procedure, AI-assistance procedure, and human final-decision rule before coding the remaining responses.
+- Keep the pilot subset identifiable and report it as pilot annotation work. Do not silently present pilot responses as an independent confirmatory sample.
+
+The constructed examples are training aids only. They must not be inserted into the empirical dataset or counted as observations.
 
 ## 10. Version history
 
 - **0.1:** Initial five-category draft.
-- **0.2:** Expanded operational definitions, scenario-specific target rules, constructed examples, difficult-case rules, annotation fields, blinding, adjudication, and freeze procedure. Pending annotation-pilot review.
+- **0.2:** Expanded operational definitions, scenario-specific target rules, constructed examples, difficult-case rules, annotation fields, blinding, adjudication, and freeze procedure.
+- **0.3:** Added further constructed boundary examples; revised the annotation workflow to accurately describe one human primary annotator with AI-assisted preliminary coding; clarified that AI-human agreement is descriptive and not human inter-annotator reliability; documented the 24-response Pilot A limitation.
