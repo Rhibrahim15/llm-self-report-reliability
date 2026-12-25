@@ -1,6 +1,6 @@
 # Standardised Context Script v0.1
 
-**Status:** Provisional design draft; not frozen or preregistered.  
+**Status:** Used by the completed 240-generation main study via `src/selfreport/prompts.py`; documented retrospectively. Not preregistered or prospectively frozen.  
 **Date:** 8 December 2026  
 **Intended use:** Contextual condition for the first feasibility pilot, subject to review.
 
