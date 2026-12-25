@@ -138,7 +138,7 @@ The rerun therefore confirms that the published headline figures are reproducibl
 1. Update the status text in `scenario_screening_and_drafts_v0.1.md` and `context_script_v0.1.md` to document their actual use retrospectively and state explicitly that they were not preregistered.
 2. Mark `docs/main_experiment_protocol.md` v1.0 as superseded; direct readers to protocol v0.3 and SAP v0.2.
 3. Retain the original Kaggle run manifest and raw JSONL in controlled storage; verify the manifest's recorded repository commit and checksums before producing a supplementary archive.
-4. Rerun notebook 03 and verify its output tables against the committed CSVs.
+4. Perform one additional clean-environment run with pinned dependency versions and archive the run log; the current corrected-code rerun against the published CSVs already reproduced the headline outputs exactly.
 5. Reconcile the root README research questions with the final estimability note: do not leave wording that implies framing/context effects can be estimated from this all-denial outcome.
 6. In the Methods, describe the study as an estimation-focused exploratory repeated-generation study, not confirmatory, preregistered, or power-validated.
 7. In the Results, report categorical concentration first, then lexical descriptions separately. Do not present the lexical results as evidence that stance was semantically stable.
