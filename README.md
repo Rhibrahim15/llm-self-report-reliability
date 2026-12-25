@@ -42,6 +42,7 @@ The completed main experiment evaluates one pinned Qwen3 model configuration. It
 
 ## Manuscript drafts
 
+- [Abstract](manuscript/abstract.md) — structured abstract draft.
 - [Methods](manuscript/methods.md) — study design, model configuration, conditions, annotation, and analysis.
 - [Results](manuscript/results.md) — descriptive findings and interpretation boundaries.
 - [Related work](manuscript/related_work.md) — literature review draft.
