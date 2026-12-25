@@ -135,13 +135,13 @@ The rerun therefore confirms that the published headline figures are reproducibl
 
 ## 6. Required corrections before manuscript submission
 
-1. Update the status text in `scenario_screening_and_drafts_v0.1.md` and `context_script_v0.1.md` to document their actual use retrospectively and state explicitly that they were not preregistered.
-2. Mark `docs/main_experiment_protocol.md` v1.0 as superseded; direct readers to protocol v0.3 and SAP v0.2.
+1. **Completed:** `scenario_screening_and_drafts_v0.1.md` and `context_script_v0.1.md` now state that they were used in the completed study, documented retrospectively, and not preregistered or prospectively frozen.
+2. **Completed:** `docs/main_experiment_protocol.md` v1.0 is marked as a historical document superseded by protocol v0.3 and SAP v0.2.
 3. Retain the original Kaggle run manifest and raw JSONL in controlled storage; verify the manifest's recorded repository commit and checksums before producing a supplementary archive.
-4. Still perform a clean-environment run with pinned dependency versions and archive the run log. The existing corrected-code rerun against the published CSVs reproduced the headline outputs exactly, but did not establish environment-level reproducibility.
-5. Reconcile the root README research questions with the final estimability note: do not leave wording that implies framing/context effects can be estimated from this all-denial outcome.
-6. In the Methods, describe the study as an estimation-focused exploratory repeated-generation study, not confirmatory, preregistered, or power-validated.
-7. In the Results, report categorical concentration first, then lexical descriptions separately. Do not present the lexical results as evidence that stance was semantically stable.
+4. Still perform a clean-environment run with pinned dependency versions and archive the run log. The corrected-code rerun against the published CSVs reproduced the headline outputs exactly, but did not establish environment-level reproducibility.
+5. **Checked:** The root README states that framing/context effects on category probabilities are not estimable from the all-denial outcome.
+6. **Checked:** The Methods draft describes the study as exploratory, retrospective, not preregistered, and not power-validated.
+7. **Checked:** The Results draft reports the categorical concentration first and treats lexical descriptions separately, without claiming semantic stability.
 
 ## 7. Overall audit judgement
 
