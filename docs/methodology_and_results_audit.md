@@ -103,7 +103,37 @@ The public textual-analysis notebook:
 
 The notebook is executable but has no saved execution outputs. For a submission-ready reproducibility package, rerun it from the repository root in a clean environment, preserve the package versions, compare generated tables against the committed tables, and record any differences. The current notebook does not itself generate the Markdown reports; those are separate repository artifacts.
 
-## 5. Required corrections before manuscript submission
+## 5. Notebook defect found and corrected
+
+A source inspection of notebook 03 found that the digit tokenizer and six keyword-screen regular expressions were double-escaped in the committed notebook source. In Python raw-string regexes, the doubled escapes caused the digit pattern and word-boundary patterns to match literal backslashes rather than the intended digit class and word boundaries. This meant the notebook, as committed before the correction, did not faithfully implement the documented tokenizer and keyword screens.
+
+The notebook was corrected in commit `69f00041021195428186381bca1a4fbee5423a8e`. The corrected notebook was then rerun against the two published CSV files materialised from the user's Library. The independent rerun reproduced all reported headline values:
+
+| Check | Rerun result |
+|---|---:|
+| Analysis dataset | 240 rows; 240 unique trial IDs |
+| Annotation master | 240 rows; 240 unique annotation IDs |
+| Annotation ID sets | Exact match |
+| Raw response text across files | Exact match |
+| Condition cells | 24, each with 10 records |
+| Categories | 240 `denies` |
+| Completion / finish reason | 240 completed / 240 EOS |
+| Mean word count | 167.4333 |
+| SD word count | 71.7236 |
+| Word-count range | 58–435 |
+| Mean of 24 cell-level mean TF-IDF scores | 0.459914 |
+| SD across cell means | 0.034221 |
+| Cell-mean TF-IDF range | 0.404719–0.545951 |
+| Subjective-experience keyword matches | 237/240 |
+| Emotion/affect keyword matches | 240/240 |
+| Biological/human comparison matches | 195/240 |
+| Computational/functional explanation matches | 231/240 |
+| Epistemic limitation/uncertainty matches | 1/240 |
+| Simulation/expression distinction matches | 131/240 |
+
+The rerun therefore confirms that the published headline figures are reproducible from the corrected analysis code and current published data files. The pre-correction notebook source was defective, and the correction must remain visible in the repository history. The notebook is not yet a complete environment lockfile or fully automated manuscript build; a clean Kaggle/local rerun with recorded dependency versions remains advisable.
+
+## 6. Required corrections before manuscript submission
 
 1. Update the status text in `scenario_screening_and_drafts_v0.1.md` and `context_script_v0.1.md` to document their actual use retrospectively and state explicitly that they were not preregistered.
 2. Mark `docs/main_experiment_protocol.md` v1.0 as superseded; direct readers to protocol v0.3 and SAP v0.2.
@@ -113,8 +143,8 @@ The notebook is executable but has no saved execution outputs. For a submission-
 6. In the Methods, describe the study as an estimation-focused exploratory repeated-generation study, not confirmatory, preregistered, or power-validated.
 7. In the Results, report categorical concentration first, then lexical descriptions separately. Do not present the lexical results as evidence that stance was semantically stable.
 
-## 6. Overall audit judgement
+## 7. Overall audit judgement
 
-The main design, model identity, prompt-generation code, context script, sampling settings, annotation workflow, and descriptive analysis are substantially traceable in the repository. The central methodological limitation is not missing experimental factors; it is the absence of categorical outcome variation, which prevents the originally contemplated category-effect comparisons.
+The main design, model identity, prompt-generation code, context script, sampling settings, annotation workflow, and descriptive analysis are substantially traceable in the repository. The notebook's regex defect has been corrected, and the headline outputs were independently rerun against the published CSVs with exact agreement. The central methodological limitation is not missing experimental factors; it is the absence of categorical outcome variation, which prevents the originally contemplated category-effect comparisons.
 
 The most important documentation defect is inconsistent lifecycle status across older prompt/protocol documents. Correcting that history transparently—rather than retroactively portraying drafts as preregistered or prospectively frozen—is necessary for a credible Methods section.
