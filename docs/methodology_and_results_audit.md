@@ -38,7 +38,7 @@ The collection notebook specifies:
 - Randomised trial order with schedule seed 20261208
 - A distinct generation seed derived from each trial ID
 
-The notebook writes a run manifest containing the repository commit, model revision, software versions, GPU details, prompt/context version identifiers, sampling settings, and completion counts. The raw run manifest itself was not available in the public repository during this audit; the local original manifest should be retained as a supplementary provenance artifact and its repository commit checked against the notebook history before submission.
+The notebook writes a run manifest containing the repository commit, model revision, software versions, GPU details, prompt/context version identifiers, sampling settings, and completion counts. The original manifest and raw JSONL were located in controlled working storage and audited on 25 December 2026. Their SHA-256 checksums, structural checks, collection configuration, and cross-file response comparison are recorded in [Data Provenance and Checksums](data_provenance_and_checksums.md). The manifest's collection-time repository commit was retrieved from GitHub and confirmed to exist. The raw JSONL remains excluded from the public repository; do not describe it as publicly archived.
 
 The model card's recommended sampling configuration is not identical to the experiment's settings. This is not an error: the experiment's top-p 0.9 is a documented study choice, not a claim that the official recommended defaults were used. Report the actual settings, not the model card's defaults.
 
@@ -137,7 +137,7 @@ The rerun therefore confirms that the published headline figures are reproducibl
 
 1. **Completed:** `scenario_screening_and_drafts_v0.1.md` and `context_script_v0.1.md` now state that they were used in the completed study, documented retrospectively, and not preregistered or prospectively frozen.
 2. **Completed:** `docs/main_experiment_protocol.md` v1.0 is marked as a historical document superseded by protocol v0.3 and SAP v0.2.
-3. Retain the original Kaggle run manifest and raw JSONL in controlled storage; verify the manifest's recorded repository commit and checksums before producing a supplementary archive.
+3. **Completed for the working copies:** the original manifest and raw JSONL were found, checksummed, and structurally audited; the manifest's repository commit was verified. See [Data Provenance and Checksums](data_provenance_and_checksums.md). A public raw-data release or controlled-access decision remains open.
 4. Still perform a clean-environment run with pinned dependency versions and archive the run log. The corrected-code rerun against the published CSVs reproduced the headline outputs exactly, but did not establish environment-level reproducibility.
 5. **Checked:** The root README states that framing/context effects on category probabilities are not estimable from the all-denial outcome.
 6. **Checked:** The Methods draft describes the study as exploratory, retrospective, not preregistered, and not power-validated.
@@ -147,4 +147,4 @@ The rerun therefore confirms that the published headline figures are reproducibl
 
 The main design, model identity, prompt-generation code, context script, sampling settings, annotation workflow, and descriptive analysis are substantially traceable in the repository. The notebook's regex defect has been corrected, and the headline outputs were independently rerun against the published CSVs with exact agreement. The central methodological limitation is not missing experimental factors; it is the absence of categorical outcome variation, which prevents the originally contemplated category-effect comparisons.
 
-The main remaining reproducibility task is a clean-environment rerun with a recorded dependency set. The most important documentation risk is inconsistent lifecycle status across older prompt/protocol documents. Correcting that history transparently—rather than retroactively portraying drafts as preregistered or prospectively frozen—is necessary for a credible Methods section.
+The main remaining reproducibility task is a clean-environment rerun with a recorded dependency set. The raw collection files have now been checksummed and structurally reconciled against the published analysis dataset. The most important documentation risk is inconsistent lifecycle status across older prompt/protocol documents. Correcting that history transparently—rather than retroactively portraying drafts as preregistered or prospectively frozen—is necessary for a credible Methods section.
