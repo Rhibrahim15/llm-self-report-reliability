@@ -18,6 +18,10 @@ The all-denies categorical outcome prevents meaningful estimation of framing or 
 
 The exploratory textual analysis includes response-length summaries, within-cell TF-IDF lexical similarity, and keyword-assisted screening of claim dimensions. These lexical screens do not substitute for semantic interpretation.
 
+## Final research audit
+
+See [Final Research Audit](docs/final_research_audit.md) for the data-integrity, annotation, prompt-provenance, reproducibility, interpretation, and remaining-work review.
+
 ## Research questions
 
 1. What categorical stances were observed across the four scenarios, three framings, and two context conditions?
