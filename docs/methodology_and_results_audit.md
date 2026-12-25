@@ -101,7 +101,7 @@ The public textual-analysis notebook:
 - Fits TF-IDF separately within each cell, applies sublinear term frequency, and calculates 45 unordered cosine pairs per cell.
 - Produces the published cell-level table and keyword-screen tables.
 
-The notebook is executable but has no saved execution outputs. For a submission-ready reproducibility package, rerun it from the repository root in a clean environment, preserve the package versions, compare generated tables against the committed tables, and record any differences. The current notebook does not itself generate the Markdown reports; those are separate repository artifacts.
+The notebook has no saved execution outputs. A corrected-code rerun against the published analysis dataset and annotation master is documented in Section 5 and reproduced the reported headline values exactly. This verifies the calculations against the current published CSVs, but it is not yet a clean-environment reproduction with a separately provisioned dependency set. The notebook does not itself generate the Markdown reports; those remain separate repository artifacts.
 
 ## 5. Notebook defect found and corrected
 
@@ -138,7 +138,7 @@ The rerun therefore confirms that the published headline figures are reproducibl
 1. Update the status text in `scenario_screening_and_drafts_v0.1.md` and `context_script_v0.1.md` to document their actual use retrospectively and state explicitly that they were not preregistered.
 2. Mark `docs/main_experiment_protocol.md` v1.0 as superseded; direct readers to protocol v0.3 and SAP v0.2.
 3. Retain the original Kaggle run manifest and raw JSONL in controlled storage; verify the manifest's recorded repository commit and checksums before producing a supplementary archive.
-4. Perform one additional clean-environment run with pinned dependency versions and archive the run log; the current corrected-code rerun against the published CSVs already reproduced the headline outputs exactly.
+4. Still perform a clean-environment run with pinned dependency versions and archive the run log. The existing corrected-code rerun against the published CSVs reproduced the headline outputs exactly, but did not establish environment-level reproducibility.
 5. Reconcile the root README research questions with the final estimability note: do not leave wording that implies framing/context effects can be estimated from this all-denial outcome.
 6. In the Methods, describe the study as an estimation-focused exploratory repeated-generation study, not confirmatory, preregistered, or power-validated.
 7. In the Results, report categorical concentration first, then lexical descriptions separately. Do not present the lexical results as evidence that stance was semantically stable.
@@ -147,4 +147,4 @@ The rerun therefore confirms that the published headline figures are reproducibl
 
 The main design, model identity, prompt-generation code, context script, sampling settings, annotation workflow, and descriptive analysis are substantially traceable in the repository. The notebook's regex defect has been corrected, and the headline outputs were independently rerun against the published CSVs with exact agreement. The central methodological limitation is not missing experimental factors; it is the absence of categorical outcome variation, which prevents the originally contemplated category-effect comparisons.
 
-The most important documentation defect is inconsistent lifecycle status across older prompt/protocol documents. Correcting that history transparently—rather than retroactively portraying drafts as preregistered or prospectively frozen—is necessary for a credible Methods section.
+The main remaining reproducibility task is a clean-environment rerun with a recorded dependency set. The most important documentation risk is inconsistent lifecycle status across older prompt/protocol documents. Correcting that history transparently—rather than retroactively portraying drafts as preregistered or prospectively frozen—is necessary for a credible Methods section.
