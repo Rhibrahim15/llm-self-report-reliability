@@ -40,6 +40,12 @@ The completed main experiment evaluates one pinned Qwen3 model configuration. It
 - [Initial literature map](literature/initial_literature_map.md) — foundational and directly relevant sources.
 - [Critical appraisal of the closest studies](literature/critical_appraisal_closest_studies.md) — detailed methods, strengths, limitations, and comparison with this experiment.
 
+## Manuscript drafts
+
+- [Methods](manuscript/methods.md) — study design, model configuration, conditions, annotation, and analysis.
+- [Results](manuscript/results.md) — descriptive findings and interpretation boundaries.
+- [Related work](manuscript/related_work.md) — literature review draft.
+
 ## Analysis outputs
 
 - [Textual analysis notebook](notebooks/03_textual_analysis.ipynb)
