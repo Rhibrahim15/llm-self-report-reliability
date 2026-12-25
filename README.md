@@ -34,6 +34,11 @@ The completed main experiment evaluates one pinned Qwen3 model configuration. It
 - [Annotation guidelines v0.3](docs/annotation_guidelines.md) — five-category operational codebook and annotation workflow.
 - [Main experiment data and analysis status](docs/main_experiment_data_analysis_status.md).
 
+## Literature review
+
+- [Initial literature map](literature/initial_literature_map.md) — foundational and directly relevant sources.
+- [Critical appraisal of the closest studies](literature/critical_appraisal_closest_studies.md) — detailed methods, strengths, limitations, and comparison with this experiment.
+
 ## Analysis outputs
 
 - [Textual analysis notebook](notebooks/03_textual_analysis.ipynb)
