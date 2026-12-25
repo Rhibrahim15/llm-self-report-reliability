@@ -1,6 +1,6 @@
-# Integrated Manuscript Draft
+# Repeated-Generation Variation in First-Person Self-Reports from a Pinned Language Model: An Exploratory Study of Prompt Framing and Conversational Context
 
-> Working manuscript assembled from the section files in this directory. The individual section files remain the editable sources of truth. Bibliographic references are included at the end.
+> Integrated manuscript draft assembled from the section files in this directory. The individual section files remain the editable sources of truth. Bibliographic references are included at the end.
 
 
 ---
