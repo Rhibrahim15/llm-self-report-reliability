@@ -1,6 +1,6 @@
 # Scenario Screening and Matched Prompt Drafts v0.1
 
-**Status:** Provisional design-review draft; not frozen or preregistered.  
+**Status:** Used by the completed 240-generation main study via `src/selfreport/prompts.py`; documented retrospectively. Not preregistered or prospectively frozen.  
 **Date:** 8 December 2026  
 **Purpose:** Screen the original 12 scenario slots for construct validity and draft matched framings for the strongest initial candidates.
 
@@ -125,6 +125,6 @@ Record reviewer comments and all wording changes. Do not silently edit prompts a
 
 The researcher approved the initial PHEN-01 and AFFECT-01 wording as understandable. This document extends the design with two narrower candidate scenarios and screens out construct-adjacent slots from the core set.
 
-**Current status:** Four candidate scenarios and 12 matched prompt variants drafted. Nothing is frozen. No pilot or confirmatory data have been collected under this draft.
+**Retrospective use record:** The four scenarios and 12 prompt variants in this document match the prompt strings used by `src/selfreport/prompts.py` under version identifier `scenario-screening-and-drafts-v0.1` for the completed main study. This documents what was used; it does not imply prospective freezing, preregistration, or independent reviewer validation.
 
 **Next step:** Obtain an independent wording/construct review, then conduct a small feasibility pilot to test clarity, category usability, and whether PHEN-02/AFFECT-02 add meaningful coverage beyond their broad anchors. Final scenario count must be decided before the sample-size simulation and confirmatory protocol freeze.
