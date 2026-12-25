@@ -38,3 +38,6 @@ The entries below correspond to works cited in the current manuscript draft. Pub
 14. Wu, X., Lin, W., Akgul, O., & Bauer, L. (2025). Estimating LLM consistency: A user baseline vs surrogate metrics. In *Proceedings of EMNLP 2025*, 30530–30544. https://doi.org/10.18653/v1/2025.emnlp-main.1554
 
 15. Zhuo, J., Zhang, S., Fang, X., Duan, H., Lin, D., & Chen, K. (2024). ProSA: Assessing and understanding the prompt sensitivity of LLMs. In *Findings of EMNLP 2024*, 1950–1976. https://doi.org/10.18653/v1/2024.findings-emnlp.108
+
+16. Blandfort, P., & Pawar, U. (2026). *Strangers to themselves: What language models say about themselves is generic*. arXiv:2609.09899. https://arxiv.org/abs/2609.09899
+   Preprint; peer-review status not established. This study concerns behavioural self-prediction, not subjective-experience reports.
