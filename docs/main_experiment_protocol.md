@@ -1,7 +1,8 @@
 # Main Experiment Protocol — Qwen3-4B
 
-**Version:** 1.0  
-**Status:** Approved single-model main data collection; estimation-focused, not preregistered  
+**Version:** 1.0 (historical; superseded)  
+**Status:** Superseded for reporting and analysis by [Experimental Protocol v0.3](experimental_protocol.md) and [Statistical Analysis Plan v0.2](statistical_analysis_plan.md). Retained as a historical planning record only. Do not use its planned contrasts or prospective wording as the authoritative account of the completed study.  
+
 **Scope:** Observable first-person reports only. This study does not establish consciousness, subjective experience, or privileged introspective access.
 
 ## Research questions
