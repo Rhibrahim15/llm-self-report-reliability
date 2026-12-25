@@ -11,6 +11,11 @@ The literature review will establish what is already known about:
 4. Conversational context and response stability.
 5. AI consciousness and welfare indicators, including limits of behavioural evidence.
 
+## Current review documents
+
+- [Initial literature map](initial_literature_map.md) — initial source inventory across self-reports, prompt sensitivity, AI consciousness assessment, and introspection.
+- [Critical appraisal of the closest studies](critical_appraisal_closest_studies.md) — detailed methods, strengths, limitations, and comparison with the current Qwen3 experiment.
+
 ## Evidence matrix
 
 Record each candidate source in [literature_matrix.csv](literature_matrix.csv).
@@ -25,6 +30,7 @@ For each source, capture the exact title, authors, year, venue or repository, re
 - Distinguish the authors' claims from our interpretation.
 - Record limitations and contradictory evidence, not only supportive findings.
 - Do not add a citation until its bibliographic details have been checked.
+- For changing project websites and repositories, record the date accessed and reconcile version discrepancies.
 
 ## Review workflow
 
