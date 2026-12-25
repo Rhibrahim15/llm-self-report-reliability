@@ -14,7 +14,7 @@ We collected 240 responses from `Qwen/Qwen3-4B-Instruct-2507` at pinned revision
 
 ## Results
 
-All 240 responses were categorised as denials. Consequently, no categorical variation was observed, and framing or context effects on category probabilities could not be estimated. Mean response length was 167.43 words (SD = 71.72; range = 58–435). The mean of the 24 cell-level mean TF-IDF cosine similarities was 0.4599 (SD across cell means = 0.0342; range = 0.4047–0.5460). Keyword screens frequently detected references to subjective experience (237/240) and emotion or affect (240/240), among other dimensions; these were lexical matches, not semantic annotations.
+All 240 responses were categorised as denials. Consequently, no categorical variation was observed, and framing or context effects on category probabilities could not be estimated. Mean word count was 167.43 words (SD = 71.72; median = 142.50; IQR = 115.25–207.25; range = 58–435). The mean of the 24 cell-level mean TF-IDF cosine similarities was 0.4599 (SD across cell means = 0.0342; range = 0.4047–0.5460). Keyword screens frequently detected references to subjective experience (237/240) and emotion or affect (240/240), among other dimensions; these were lexical matches, not semantic annotations.
 
 ## Conclusions
 
