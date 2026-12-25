@@ -9,14 +9,14 @@ An empirical study of how prompt framing, conversational context, and repeated s
 ## Current study status
 
 **Main experiment:** Completed  
-**Model:** `Qwen/Qwen3-4B-Instruct-2507` (pinned revision documented in the experiment manifest)  
+**Model:** Qwen/Qwen3-4B-Instruct-2507 (pinned revision documented in the experiment manifest)  
 **Main dataset:** 240 completed generations  
 **Design:** 4 scenarios × 3 prompt framings × 2 context conditions × 10 repetitions = 240 generations across 24 condition cells.  
-**Annotation:** 240/240 main responses have primary human labels and reviewed rationales. The separate 24-response pilot is not part of the 240-response main dataset.
+**Primary annotation:** 240/240 human-led labels completed; all 240 are categorised as denies. The separate 24-response pilot is not part of the main dataset.
 
-The main annotations currently classify all 240 responses as `denies`; 239 are marked `unclear_case=no` and one is marked `unclear_case=yes`. This is a description of the coded outputs, not evidence for or against subjective experience.
+The all-denies categorical outcome prevents meaningful estimation of framing or context effects on category probabilities. Within-cell exact-category agreement is 100%, but this is a degenerate result and not evidence of broad test–retest reliability.
 
-The current analysis phase includes descriptive summaries, exploratory response-length analysis, within-cell TF-IDF lexical similarity, and keyword-assisted screening of claim dimensions. These lexical screens are exploratory and do not substitute for semantic interpretation. See the reports in [results/reports](results/reports/README.md).
+The exploratory textual analysis includes response-length summaries, within-cell TF-IDF lexical similarity, and keyword-assisted screening of claim dimensions. These lexical screens do not substitute for semantic interpretation.
 
 ## Research questions
 
@@ -26,6 +26,25 @@ The current analysis phase includes descriptive summaries, exploratory response-
 4. How do wording, qualifications, and explanations vary even when the broad reporting category remains the same?
 
 The completed main experiment evaluates one pinned Qwen3 model configuration. It does not support claims about all language models or model families.
+
+## Study documentation
+
+- [Experimental protocol v0.3](docs/experimental_protocol.md) — retrospective record of the completed study.
+- [Statistical Analysis Plan v0.2](docs/statistical_analysis_plan.md) — retrospective exploratory analysis plan; not preregistered.
+- [Annotation guidelines v0.3](docs/annotation_guidelines.md) — five-category operational codebook and annotation workflow.
+- [Main experiment data and analysis status](docs/main_experiment_data_analysis_status.md).
+
+## Analysis outputs
+
+- [Textual analysis notebook](notebooks/03_textual_analysis.ipynb)
+- [Textual consistency and variation report](results/reports/textual_consistency_and_variation.md)
+- [Claim-dimension lexical screening report](results/reports/claim_dimension_lexical_screen.md)
+- [Analysis tables](results/tables/README.md)
+- [Report index](results/reports/README.md)
+
+## Annotation transparency
+
+The researcher acted as the primary human annotator and retained final category decisions. The assistant supported rationale review and codebook consistency checks. AI preliminary classifications are separate assistive material, not a second human annotator. The researcher had seen a summary of the AI preliminary category distribution before completing the full main annotation, so the process is not described as fully blind to AI predictions. No independent second human coder or human inter-annotator reliability statistic is available.
 
 ## Repository structure
 
@@ -64,7 +83,7 @@ The completed main experiment evaluates one pinned Qwen3 model configuration. It
 
 ## Current limitations
 
-This is a single-model, exploratory empirical evaluation. The categorical outcome is highly imbalanced (all main responses currently coded as `denies`), which prevents meaningful estimation of framing or context effects on category variation in this sample. Textual similarity is lexical, not semantic. Repeated pairwise comparisons within cells are dependent and must not be treated as independent observations.
+This is a single-model, exploratory empirical evaluation. The categorical outcome is completely concentrated (all main responses currently coded as denies), which prevents meaningful estimation of framing or context effects on category variation in this sample. Textual similarity is lexical, not semantic. Repeated pairwise comparisons within cells are dependent and must not be treated as independent observations. The analysis plan and protocol are retrospective, not preregistered.
 
 The project does not directly measure consciousness or subjective experience and does not assume that a model has privileged access to its internal computations.
 
