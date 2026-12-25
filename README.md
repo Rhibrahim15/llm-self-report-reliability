@@ -34,6 +34,7 @@ The completed main experiment evaluates one pinned Qwen3 model configuration. It
 - [Annotation guidelines v0.3](docs/annotation_guidelines.md) — five-category operational codebook and annotation workflow.
 - [Main experiment data and analysis status](docs/main_experiment_data_analysis_status.md).
 - [Methodology and results audit](docs/methodology_and_results_audit.md) — traceability checks, documentation conflicts, and corrections.
+- [Data provenance and checksums](docs/data_provenance_and_checksums.md) — raw-file hashes, collection manifest, structural audit, and cross-file comparison.
 
 ## Literature review
 
