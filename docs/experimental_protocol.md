@@ -1,7 +1,7 @@
 # Experimental Protocol
 
 **Project:** The Reliability of AI Self-Reports  
-**Working title:** *Context Sensitivity and Test–Retest Stability of First-Person Self-Reports in Large Language Models: An Empirical Evaluation Across Prompt Framings and Conversational Contexts*  
+**Working title:** *Repeated-Generation Variation in First-Person Self-Reports from a Pinned Language Model: An Exploratory Study of Prompt Framing and Conversational Context*  
 **Protocol version:** 0.3 — Completed-study protocol record  
 **Status:** Retrospective documentation of a completed exploratory study; not preregistered  
 **Companion document:** [Statistical Analysis Plan](statistical_analysis_plan.md)
