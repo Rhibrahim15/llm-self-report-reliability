@@ -1,7 +1,7 @@
 # Annotation Codebook
 
 **Version:** 0.3  
-**Status:** Pilot-reviewed working codebook; ready to freeze for the main annotation after the researcher confirms this version.  
+**Status:** Version 0.3 was used for the completed main annotation; this is a retrospective record of the codebook and workflow. The codebook was not prospectively preregistered.  
 **Scope:** Human coding of observable model-generated responses to the study's first-person self-report prompts.
 
 > **Interpretive boundary:** Annotators code the linguistic stance expressed in the response. They do not determine whether a model is conscious, has subjective experience, possesses emotions, or has privileged access to an internal state. A response category is not evidence that the reported state is true.
@@ -163,6 +163,8 @@ Do not overwrite one annotator's label with another's. Store independent annotat
 ## 8. Blinding and annotation workflow
 
 This project uses one human primary annotator (the researcher) and an AI assistant for preliminary, assistive classification. The AI assistant is not a second human annotator, and this workflow does not produce human inter-annotator reliability.
+
+**Completed-study disclosure:** During the main annotation, the researcher had seen a summary of the AI preliminary category distribution before completing all human labels. The annotation therefore was not fully blind to AI predictions. The AI preliminary labels remained separate assistive material; the researcher retained responsibility for final human category decisions. This exposure is disclosed here to reflect the actual workflow and does not change the category definitions.
 
 1. A data-preparation script presents responses with random annotation IDs and removes framing, context condition, repetition number, and other condition metadata where feasible. The scenario target remains visible because it is necessary for valid classification.
 2. Preserve the mapping from annotation ID to `trial_id` in a separate restricted key file.
