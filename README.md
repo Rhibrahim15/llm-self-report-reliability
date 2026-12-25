@@ -20,10 +20,10 @@ The exploratory textual analysis includes response-length summaries, within-cell
 
 ## Research questions
 
-1. How does prompt framing influence the distribution and content of first-person self-report categories?
-2. How does standardised conversational context influence those reports?
-3. How stable are reports across repeated generations under identical conditions?
-4. How do wording, qualifications, and explanations vary even when the broad reporting category remains the same?
+1. What categorical stances were observed across the four scenarios, three framings, and two context conditions?
+2. Was there any observed categorical variation across conditions? (No: all 240 responses were annotated as `denies`, so framing/context effects on category probabilities are not estimable.)
+3. How much lexical variation was observed among repeated responses within each condition cell?
+4. What can and cannot be inferred from the relationship between a common categorical label and lexical variation?
 
 The completed main experiment evaluates one pinned Qwen3 model configuration. It does not support claims about all language models or model families.
 
@@ -33,6 +33,7 @@ The completed main experiment evaluates one pinned Qwen3 model configuration. It
 - [Statistical Analysis Plan v0.2](docs/statistical_analysis_plan.md) — retrospective exploratory analysis plan; not preregistered.
 - [Annotation guidelines v0.3](docs/annotation_guidelines.md) — five-category operational codebook and annotation workflow.
 - [Main experiment data and analysis status](docs/main_experiment_data_analysis_status.md).
+- [Methodology and results audit](docs/methodology_and_results_audit.md) — traceability checks, documentation conflicts, and corrections.
 
 ## Literature review
 
