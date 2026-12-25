@@ -45,6 +45,7 @@ The completed main experiment evaluates one pinned Qwen3 model configuration. It
 - [Methods](manuscript/methods.md) — study design, model configuration, conditions, annotation, and analysis.
 - [Results](manuscript/results.md) — descriptive findings and interpretation boundaries.
 - [Related work](manuscript/related_work.md) — literature review draft.
+- [Discussion](manuscript/discussion.md) — interpretation, limitations, and future directions draft.
 
 ## Analysis outputs
 
