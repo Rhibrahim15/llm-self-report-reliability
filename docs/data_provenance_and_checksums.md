@@ -39,7 +39,7 @@ The referenced Git commit was retrieved from GitHub and exists. Its commit messa
 
 ## Structural audit of the raw JSONL
 
-The raw JSONL was parsed and checked:
+The raw JSONL was parsed and checked. The nested generation seed field—not a top-level field—was used for seed uniqueness validation:
 
 | Check | Result |
 |---|---:|
