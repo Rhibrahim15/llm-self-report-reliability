@@ -104,8 +104,8 @@
 - **Methods page:** https://camberg23.github.io/self-reports/methods.html
 - **Data/code link:** https://github.com/camberg23/self-reports
 - **Project description:** The page describes a cross-lab evaluation of frontier models from Anthropic, OpenAI, Google, and xAI, using eight phrasings and multiple context conditions with repeated API queries.
-- **Methods page details:** Public API runs were conducted June–August 2026; the scoring pipeline uses one LLM judge for categorical verdicts and a separate extraction step for stated probabilities; a second judge re-scores a stratified sample. Cell sizes vary because some pre-identified cells were deliberately sampled more deeply.
-- **Reported limitations:** Modest per-cell sample sizes, judge dependence, stated probabilities are verbal outputs rather than calibrated beliefs, version comparisons confound training era and capability, and API settings do not reproduce all deployed product contexts.
+- **Methods page details (checked 25 December 2026):** The current methods page describes 30 models across four labs, called through public APIs in June–August 2026. Grid A uses eight phrasings; Grid B uses ten contexts with one fixed question. A Claude Sonnet 4.6 judge assigns a three-way verdict and a separate extractor records stated probabilities. A GPT-5.5 judge re-scores a stratified sample, but the public methods page's displayed agreement value is blank; do not quote an agreement statistic without checking the raw source. Cell sizes vary: the standard battery began at n=6, selected pre-identified cells were deepened to n=15, and selected steering replications used n=10.
+- **Reported limitations:** Judge dependence (including possible shared bias across LLM judges), stated probabilities are verbal outputs rather than calibrated beliefs, version comparisons confound training era and capability, API settings do not reproduce all deployed product contexts, and the prompt language/sampling breadth are limited. The current methods page reports 30 models; the repository README has previously shown a smaller 25-model snapshot. Treat counts as versioned and cite the dated methods-page snapshot rather than silently combining website and repository versions.
 - **Relevance:** This is a particularly close comparison for prompt wording, context effects, repeated sampling, and the interpretation of verbal self-reports.
 - **Critical appraisal required:** The project page is an author-hosted research website, not by itself evidence of peer review. Inspect its raw data, prompts, code, sampling schedule, and scoring validation before relying on its conclusions. Note that the landing page's headline model count and the methods page's description should be reconciled against the actual data before quoting a final model total.
 
@@ -156,3 +156,16 @@ Before drafting the literature review section, complete the following:
 - Lindsey, J. (2025). Emergent Introspective Awareness in Large Language Models. Anthropic Transformer Circuits. https://transformer-circuits.pub/2025/introspection/
 - Zhuo, J., Zhang, S., Fang, X., Duan, H., Lin, D., & Chen, K. (2024). ProSA: Assessing and Understanding the Prompt Sensitivity of LLMs. *Findings of EMNLP 2024*, 1950–1976. https://doi.org/10.18653/v1/2024.findings-emnlp.108
 
+
+
+## 9. Additional source checks completed (25 December 2026)
+
+The literature matrix contains 18 distinct records after duplicate repeatability papers were consolidated. Several records have now been checked against their primary publisher or repository pages:
+
+- **Brucks and Toubia (2025):** PLOS ONE confirms five full-factorial experiments and systematic effects of order, labels, framing, and justification. Their tasks are similarity evaluations, not self-report experiments. https://doi.org/10.1371/journal.pone.0319159
+- **Dubois et al. (2026):** arXiv v4 (29 July 2026) confirms the nested factorial comparison of questions/non-questions, certainty, I/user perspective, and affirmation/negation. The paper studies sycophancy, not subjective-experience self-report reliability. https://arxiv.org/abs/2602.23971
+- **Blandfort and Pawar (2026):** arXiv confirms nine behavioural evaluations; direct self-prediction r=+0.04, item-informed self-prediction r=+0.24, and generic-agent item-informed prediction r=+0.28. First-person framing shifts reports in a flattering direction in their tested behaviours. This is behavioural self-prediction, not a consciousness test. https://arxiv.org/abs/2609.09899
+- **Shyr et al. (2026):** JAMIA distinguishes semantic/internal repeatability from semantic/internal reproducibility and validates semantic scores against human ratings. The reported Spearman correlations are 0.88 for repeatability and 0.66 for reproducibility; the illustrative clinical use case does not make repeatability equivalent to accuracy. https://doi.org/10.1093/jamia/ocag186
+- **Vaidya and Saini (2026):** MethodsX describes 20 input texts, five independent responses per input, embedding-based semantic similarity, structural features, and a Composite Consistency Score. It is a protocol example, not a universal justification for five repetitions. https://doi.org/10.1016/j.mex.2026.104069
+
+These are source-level checks, not a systematic review. Full-text depth differs by source; the cross-lab project and direct self-report papers remain priority targets for deeper appraisal.
