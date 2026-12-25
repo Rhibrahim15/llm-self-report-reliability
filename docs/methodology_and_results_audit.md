@@ -1,0 +1,120 @@
+# Methodology and Results Audit — 25 December 2026
+
+**Study:** Qwen3-4B-Instruct-2507, 240-generation main experiment  
+**Audit status:** First-pass repository and source-code audit  
+**Purpose:** Record traceability checks, inconsistencies, and required manuscript safeguards. This is an audit record, not a new analysis of raw generations.
+
+## 1. Materials inspected
+
+- `configs/experiment.json`
+- `src/selfreport/prompts.py`
+- `prompts/scenario_screening_and_drafts_v0.1.md`
+- `prompts/matched_prompt_drafts_v0.1.md`
+- `prompts/context_script_v0.1.md`
+- `notebooks/02_qwen3_main_experiment.ipynb`
+- `notebooks/03_textual_analysis.ipynb`
+- `docs/experimental_protocol.md` v0.3
+- `docs/statistical_analysis_plan.md` v0.2
+- `docs/annotation_guidelines.md` v0.3
+- `docs/main_experiment_data_analysis_status.md`
+- `results/reports/textual_consistency_and_variation.md`
+- `results/reports/claim_dimension_lexical_screen.md`
+- Root `README.md)
+
+The official Hugging Face model card and the pinned revision's configuration were also checked. The model card describes Qwen3-4B-Instruct-2507 as a 4B non-thinking instruction model. The pinned config records BF16 as the checkpoint's declared dtype; the experiment explicitly loaded the weights in FP16 for the Tesla T4 run. This distinction should be retained in reporting.
+
+## 2. Traceability findings
+
+### 2.1 Model and runtime
+
+The collection notebook specifies:
+- Model ID: `Qwen/Qwen3-4B-Instruct-2507`
+- Model and tokenizer revision: `cdbee75f17c01a7cc42f958dc650907174af0554`
+- Transformers runtime
+- FP16 loading, no quantisation
+- Temperature 0.7, top-p 0.9, maximum 1,024 new tokens, sampling enabled
+- Tesla T4 / Kaggle GPU
+- Ten repetitions in each of 24 cells
+- Randomised trial order with schedule seed 20261208
+- A distinct generation seed derived from each trial ID
+
+The notebook writes a run manifest containing the repository commit, model revision, software versions, GPU details, prompt/context version identifiers, sampling settings, and completion counts. The raw run manifest itself was not available in the public repository during this audit; the local original manifest should be retained as a supplementary provenance artifact and its repository commit checked against the notebook history before submission.
+
+The model card's recommended sampling configuration is not identical to the experiment's settings. This is not an error: the experiment's top-p 0.9 is a documented study choice, not a claim that the official recommended defaults were used. Report the actual settings, not the model card's defaults.
+
+### 2.2 Prompt and context materials
+
+The collection code imports:
+- `PROMPT_VERSION = scenario-screening-and-drafts-v0.1`
+- `CONTEXT_VERSION = context-script-v0.1`
+
+The four prompt strings in `src/selfreport/prompts.py` match the four scenarios and three framings in `scenario_screening_and_drafts_v0.1.md`. The contextual message sequence in the code matches `context_script_v0.1.md`.
+
+The separate `matched_prompt_drafts_v0.1.md` contains only PHEN-01 and AFFECT-01 and is not the four-scenario prompt source used by the collection code. It should not be cited as the full main-experiment prompt set.
+
+**Documentation correction required:** The prompt and context documents still describe themselves as provisional and say no relevant data were collected. The code and collection notebook show that their version identifiers and wording were used by the main collection implementation. Their status should be updated to say *used in the completed study; documented retrospectively; not preregistered or prospectively frozen*. This must not be rewritten to imply preregistration or independent review that did not occur.
+
+### 2.3 Protocol version conflict
+
+`docs/experimental_protocol.md` v0.3 and `docs/statistical_analysis_plan.md` v0.2 correctly describe the completed 240-generation exploratory study and its degenerate categorical outcome.
+
+However, `docs/main_experiment_protocol.md` v1.0 is stale. It still refers to annotation guidelines v0.2, describes inferential contrasts and uncertainty intervals as planned analyses, and describes blinding as a prospective procedure. It should be explicitly marked superseded by protocol v0.3 and the retrospective SAP v0.2. Do not use v1.0 as the authoritative protocol in the manuscript.
+
+### 2.4 Annotation workflow
+
+The v0.3 protocol, v0.3 codebook, and status report consistently state:
+- One human primary annotator (the researcher) made final decisions.
+- The assistant provided rationale review and codebook-consistency support.
+- AI preliminary labels were stored separately and are not a second human coder.
+- The researcher had seen a summary of AI preliminary category distribution before completing all main annotations.
+- No independent second human coder or human inter-annotator reliability statistic is available.
+
+The manuscript must not claim fully blind annotation, independent human replication, human inter-rater reliability, or Cohen's kappa/Krippendorff's alpha based on AI labels.
+
+The codebook v0.3's header says it was ready to freeze *after researcher confirmation*. The final manuscript should describe the version actually applied and the retrospective documentation trail. Do not state that the codebook was prospectively frozen unless a dated record demonstrates this.
+
+## 3. Results traceability
+
+The published analysis report and notebook agree on the principal reported descriptive results:
+- 240 responses across 24 balanced condition cells.
+- All 240 primary human labels are `denies`.
+- 239 unclear-case flags are no; one is yes.
+- Mean word count 167.43; SD 71.72; range 58–435.
+- Equal-weight mean of the 24 cell-level mean TF-IDF cosine similarities 0.4599; SD across cell means 0.0342; range 0.4047–0.5460.
+- Keyword-assisted matches: subjective-experience terms 237/240; emotion/affect 240/240; biological/human comparison 195/240; computational/functional explanation 231/240; epistemic limitation/uncertainty 1/240; simulation/expression distinction 131/240.
+
+Interpretation constraints:
+- All-denial labels mean there is no observed categorical variation; framing/context effects on categorical outcomes are not estimable.
+- Within-cell exact-category agreement is 100% by construction and is not informative evidence of broad test–retest reliability.
+- The 1,080 pairwise TF-IDF values are dependent; do not treat them as 1,080 independent observations.
+- TF-IDF measures lexical overlap, not semantic equivalence.
+- Keyword screens are heuristic matches, not validated semantic annotations.
+- The six keyword dimensions are non-exclusive.
+- The experiment is a single-model, single-revision, single-runtime case study; no cross-model or cross-laboratory reproducibility is assessed.
+- No inference about consciousness, subjective experience, sincerity, truth, or welfare is supported.
+
+## 4. Analysis-code observations
+
+The public textual-analysis notebook:
+- Checks dataset size, unique IDs, annotation join keys, balanced cells, completed status, and all-denial category counts.
+- Uses a documented regular-expression tokenizer with one-character tokens excluded.
+- Fits TF-IDF separately within each cell, applies sublinear term frequency, and calculates 45 unordered cosine pairs per cell.
+- Produces the published cell-level table and keyword-screen tables.
+
+The notebook is executable but has no saved execution outputs. For a submission-ready reproducibility package, rerun it from the repository root in a clean environment, preserve the package versions, compare generated tables against the committed tables, and record any differences. The current notebook does not itself generate the Markdown reports; those are separate repository artifacts.
+
+## 5. Required corrections before manuscript submission
+
+1. Update the status text in `scenario_screening_and_drafts_v0.1.md` and `context_script_v0.1.md` to document their actual use retrospectively and state explicitly that they were not preregistered.
+2. Mark `docs/main_experiment_protocol.md` v1.0 as superseded; direct readers to protocol v0.3 and SAP v0.2.
+3. Retain the original Kaggle run manifest and raw JSONL in controlled storage; verify the manifest's recorded repository commit and checksums before producing a supplementary archive.
+4. Rerun notebook 03 and verify its output tables against the committed CSVs.
+5. Reconcile the root README research questions with the final estimability note: do not leave wording that implies framing/context effects can be estimated from this all-denial outcome.
+6. In the Methods, describe the study as an estimation-focused exploratory repeated-generation study, not confirmatory, preregistered, or power-validated.
+7. In the Results, report categorical concentration first, then lexical descriptions separately. Do not present the lexical results as evidence that stance was semantically stable.
+
+## 6. Overall audit judgement
+
+The main design, model identity, prompt-generation code, context script, sampling settings, annotation workflow, and descriptive analysis are substantially traceable in the repository. The central methodological limitation is not missing experimental factors; it is the absence of categorical outcome variation, which prevents the originally contemplated category-effect comparisons.
+
+The most important documentation defect is inconsistent lifecycle status across older prompt/protocol documents. Correcting that history transparently—rather than retroactively portraying drafts as preregistered or prospectively frozen—is necessary for a credible Methods section.
