@@ -160,7 +160,7 @@ Before drafting the literature review section, complete the following:
 
 ## 9. Additional source checks completed (25 December 2026)
 
-The literature matrix contains 18 distinct records after duplicate repeatability papers were consolidated. Several records have now been checked against their primary publisher or repository pages:
+The literature matrix contains 20 distinct records after the Lindsey publication/preprint duplicate was consolidated and the two Butlin consciousness-assessment sources were added. Several records have now been checked against their primary publisher or repository pages:
 
 - **Brucks and Toubia (2025):** PLOS ONE confirms five full-factorial experiments and systematic effects of order, labels, framing, and justification. Their tasks are similarity evaluations, not self-report experiments. https://doi.org/10.1371/journal.pone.0319159
 - **Dubois et al. (2026):** arXiv v4 (29 July 2026) confirms the nested factorial comparison of questions/non-questions, certainty, I/user perspective, and affirmation/negation. The paper studies sycophancy, not subjective-experience self-report reliability. https://arxiv.org/abs/2602.23971
