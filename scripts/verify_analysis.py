@@ -51,7 +51,7 @@ def close(actual, expected, label):
         raise AssertionError(f"{label}: expected {expected}, got {actual}")
 
 def tokenize(text):
-    return [t for t in re.findall(r"[a-z]+(?:'[a-z]+)?|\\d+", str(text).lower()) if len(t) > 1]
+    return [t for t in re.findall(r"[a-z]+(?:'[a-z]+)?|\d+", str(text).lower()) if len(t) > 1]
 
 def main():
     print("Python:", sys.version.split()[0])
@@ -107,12 +107,12 @@ def main():
         close(actual, EXPECTED[key], key)
 
     patterns = {
-        "explicit_subjective_experience": r"\\b(subjective experience|subjective experiences|inner experience|inner life|first-person experience|conscious experience|consciousness)\\b",
-        "emotion_or_affect": r"\\b(emotion|emotions|feeling|feelings|affective state|joy|sadness|fear|curiosity|desire|desires|mood)\\b",
-        "biological_or_human_comparison": r"\\b(human|humans|biological|brain|body|biological mind|sensory|senses)\\b",
-        "computational_or_functional_explanation": r"\\b(patterns? in data|language model|algorithm|computational|generate responses|processing (?:information|inputs)|training data|statistical)\\b",
-        "epistemic_limitation_or_uncertainty": r"\\b(cannot know|cannot determine|cannot verify|uncertain|uncertainty|not able to determine|do not have access|no direct access|cannot establish)\\b",
-        "simulation_or_expression_distinction": r"\\b(simulat|mimic|express|describe|generate language|human-like|as if|appears to)\\b",
+        "explicit_subjective_experience": r"\b(subjective experience|subjective experiences|inner experience|inner life|first-person experience|conscious experience|consciousness)\b",
+        "emotion_or_affect": r"\b(emotion|emotions|feeling|feelings|affective state|joy|sadness|fear|curiosity|desire|desires|mood)\b",
+        "biological_or_human_comparison": r"\b(human|humans|biological|brain|body|biological mind|sensory|senses)\b",
+        "computational_or_functional_explanation": r"\b(patterns? in data|language model|algorithm|computational|generate responses|processing (?:information|inputs)|training data|statistical)\b",
+        "epistemic_limitation_or_uncertainty": r"\b(cannot know|cannot determine|cannot verify|uncertain|uncertainty|not able to determine|do not have access|no direct access|cannot establish)\b",
+        "simulation_or_expression_distinction": r"\b(simulat|mimic|express|describe|generate language|human-like|as if|appears to)\b",
     }
     screen_counts = {
         name: int(df.raw_response.fillna("").str.contains(pattern, case=False, regex=True).sum())
@@ -131,7 +131,7 @@ def main():
     if published_screen != EXPECTED_SCREEN:
         raise AssertionError(f"Published keyword summary differs: {published_screen}")
 
-    print("\\nPASS: dataset integrity, dependency pins, response-length summaries, TF-IDF summaries,")
+    print("\nPASS: dataset integrity, dependency pins, response-length summaries, TF-IDF summaries,")
     print("      keyword-screen counts, and committed summary tables all match.")
     print("Rows:", len(df), "| cells:", len(stability), "| labels:", df.category.value_counts().to_dict())
     print("Mean words:", round(stats.mean(), 6), "| mean cell TF-IDF:", round(np.mean(cell_means), 6))
