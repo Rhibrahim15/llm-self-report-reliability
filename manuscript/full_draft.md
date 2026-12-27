@@ -334,7 +334,7 @@ The entries below correspond to works cited in the current manuscript draft. Pub
    Preprint; peer-review status not established.
 
 2. Berg, C. (2026). *Is it like anything to be you? A standardized cross-lab experiment on AI self-report*. Author-hosted research project, methods and data pages. https://camberg23.github.io/self-reports/  
-   Public project; peer-review status not established. The live methods page was checked on 25 December 2026. Its landing-page headline and rendered model statistic differ, and its displayed scored-response and judge-agreement fields are blank; this manuscript therefore does not quote a total response count or judge-agreement coefficient.
+   Public project; peer-review status not established. The live public site was checked on 27 December 2026 and reported 30 models, four labs, 5,902 scored responses, eight phrasings, fifteen context conditions, and second-judge verdict agreement of 95.3% on 150 responses (reported κ = 0.904). These are mutable, author-reported project statistics and should be rechecked before submission; peer-review status is not established.
 
 3. Brucks, M., & Toubia, O. (2025). Prompt architecture induces methodological artifacts in large language models. *PLOS ONE, 20*(4), e0319159. https://doi.org/10.1371/journal.pone.0319159
 
