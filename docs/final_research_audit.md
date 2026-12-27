@@ -65,14 +65,16 @@ The bibliography includes the closest empirical comparators and relevant methodo
 ## 7. Remaining work before submission
 
 1. Run the notebook and analysis from a clean environment with dependencies installed from `requirements-analysis.txt`, preferably in a fresh Kaggle session or another network-enabled environment.
-2. Recheck all references against their primary publisher or repository records at submission time, including author lists, publication status, and version dates.
-3. Have an independent human reviewer inspect the annotation codebook and a sample of raw responses if feasible; report this as a review, not as retrospective inter-rater reliability.
-4. Preserve the retrospective/non-preregistered status and AI-assistance disclosure in any submitted version.
-5. Tailor the manuscript to a target venue's word, format, and data/code policies only after selecting the venue.
+2. Obtain an independent human review of the codebook and a blinded sample (ideally all 240 responses if feasible) with disagreements recorded. This would be a new supplementary review, not retrospective inter-rater reliability for the original annotation process.
+3. Decide whether to publish the raw response JSONL, provide a redacted release, or offer controlled access; currently only the processed analysis dataset and annotation master are public.
+4. Run the corrected analysis in a fresh environment with pinned dependencies and archive the environment details and run log. The current rerun used an environment that already had the pinned versions; the Kaggle network failure prevented a fresh dependency installation.
+5. Select a target venue and apply its article type, word limit, reference style, ethics, data availability, and code-submission requirements.
+6. Preserve the retrospective/non-preregistered status, one-human-annotator limitation, and AI-assistance disclosure in any submitted version.
 
 ## Overall status
 
 **Research data collection and exploratory analysis:** complete.  
 **Descriptive analysis reproduction using pinned versions:** reproduced.  
 **Fresh clean-environment installation/rerun:** pending due execution-environment network restriction.  
-**Manuscript:** full exploratory draft assembled; final external review and venue-specific preparation remain.
+**Bibliographic source check:** principal primary records checked on 27 December 2026; live author-hosted project statistics are dated and qualified. The bibliography and integrated manuscript have been synchronized.
+**Manuscript:** complete exploratory draft assembled and editorially revised; not yet submission-ready pending independent annotation review, data-availability decision, clean-environment rerun, and venue-specific preparation.
