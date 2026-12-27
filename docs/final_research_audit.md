@@ -58,7 +58,7 @@ A separate fresh virtual environment could not install dependencies because the 
 
 ## 6. Literature and manuscript checks
 
-The focused narrative review distinguishes direct self-report studies from functional-introspection work, consciousness-indicator frameworks, prompt-sensitivity and sycophancy research, and repeatability methods. It is not a systematic or exhaustive review.
+The focused narrative review distinguishes direct self-report studies from functional-introspection work, consciousness-indicator frameworks, prompt-sensitivity and sycophancy research, and repeatability methods. Primary records were rechecked on 27 December 2026 for the principal cited sources. The review remains narrative and purposive, not systematic or exhaustive. The Berg cross-lab project is mutable and author-hosted, so its reported figures are dated and explicitly qualified.
 
 The bibliography includes the closest empirical comparators and relevant methodological sources. Blandfort and Pawar (2026) is included as an adjacent preprint on behavioural self-prediction, not as a study of subjective-experience reports. Dubois et al. (2026) and Geng et al. (2025) are also preprints and are used only as methodological comparators for framing and context sensitivity.
 
