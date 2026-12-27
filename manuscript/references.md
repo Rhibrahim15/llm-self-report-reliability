@@ -26,7 +26,8 @@ The entries below correspond to works cited in the current manuscript draft. Pub
 
 9. Hua, A., Tang, K., Gu, C., Gu, J., Wong, E., & Qin, Y. (2025). Flaw or artifact? Rethinking prompt sensitivity in evaluating LLMs. In *Proceedings of EMNLP 2025*, 19889–19899. https://doi.org/10.18653/v1/2025.emnlp-main.1006
 
-10. Kaiser, C., & Enderby, S. (2026). No reliable evidence of self-reported sentience in small large language models. In *Proceedings of the 48th Annual Conference of the Cognitive Science Society*. https://escholarship.org/uc/item/20q7439h
+10. Kaiser, C., & Enderby, S. (2026). No reliable evidence of self-reported sentience in small large language models. In *Proceedings of the 48th Annual Conference of the Cognitive Science Society, 48*(0). https://escholarship.org/uc/item/20q7439h  
+    Peer-reviewed proceedings paper.
 
 11. Lindsey, J. (2025). *Emergent introspective awareness in large language models*. Transformer Circuits. https://transformer-circuits.pub/2025/introspection/  
     Author-hosted research publication dated 29 October 2025. A related arXiv version appeared in January 2026 (arXiv:2601.01828); these are two records for the same work, not independent studies.
@@ -39,5 +40,5 @@ The entries below correspond to works cited in the current manuscript draft. Pub
 
 15. Zhuo, J., Zhang, S., Fang, X., Duan, H., Lin, D., & Chen, K. (2024). ProSA: Assessing and understanding the prompt sensitivity of LLMs. In *Findings of EMNLP 2024*, 1950–1976. https://doi.org/10.18653/v1/2024.findings-emnlp.108
 
-16. Blandfort, P., & Pawar, U. (2026). *Strangers to themselves: What language models say about themselves is generic*. arXiv:2609.09899. https://arxiv.org/abs/2609.09899
-   Preprint; peer-review status not established. This study concerns behavioural self-prediction, not subjective-experience reports.
+16. Blandfort, P., & Pawar, U. (2026). *Strangers to themselves: What language models say about themselves is generic*. arXiv:2609.09899. https://arxiv.org/abs/2609.09899  
+    Preprint; peer-review status not established. This study concerns behavioural self-prediction, not subjective-experience reports.
