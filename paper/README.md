@@ -1,9 +1,9 @@
 # LaTeX manuscript
 
-This directory contains the typeset research manuscript.
+This directory contains the typeset research manuscript and its reproducible source.
 
 ## Files
-- `main.tex`: article source, including study-design and outcome figures drawn with TikZ.
+- `main.tex`: article source, including the study-design diagram and cell-level result plots.
 - `references.bib`: BibTeX bibliography.
 - `Makefile`: local build and cleanup commands.
 
@@ -16,7 +16,17 @@ make -C paper
 
 The output is `paper/main.pdf`. Clean auxiliary files with `make -C paper clean`.
 
-A GitHub Actions workflow compiles the PDF and uploads it as a workflow artifact when manuscript sources change.
+A GitHub Actions workflow compiles the PDF after manuscript changes and uploads it as the `exploratory-research-manuscript` artifact. The workflow removes nonessential PDF metadata and retains the title, author, and subject fields. The AI-assistance disclosure in the manuscript remains part of the research record.
+
+## Manuscript presentation
+The manuscript uses first-person singular where the author describes their own research actions. It includes:
+- the balanced 4 × 3 × 2 repeated-generation design diagram;
+- the observed primary annotation distribution;
+- a 24-cell plot of mean within-cell TF–IDF cosine similarity;
+- a 24-cell plot of mean response length with within-cell standard-deviation bars;
+- descriptive tables for response length, lexical similarity, and keyword-screen matches.
+
+The cell-level plots use the row order and values in `results/tables/textual_stability_by_cell.csv`. They are descriptive visualisations, not inferential tests.
 
 ## Status
 This is an exploratory research manuscript in preparation, not a peer-reviewed or published paper. The source reports the single-model scope, retrospective/non-preregistered design, one-human-annotator limitation, all-denial categorical outcome, and limits of lexical similarity and keyword screening.
