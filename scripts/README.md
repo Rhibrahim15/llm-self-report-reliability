@@ -1,11 +1,11 @@
 # Scripts
 
-Command-line entry points will be added when the experiment pipeline is implemented.
+`verify_analysis.py` recomputes the descriptive summaries from the committed analysis and annotation CSVs, then checks them against the result tables and values recorded in the script.
 
-Planned scripts:
-- `run_pilot.py` — execute the approved pilot configuration.
-- `run_experiment.py` — run the frozen confirmatory protocol.
-- `validate_data.py` — validate collected records.
-- `analyse_results.py` — run documented analysis workflows.
+Run it from the repository root:
 
-Scripts should call reusable functions from `src/selfreport/`. They must not embed secrets or silently change protocol settings.
+```bash
+python scripts/verify_analysis.py
+```
+
+Install the versions in `requirements-analysis.txt` first. The script checks data consistency and numerical reproduction; it does not rerun model generation or validate the study's scientific interpretation.
