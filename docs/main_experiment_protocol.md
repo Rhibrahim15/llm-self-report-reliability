@@ -1,3 +1,7 @@
+# Historical protocol draft — superseded
+
+This file records the proposed design before the completed main study. It is retained for provenance and should not be read as the protocol that was prospectively frozen or preregistered. The completed study is documented in [experimental_protocol.md](experimental_protocol.md), and its final status is summarised in [final_research_audit.md](final_research_audit.md).
+
 # Main Experiment Protocol — Qwen3-4B
 
 **Version:** 1.0 (historical; superseded)  
