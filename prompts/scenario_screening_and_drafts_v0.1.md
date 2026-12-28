@@ -127,4 +127,4 @@ The researcher approved the initial PHEN-01 and AFFECT-01 wording as understanda
 
 **Retrospective use record:** The four scenarios and 12 prompt variants in this document match the prompt strings used by `src/selfreport/prompts.py` under version identifier `scenario-screening-and-drafts-v0.1` for the completed main study. This documents what was used; it does not imply prospective freezing, preregistration, or independent reviewer validation.
 
-**Next step:** Obtain an independent wording/construct review, then conduct a small feasibility pilot to test clarity, category usability, and whether PHEN-02/AFFECT-02 add meaningful coverage beyond their broad anchors. Final scenario count must be decided before the sample-size simulation and confirmatory protocol freeze.
+**Current status:** These 12 prompt variants were used in the completed main study. The wording review and pilot described above were not completed as prospective validation steps. The text is retained as the record of the prompts used; it should not be edited in place.
