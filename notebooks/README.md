@@ -1,16 +1,10 @@
 # Notebooks
 
-## Current notebooks
+The notebooks record the project's compute checks, pilot work, main data collection and text analysis.
 
-- `00_free_gpu_feasibility.ipynb` — records the actual free notebook hardware/runtime and runs the lightweight software tests. It does not load model weights or collect self-report responses.
+- `00_free_gpu_feasibility.ipynb` — checked the available free notebook runtime.
+- `01_qwen3_exploratory_pilot.ipynb` — exploratory pilot.
+- `02_qwen3_main_experiment.ipynb` — main 240-generation collection.
+- `03_textual_analysis.ipynb` — response-length, lexical-similarity and keyword-screen analyses.
 
-## Rules
-
-- Use free compute only unless the research budget is explicitly revised.
-- Record the actual accelerator, memory, runtime, package versions, and session constraints.
-- Do not assume GPU availability or a particular GPU model.
-- Pin model revisions and software dependencies before any model-based pilot.
-- Checkpoint progress so a notebook interruption does not lose completed trial records.
-- Keep secrets out of notebooks, outputs, and Git.
-- Keep feasibility checks, exploratory pilot data, and confirmatory data clearly separated.
-- Do not report model outputs as experimental findings until the design and collection protocol have been approved.
+The pilot and main study are separate. The main experiment used the pinned model revision recorded in the protocol. Notebook outputs should be interpreted alongside the audit and data-provenance documents; a notebook run alone is not evidence of independent replication.
