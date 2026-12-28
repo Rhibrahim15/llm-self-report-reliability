@@ -1,37 +1,27 @@
-# Research Charter
+# Research charter
 
 ## Project
+
 The Reliability of AI Self-Reports
 
-## Working Research Title
-Context Sensitivity and Test–Retest Stability
-of First-Person Self-Reports in Large Language Models
+## Research question
 
-## Research Area
-Digital Minds, AI Introspection and AI Welfare
+How do first-person self-reports from a specified language model vary across repeated generations, prompt framings and a defined conversational context?
 
-## Research Type
-Empirical Research
+## Study completed
 
-## Research Motivation
-Investigate how consistently language models
-produce first-person reports about subjective
-experience under controlled experimental
-conditions.
+The main study used Qwen/Qwen3-4B-Instruct-2507 at revision `cdbee75f17c01a7cc42f958dc650907174af0554`. It crossed four scenario prompts, three framings and two context conditions, with ten generations per cell (240 responses).
 
-## Primary Objective
-Evaluate the effects of prompt framing,
-conversational context and repeated trials
-on language model self-reports.
+All 240 primary human annotations were `denies`. The study therefore describes the observed category and variation in wording; it cannot estimate framing or context effects on category probabilities.
 
-## Scientific Boundary
-Behavioural consistency does not establish
-subjective experience or consciousness.
+## Scope
 
-## Research Principles
-- Reproducibility
-- Scientific transparency
-- Ethical research
-- Accurate attribution
-- No fabricated results
-- Explicit limitations
+The project concerns observable model outputs. It does not directly measure subjective experience, consciousness or welfare, and the results should not be used to infer that the model has or lacks these properties.
+
+## Working principles
+
+- Keep model, prompt, context and generation settings traceable.
+- Preserve source data and record transformations.
+- Distinguish human annotation from AI-assisted review.
+- Report the retrospective design and the limits of the sample.
+- Do not claim more than the data support.
