@@ -22,9 +22,20 @@ jobs:
           root_file: main.tex
           working_directory: paper
           args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
+      - name: Remove nonessential PDF metadata
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libimage-exiftool-perl
+          exiftool -overwrite_original -all= \
+            -Title="Repeated-Generation Variation in First-Person Self-Reports from a Pinned Language Model" \
+            -Author="Halifa Rabiu Ibrahim" \
+            -Subject="Exploratory empirical study of language-model self-report behaviour" \
+            paper/main.pdf
+          exiftool -Title -Author -Subject -Creator -Producer -CreateDate -ModifyDate paper/main.pdf
       - name: Upload compiled PDF
         uses: actions/upload-artifact@v4
         with:
           name: exploratory-research-manuscript
           path: paper/main.pdf
           if-no-files-found: error
+          retention-days: 30
