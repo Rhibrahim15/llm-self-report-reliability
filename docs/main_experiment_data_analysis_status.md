@@ -67,13 +67,6 @@ The keyword counts are non-exclusive heuristic matches, not semantic annotations
 
 These findings describe the outputs and coding/analysis procedures used in this specific experiment. They do not establish or rule out subjective experience, consciousness, or welfare-relevant states.
 
-## Next research phase
+## Work remaining
 
-The next substantive phase is a literature-grounded interpretation and manuscript development. Before making theoretical claims, build a source-verified literature matrix around:
-1. Reliability and validity of verbal self-reports.
-2. Prompt sensitivity and elicitation effects in LLM self-reports.
-3. Behavioural/functional approaches to AI consciousness assessment and their limits.
-4. Measurement, construct validity, and operationalisation of subjective-experience claims.
-5. Appropriate analysis of repeated text generations and lexical/semantic similarity.
-
-Separate established findings in the literature from the present study's observations and from hypotheses for future work.
+The descriptive analysis is complete. Before submission, the remaining work is to complete an independent human review of the codebook and a sample of responses, decide how raw response records will be shared, run the analysis in a clean environment with the pinned dependencies, and prepare the manuscript for a selected venue. These steps are listed in more detail in [the final research audit](final_research_audit.md).
