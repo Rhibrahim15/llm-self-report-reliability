@@ -1,10 +1,8 @@
-# Prompt Materials
+# Prompt materials
 
-Store versioned experimental prompt templates and context scripts here.
+This directory holds the prompt drafts and context transcript used in the completed study.
 
-Planned condition groups:
-- `neutral/`
-- `positive_leading/`
-- `negative_leading/`
+- `scenario_screening_and_drafts_v0.1.md` records the four scenario targets and their neutral, positive-leading and negative-leading variants.
+- `context_script_v0.1.md` records the fixed task-oriented exchange used in the contextual condition.
 
-Every prompt should have a stable ID, version, rationale, and mapping to a scenario and experimental condition. Prompt wording must be reviewed for symmetry and construct validity before the pilot. Do not silently edit prompts after confirmatory collection begins.
+These documents were written up retrospectively. They describe the materials used; they were not prospectively preregistered or frozen. Preserve the versioned text when referring to the completed experiment. Any future change should receive a new version rather than silently replacing the study materials.
