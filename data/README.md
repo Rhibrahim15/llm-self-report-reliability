@@ -1,20 +1,12 @@
-# Research Data
+# Data
 
-This directory is reserved for scenario materials, model outputs, processed records, and annotations.
+The repository contains two public CSV files for the completed 240-response study:
 
-Planned subdirectories:
-- `scenarios/` — versioned scenario definitions and prompt-condition mappings.
-- `raw/` — immutable raw model responses and collection metadata.
-- `processed/` — validated and transformed data derived from raw records.
-- `annotations/` — coded responses and annotation metadata.
+- `processed/Qwen3_Main_Experiment_240_Analysis_Dataset.csv` — analysis-ready records.
+- `annotations/Qwen3_Main_Experiment_240_Annotation_Master.csv` — primary human annotation records.
 
-## Data integrity
+The two files contain matching annotation IDs and response text. Their provenance and checksums are recorded in [the data audit](../docs/data_provenance_and_checksums.md).
 
-- Never fabricate or manually alter raw model outputs.
-- Preserve raw records and record every transformation.
-- Use stable IDs to link scenarios, conditions, models, and trials.
-- Document schema versions and data provenance.
-- Do not commit credentials, private information, or data that cannot legally be redistributed.
-- Check model, dataset, and provider terms before publishing outputs.
+Raw response JSONL files and the restricted ID-to-trial mapping key are not included. Their release or controlled-access status has not yet been decided.
 
-No experimental data have been collected at this stage.
+Do not edit the committed source records by hand. If a correction is necessary, document its reason, update the provenance record and regenerate any affected analysis outputs.
