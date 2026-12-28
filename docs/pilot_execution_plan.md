@@ -1,3 +1,7 @@
+# Pilot execution plan — historical
+
+This document records the proposed pilot workflow. The project later proceeded to the 240-response main study. The plan is retained as a historical record; it is not a statement of current authorisation or outstanding execution steps.
+
 # Exploratory Pilot Execution Plan
 
 **Status:** Approved exploratory pilot plan; not preregistered and not confirmatory.  
