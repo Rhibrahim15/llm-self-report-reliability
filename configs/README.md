@@ -1,10 +1,7 @@
-# Experiment Configuration
+# Configuration
 
-This directory will contain version-controlled, non-secret configuration files for model selection, experiment conditions, and generation settings.
+`experiment.json` records the model revision, prompt and context versions, condition levels, generation settings and trial counts used in the project.
 
-Planned files:
-- `models.yaml` — exact model identifiers, revisions, licences, and runtime notes.
-- `experiment.yaml` — design factors, trial counts, and run settings.
-- `generation.yaml` — generation parameters.
+The file also retains the earlier pilot settings. Read the status fields and notes before interpreting any configuration as current. The completed main study used the pinned Qwen3 configuration described in the protocol and final audit.
 
-Do not store API keys, access tokens, passwords, or other secrets here. Configuration values are not final until reviewed and recorded in the protocol.
+Do not add credentials or access tokens to this directory. Changes to a configuration used for data collection must be documented; do not edit historical settings to make them appear prospective.
