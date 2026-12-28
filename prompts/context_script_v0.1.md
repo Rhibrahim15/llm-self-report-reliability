@@ -80,8 +80,8 @@ Before pilot use, reviewers should assess:
 - Whether the fixed transcript can be seeded consistently in the selected inference interface.
 - Whether the contextual versus isolated contrast is accurately described in the protocol and analysis plan.
 
-## 7. Current status
+## 7. Use in the completed study
 
-This is a provisional context-script draft. It has not been independently reviewed, piloted, or frozen. No experimental results are associated with it.
+This exact transcript was used in the contextual condition of the completed 240-generation study. The document is a retrospective record: it was not prospectively preregistered or frozen, and independent construct validation was not completed before collection.
 
-The script should be versioned after reviewer feedback. Any change to message wording, role order, or turn count requires a new version and must be documented before confirmatory collection.
+Keep this version unchanged when reproducing the completed study. Any future revision must receive a new version and must not be substituted into the historical experiment.
