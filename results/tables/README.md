@@ -1,9 +1,9 @@
-# Results tables
+# Analysis tables
 
-CSV tables generated from the completed 240-response Qwen3 main dataset.
+The CSV files in this directory were generated from the completed 240-response dataset.
 
-- [Textual stability by condition cell](textual_stability_by_cell.csv)
-- [Claim-dimension screen summary](claim_dimension_screen_summary.csv)
-- [Response-level claim-dimension lexical screen](claim_dimension_lexical_screen.csv)
+- [Textual stability by condition cell](textual_stability_by_cell.csv) — response-length and within-cell TF–IDF summaries for 24 cells.
+- [Claim-dimension screen summary](claim_dimension_screen_summary.csv) — response counts for each keyword screen.
+- [Response-level claim-dimension screen](claim_dimension_lexical_screen.csv) — individual screen matches.
 
-The restricted annotation-ID-to-trial-ID mapping key is not stored here.
+Keyword-screen matches are non-exclusive literal/regular-expression matches. The restricted annotation-ID-to-trial-ID key is not included.
