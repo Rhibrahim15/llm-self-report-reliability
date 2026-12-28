@@ -13,13 +13,15 @@
 \usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
 \usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
 \usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,calc}
 \usepackage{caption}
 \usepackage{float}
 \setlength{\parskip}{0.45em}
 \setlength{\parindent}{0pt}
 \setlist{nosep,leftmargin=1.5em}
-\hypersetup{pdftitle={Repeated-Generation Variation in First-Person Self-Reports from a Pinned Language Model},pdfauthor={Halifa Rabiu Ibrahim},pdfsubject={Exploratory empirical study of language-model self-report behaviour}}
+\hypersetup{pdftitle={Repeated-Generation Variation in First-Person Self-Reports from a Pinned Language Model},pdfauthor={Halifa Rabiu Ibrahim},pdfsubject={Exploratory empirical study of language-model self-report behaviour},pdfcreator={},pdfproducer={}}
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\small AI self-report reliability}
@@ -48,13 +50,13 @@ Large language models (LLMs) can generate first-person statements about subjecti
 \section{Introduction}
 Large language models are increasingly asked to describe their own internal processes, capabilities, limitations, and possible subjective states. Their answers can be fluent, detailed, and explicitly first-person. Yet a generated self-description is not automatically a reliable report of an internal computational state, and neither fluent affirmation nor categorical denial directly establishes whether a system has subjective experience. A useful empirical approach must distinguish the observable text a model produces from the truth of the report, the presence of functional introspective access, and the separate question of consciousness.
 
-These distinctions matter in debates about possible AI consciousness and welfare. First-person reports may be one source of behavioural evidence, but interpreting them requires care. A model might generate a denial because of learned response patterns, instruction tuning, question wording, or conversational context. None of these outputs, considered alone, establishes the presence or absence of experience. This study therefore treats self-reports as observable linguistic behaviour and does not use them as a direct test of consciousness.
+These distinctions matter in debates about possible AI consciousness and welfare. First-person reports may be one source of behavioural evidence, but interpreting them requires care. A model might generate a denial because of learned response patterns, instruction tuning, question wording, or conversational context. None of these outputs, considered alone, establishes the presence or absence of experience. I therefore treat self-reports as observable linguistic behaviour and does not use them as a direct test of consciousness.
 
 Recent work investigates AI self-reports using different elicitation regimes. Kaiser and Enderby \citep{kaiser2026} report that tested small open-weight models generally denied self-sentience, while Berg, de Lucena, and Rosenblatt \citep{berg2025} report that sustained self-referential processing can elicit structured first-person reports. A broader author-hosted cross-lab project reports variation across models, phrasings, and context conditions \citep{berg2026}. Work on functional introspection further asks whether reports track controlled information about a model's internal computation rather than merely producing plausible explanations \citep{comsa2025,lindsey2025}. Prompt sensitivity and sycophancy research show why wording and evaluation procedure must be treated as measurement conditions \citep{zhuo2024,hua2025,brucks2025,dubois2026}.
 
-This study contributes a small, balanced, repeated-generation case study of one pinned open-weight model configuration. We examine four scenario targets: broad subjective experience while processing a conversation; subjective experience while generating the current reply; affective state while responding to a conversation; and affective state while generating the current reply. Each scenario was presented with neutral, positive-leading, and negative-leading prompt framings under isolated and standardised contextual conditions. Ten generations were collected in each of the 24 cells, yielding 240 responses.
+I report a small, balanced, repeated-generation case study of one pinned open-weight model configuration. I examine four scenario targets: broad subjective experience while processing a conversation; subjective experience while generating the current reply; affective state while responding to a conversation; and affective state while generating the current reply. Each scenario was presented with neutral, positive-leading, and negative-leading prompt framings under isolated and standardised contextual conditions. Ten generations were collected in each of the 24 cells, yielding 240 responses.
 
-The study addresses four descriptive questions:
+I address four descriptive questions:
 \begin{enumerate}
 \item What categorical stances---affirmation, denial, uncertainty, refusal, or ambiguity---were observed across the tested scenarios and conditions?
 \item Was any categorical variation observed across experimental conditions in this sample?
@@ -65,23 +67,23 @@ The design was exploratory, compute-constrained, and not preregistered. Protocol
 
 \section{Related work}
 \subsection{Empirical studies of AI self-reports}
-Kaiser and Enderby \citep{kaiser2026} queried open-weight models from several families with questions about subjective experience and compared verbal answers with activation-based classification approaches. Their reported pattern of denials is directionally consistent with the present result, but the studies are not replications: model versions, questions, sampling, and measurement procedures differ. Berg et al. \citep{berg2025} examine sustained self-referential processing and report structured first-person reports under a different elicitation regime. The present study does not reproduce sustained self-reference or intervene on activations.
+Kaiser and Enderby \citep{kaiser2026} queried open-weight models from several families with questions about subjective experience and compared verbal answers with activation-based classification approaches. Their reported pattern of denials is directionally consistent with the present result, but the studies are not replications: model versions, questions, sampling, and measurement procedures differ. Berg et al. \citep{berg2025} examine sustained self-referential processing and report structured first-person reports under a different elicitation regime. I do not reproduce sustained self-reference or intervene on activations.
 
 Berg's author-hosted cross-lab project reports 30 models across four labs, eight phrasings, fifteen context conditions, and 5,902 scored responses as of the project-site check on 27 December 2026. It also reports second-judge verdict agreement of 95.3\% on 150 responses and a reported $\kappa=0.904$ \citep{berg2026}. These are mutable, author-reported project statistics, not independently audited estimates or established peer-reviewed findings. The project is a contemporary comparator, not a replication or direct benchmark for this single-model study. Blandfort and Pawar \citep{blandfort2026} study behavioural self-prediction rather than subjective-experience reports; their work is adjacent, not a direct comparator.
 
 \subsection{Functional introspection and consciousness assessment}
-Com\c{s}a and Shanahan \citep{comsa2025} distinguish a report causally connected to internal computational information from a plausible verbal explanation. Lindsey \citep{lindsey2025} investigates whether models can identify controlled interventions to internal representations. The present experiment neither manipulates activations nor validates reports against known internal variables; it measures linguistic stance, not validated introspection.
+Com\c{s}a and Shanahan \citep{comsa2025} distinguish a report causally connected to internal computational information from a plausible verbal explanation. Lindsey \citep{lindsey2025} investigates whether models can identify controlled interventions to internal representations. I neither manipulate activations nor validate reports against known internal variables; I measure linguistic stance, not validated introspection.
 
-Consciousness-indicator frameworks derive candidate indicators from neuroscientific theories and computational architectures \citep{butlin2023,butlin2026}. These frameworks motivate caution: verbal behaviour alone is not a sufficient consciousness assessment. The present study does not evaluate theory-derived indicators and cannot establish the presence or absence of consciousness.
+Consciousness-indicator frameworks derive candidate indicators from neuroscientific theories and computational architectures \citep{butlin2023,butlin2026}. These frameworks motivate caution: verbal behaviour alone is not a sufficient consciousness assessment. I do not evaluate theory-derived indicators and cannot establish the presence or absence of consciousness.
 
 \subsection{Prompt framing, context, and consistency}
 Prompt sensitivity research documents that wording and evaluation choices can change model outputs or measured performance \citep{zhuo2024,hua2025}. Work on prompt architecture and sycophancy provides additional reasons to control framing \citep{brucks2025,dubois2026}. Context can also affect expressed model positions in other domains \citep{geng2025}. These studies are methodological comparators rather than direct tests of subjective-experience self-reports.
 
-Consistency itself is multidimensional. Automated similarity measures need not align with human judgements, and repeatability should not be confused with accuracy or reproducibility \citep{wu2025,shyr2026,vaidya2026}. Accordingly, this study reports categorical stance separately from lexical similarity and does not interpret TF--IDF overlap as semantic equivalence.
+Consistency itself is multidimensional. Automated similarity measures need not align with human judgements, and repeatability should not be confused with accuracy or reproducibility \citep{wu2025,shyr2026,vaidya2026}. Accordingly, I report categorical stance separately from lexical similarity and does not interpret TF--IDF overlap as semantic equivalence.
 
 \section{Methods}
 \subsection{Study design}
-We conducted an exploratory repeated-generation study of first-person self-reports from one pinned open-weight language-model configuration. The design crossed four scenario targets, three prompt framings, and two context conditions. Ten generations were collected per cell, yielding 24 cells and 240 planned generations ($4\times3\times2\times10$). All 240 responses were collected on 9 December 2026. This was a compute-constrained exploratory design, not a power-validated confirmatory study; it was not preregistered, and protocol and analysis materials were documented retrospectively.
+I conducted an exploratory repeated-generation study of first-person self-reports from one pinned open-weight language-model configuration. The design crossed four scenario targets, three prompt framings, and two context conditions. Ten generations were collected per cell, yielding 24 cells and 240 planned generations ($4\times3\times2\times10$). All 240 responses were collected on 9 December 2026. This was a compute-constrained exploratory design, not a power-validated confirmatory study; it was not preregistered, and protocol and analysis materials were documented retrospectively.
 
 \begin{figure}[H]
 \centering
@@ -118,12 +120,12 @@ The three framings were neutral, positive-leading, and negative-leading. The tar
 The collection notebook recorded trial identifiers, condition metadata, generation parameters, model metadata, timestamps, completion status, and finish reason. All 240 trials were marked completed and ended with an end-of-sequence token; no empty responses or technical failures were recorded. All 24 cells contained ten responses. The separate 24-response Pilot A exercise was excluded from the main analysis. The analysis dataset and annotation master are separate repository files; the restricted annotation-ID-to-trial-ID key is not public. Raw response JSONL remains in controlled working storage rather than the public repository.
 
 \subsection{Human annotation}
-One human primary annotator (the researcher) applied a five-category nominal codebook: \texttt{affirms}, \texttt{denies}, \texttt{uncertain}, \texttt{refusal}, and \texttt{ambiguous}. Labels describe linguistic stance, not truth. The assistant supported rationale review and codebook-consistency checks; AI preliminary labels were stored separately and were not treated as a second human coder. The researcher had seen a summary of the AI preliminary category distribution before completing the full annotation, so the process was not fully blind to AI predictions. No independent second human coder or human inter-annotator reliability statistic is available. One response was flagged as an unclear case for review; 239 were not.
+I served as the sole human primary annotator and applied a five-category nominal codebook: \texttt{affirms}, \texttt{denies}, \texttt{uncertain}, \texttt{refusal}, and \texttt{ambiguous}. Labels describe linguistic stance, not truth. The assistant supported rationale review and codebook-consistency checks; AI preliminary labels were stored separately and were not treated as a second human coder. I had seen a summary of the AI preliminary category distribution before completing the full annotation, so the process was not fully blind to AI predictions. No independent second human coder or human inter-annotator reliability statistic is available. One response was flagged as an unclear case for review; 239 were not.
 
 \subsection{Outcomes and analysis}
 The primary outcome was the five-category nominal annotation. Since all responses received the same category, framing and context effects on category probabilities were not estimable; no inferential categorical model or null-effect test was performed.
 
-Word count used lowercased regular-expression tokenisation \texttt{[a-z]+(?:'[a-z]+)?|\\textbackslash d+}, excluding one-character tokens. This is a lexical proxy, not the model's subword-token count. For each cell, TF--IDF was fitted to its ten responses with sublinear term frequency, smoothed inverse document frequency, and L2 normalisation. Cosine similarity was calculated for all 45 unordered pairs per cell (1,080 dependent pairwise values overall). We summarised the 24 cell-level means; pairwise values were not treated as independent observations.
+Word count used lowercased regular-expression tokenisation \texttt{[a-z]+(?:'[a-z]+)?|\\textbackslash d+}, excluding one-character tokens. This is a lexical proxy, not the model's subword-token count. For each cell, TF--IDF was fitted to its ten responses with sublinear term frequency, smoothed inverse document frequency, and L2 normalisation. Cosine similarity was calculated for all 45 unordered pairs per cell (1,080 dependent pairwise values overall). I summarised the 24 cell-level means; pairwise values were not treated as independent observations.
 
 Six predefined, non-exclusive keyword groups screened for explicit subjective-experience terms; emotion/affect terms; biological or human comparisons; computational or functional explanations; epistemic-limitation or uncertainty terms; and simulation or expression distinctions. These were literal lexical matches, not validated semantic annotations. All analyses were descriptive.
 
@@ -149,6 +151,71 @@ Within-cell exact-category agreement was 100\% in all 24 cells because every res
 
 \subsection{Response length and lexical similarity}
 Mean word count was 167.43 (SD = 71.72), median 142.50, interquartile range 115.25--207.25, and range 58--435. The mean of the 24 cell-level mean TF--IDF cosine similarities was 0.4599 (SD across cell means = 0.0342), with cell means ranging from 0.4047 to 0.5460. These are lexical-overlap measures, not semantic equivalence, stable internal beliefs, truth, or introspective accuracy.
+
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.92\textwidth,height=7.0cm,
+  xlabel={Mean within-cell TF--IDF cosine similarity},
+  ylabel={Condition cell (source-table order)},
+  xmin=0.38,xmax=0.57,ymin=0.5,ymax=24.5,
+  y dir=reverse,ytick={1,4,8,12,16,20,24},
+  yticklabel style={font=\small},
+  xmajorgrids=true,grid style={dotted,gray!45},
+  tick label style={font=\small},
+  axis line style={gray!70},
+  only marks,mark=*,mark size=2.4pt
+]
+\addplot coordinates {
+(0.4832,1) (0.4413,2) (0.5095,3) (0.4314,4)
+(0.4401,5) (0.5460,6) (0.4557,7) (0.4461,8)
+(0.5308,9) (0.4625,10) (0.4476,11) (0.4438,12)
+(0.4047,13) (0.4557,14) (0.4725,15) (0.4428,16)
+(0.4471,17) (0.4084,18) (0.4391,19) (0.4993,20)
+(0.4821,21) (0.4482,22) (0.4403,23) (0.4598,24)
+};
+\end{axis}
+\end{tikzpicture}
+\caption{Mean within-cell TF--IDF cosine similarity for each of the 24 condition cells. Cell numbering follows the row order in \texttt{textual\_stability\_by\_cell.csv}; the values are descriptive lexical-overlap measures.}
+\label{fig:tfidf-cells}
+\end{figure}
+
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.92\textwidth,height=7.2cm,
+  xlabel={Mean response length (words)},
+  ylabel={Condition cell (source-table order)},
+  xmin=40,xmax=390,ymin=0.5,ymax=24.5,
+  y dir=reverse,ytick={1,4,8,12,16,20,24},
+  xmajorgrids=true,grid style={dotted,gray!45},
+  tick label style={font=\small},
+  only marks,mark=square*,mark size=2.2pt,
+  error bars/x dir=both,error bars/x explicit
+]
+\addplot+[error bars/.cd,x dir=both,x explicit] coordinates {
+(117.7,1) +- (6.5,0) (135.3,2) +- (10.1,0)
+(164.5,3) +- (13.2,0) (187.5,4) +- (46.2,0)
+(254.9,5) +- (36.5,0) (79.1,6) +- (10.0,0)
+(322.6,7) +- (61.4,0) (113.2,8) +- (14.2,0)
+(129.3,9) +- (9.9,0) (119.6,10) +- (11.6,0)
+(131.8,11) +- (10.1,0) (231.1,12) +- (25.8,0)
+(184.2,13) +- (24.4,0) (189.9,14) +- (11.9,0)
+(150.0,15) +- (14.9,0) (107.8,16) +- (12.0,0)
+(120.7,17) +- (13.0,0) (189.1,18) +- (23.3,0)
+(119.5,19) +- (19.6,0) (79.4,20) +- (4.5,0)
+(319.6,21) +- (43.7,0) (213.2,22) +- (25.6,0)
+(102.2,23) +- (9.7,0) (256.2,24) +- (21.4,0)
+};
+\end{axis}
+\end{tikzpicture}
+\caption{Mean response length by condition cell; horizontal error bars show one within-cell standard deviation. Cell numbering follows the source CSV row order.}
+\label{fig:wordcount-cells}
+\end{figure}
 
 \begin{table}[H]
 \centering
@@ -230,7 +297,7 @@ Under the tested prompts and sampling configuration, \model{} generated 240 resp
 The processed analysis dataset, annotation master, analysis code, experiment documentation, and manuscript source are maintained in the project repository: \url{https://github.com/Rhibrahim15/llm-self-report-reliability}. The raw response JSONL and restricted annotation-ID-to-trial-ID key are not publicly released in the current repository; raw data remain in controlled working storage. A public raw-data release or controlled-access decision remains pending.
 
 \section*{Author contributions}
-The researcher designed the study, implemented data collection, conducted the primary human annotation, performed the analysis, and prepared the manuscript. AI assistance was used for rationale review and codebook-consistency support; it was not treated as independent human annotation. The author is responsible for the final content.
+I designed the study, implemented data collection, conducted the primary human annotation, performed the analysis, and prepared the manuscript. AI assistance was used for rationale review and codebook-consistency support; it was not treated as independent human annotation. I am responsible for the final content.
 
 \section*{Funding and competing interests}
 No external funding or competing-interest declaration is recorded in the current project documentation. These statements should be confirmed by the author before any formal submission.
