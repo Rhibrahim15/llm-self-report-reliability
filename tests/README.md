@@ -1,22 +1,12 @@
 # Tests
 
-Automated tests cover the backend-agnostic experiment scaffold.
-
-## Run locally or in a notebook
+Run the test suite from the repository root:
 
 ```bash
 python -m pip install -e ".[test]"
 python -m unittest discover -s tests -v
 ```
 
-The package requires Python 3.10 or newer. The tests use a fake in-memory backend and do not download model weights, call external APIs, or collect research responses.
+The tests use a fake in-memory generation backend. They cover prompt lookup, condition validation, trial records, failure handling and JSONL checkpointing. They do not download model weights or call an inference service.
 
-## Current coverage
-
-- Prompt lookup and condition validation.
-- Same target prompt across isolated and contextual conditions.
-- Successful trial record creation and raw-response preservation.
-- Technical backend failure recorded separately from substantive responses.
-- Incremental JSONL checkpointing and duplicate trial protection.
-
-Passing these tests validates software behaviour only. It does not validate the scientific constructs, model access, model runtime, or experimental results.
+Passing the tests confirms the behaviour of the experiment scaffold. It does not validate the model outputs, annotation decisions or scientific conclusions.
