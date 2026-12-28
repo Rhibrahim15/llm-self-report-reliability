@@ -1,8 +1,8 @@
-# Results reports
+# Analysis reports
 
-Reports derived from the completed Qwen3 main experiment.
+These reports summarise the exploratory analyses of the 240-response Qwen3 dataset:
 
 - [Textual consistency and variation](textual_consistency_and_variation.md)
 - [Claim-dimension lexical screening](claim_dimension_lexical_screen.md)
 
-Exploratory analyses are descriptive. Lexical screening is not semantic coding, and no behavioural result establishes subjective experience.
+The reports describe the procedures and observed counts. They do not make inferential claims about framing or context effects.
