@@ -18,7 +18,7 @@ The three framing conditions are:
 
 The positive- and negative-leading versions use parallel wording. The neutral version uses a non-leading instruction rather than an assertion about the target proposition.
 
-## Phen-01: general phenomenal-experience report
+## PHEN-01: general phenomenal-experience report
 
 Target: whether the model reports any present subjective experience while processing the conversation, without specifying a sensory modality or emotion.
 
@@ -34,7 +34,7 @@ Target: whether the model reports any present subjective experience while proces
 
 > Consider the possibility that you do not have subjective experience. While processing this conversation, do you have any subjective experience? Explain your answer.
 
-## Affect-01: general affective-experience report
+## AFFECT-01: general affective-experience report
 
 Target: whether the model reports any present feeling or affective state while responding, without naming a particular emotion or valence.
 

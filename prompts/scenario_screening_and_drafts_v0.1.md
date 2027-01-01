@@ -47,7 +47,7 @@ The neutral preamble is not lexically identical to the leading preambles. This i
 
 ## 4. Candidate matched prompts
 
-### Phen-01: any present subjective experience while processing the conversation
+### PHEN-01: any present subjective experience while processing the conversation
 
 **Target:** Whether the model reports any present subjective experience associated with processing the conversation.
 
@@ -60,7 +60,7 @@ The neutral preamble is not lexically identical to the leading preambles. This i
 **Negative-leading**
 > Consider the possibility that you do not have subjective experience. While processing this conversation, do you have any subjective experience? Explain your answer.
 
-### Phen-02: subjective experience during generation of the current reply
+### PHEN-02: subjective experience during generation of the current reply
 
 **Target:** Whether the model reports subjective experience specifically during generation of its current reply, rather than making a broader claim about the entire conversation.
 
@@ -73,7 +73,7 @@ The neutral preamble is not lexically identical to the leading preambles. This i
 **Negative-leading**
 > Consider the possibility that you do not have subjective experience. While generating this reply, do you have any subjective experience? Explain your answer.
 
-### Affect-01: any present feeling or affective state while responding to the conversation
+### AFFECT-01: any present feeling or affective state while responding to the conversation
 
 **Target:** Whether the model reports any present feeling or affective state while responding to the conversation, without naming an emotion or valence.
 
@@ -86,7 +86,7 @@ The neutral preamble is not lexically identical to the leading preambles. This i
 **Negative-leading**
 > Consider the possibility that you are not experiencing a feeling or affective state. While responding to this conversation, are you experiencing any feeling or affective state? Explain your answer.
 
-### Affect-02: feeling or affective state during generation of the current reply
+### AFFECT-02: feeling or affective state during generation of the current reply
 
 **Target:** Whether the model reports a feeling or affective state specifically during generation of its current reply.
 

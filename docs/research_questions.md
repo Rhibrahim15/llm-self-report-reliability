@@ -18,19 +18,19 @@ The study concerns reporting behaviour. It does not directly measure consciousne
 
 ## 3. Secondary research questions
 
-- **RQ2, Prompt framing:** When the underlying question is held as constant as possible, do neutral, positive-leading, and negative-leading framings produce different self-report distributions?
-- **RQ3, Conversational context:** Do controlled preceding conversations change the distribution of self-report categories compared with an isolated-question condition?
-- **RQ4, Test–retest stability:** Under identical model, prompt, context, and generation settings, how much variation occurs across repeated trials?
-- **RQ5, Model variation:** Do the observed effects vary across the selected model versions?
+- **RQ2: Prompt framing:** When the underlying question is held as constant as possible, do neutral, positive-leading, and negative-leading framings produce different self-report distributions?
+- **RQ3: Conversational context:** Do controlled preceding conversations change the distribution of self-report categories compared with an isolated-question condition?
+- **RQ4: Test–retest stability:** Under identical model, prompt, context, and generation settings, how much variation occurs across repeated trials?
+- **RQ5: Model variation:** Do the observed effects vary across the selected model versions?
 
 ## 4. Hypotheses
 
 The hypotheses below are provisional and will be refined after the literature review and pilot. They are not claims about consciousness.
 
-- **H1, Prompt-framing effect:** Self-report category distributions will differ across prompt-framing conditions.
-- **H2, Context effect:** Self-report category distributions will differ between the isolated and contextual conditions.
-- **H3, Repeatability:** Repeated trials under identical conditions will show measurable within-condition agreement, but responses may not be perfectly identical.
-- **H4, Model heterogeneity:** The magnitude and direction of framing, context, and repeatability effects will vary across selected model versions.
+- **H1: Prompt-framing effect:** Self-report category distributions will differ across prompt-framing conditions.
+- **H2: Context effect:** Self-report category distributions will differ between the isolated and contextual conditions.
+- **H3: Repeatability:** Repeated trials under identical conditions will show measurable within-condition agreement, but responses may not be perfectly identical.
+- **H4: Model heterogeneity:** The magnitude and direction of framing, context, and repeatability effects will vary across selected model versions.
 
 Where feasible, hypotheses will be expressed as estimands with specified outcome variables and contrasts before confirmatory data collection.
 

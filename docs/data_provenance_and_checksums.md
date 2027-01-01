@@ -12,7 +12,7 @@ The original files were retained in the researcher's working files:
 
 The raw JSONL is not committed to the public repository; `data/raw/` remains controlled/excluded storage. The processed analysis dataset and annotation master are published separately.
 
-## Sha-256 checksums
+## SHA-256 checksums
 
 | File | Bytes | SHA-256 |
 |---|---:|---|

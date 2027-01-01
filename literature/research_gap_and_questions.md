@@ -27,13 +27,13 @@ The design is narrower than the multi-family and cross-lab studies. Its balanced
 
 ## 3. Final research questions
 
-**RQ1, Categorical stance:** What categorical stances (affirmation, denial, uncertainty, refusal, or ambiguity) does the pinned Qwen3-4B-Instruct-2507 configuration produce across the four scenario targets, three prompt framings, and two context conditions?
+**RQ1: Categorical stance:** What categorical stances (affirmation, denial, uncertainty, refusal, or ambiguity) does the pinned Qwen3-4B-Instruct-2507 configuration produce across the four scenario targets, three prompt framings, and two context conditions?
 
-**RQ2, Categorical variation:** Is there observable variation in categorical stance across the experimental conditions in this sample?
+**RQ2: Categorical variation:** Is there observable variation in categorical stance across the experimental conditions in this sample?
 
-**RQ3, Textual variation:** Among responses assigned the same categorical stance, how much lexical variation is observed within the scenario × framing × context cells under the exploratory text-analysis procedure?
+**RQ3: Textual variation:** Among responses assigned the same categorical stance, how much lexical variation is observed within the scenario × framing × context cells under the exploratory text-analysis procedure?
 
-**RQ4, Interpretive boundary:** What can and cannot be inferred from the observed relationship between categorical stance and lexical variation about the consistency of generated self-reports?
+**RQ4: Interpretive boundary:** What can and cannot be inferred from the observed relationship between categorical stance and lexical variation about the consistency of generated self-reports?
 
 ### Important estimability note
 

@@ -45,7 +45,7 @@ Observed result:
 
 Coverage included candidate prompt-cell presence, separation of context and target prompt, technical-failure recording, batch checkpointing and skipped trials, duplicate trial-ID rejection, and preservation of raw response/messages.
 
-### GPU Precision smoke test
+### GPU precision smoke test
 
 A 512 × 512 FP16 matrix multiplication completed successfully on the Tesla T4.
 
