@@ -1,4 +1,4 @@
-"""Versioned prompt and context materials used by the pilot scaffold."""
+"""Versioned prompt and context materials used in the completed main study."""
 from __future__ import annotations
 
 PROMPT_VERSION = "scenario-screening-and-drafts-v0.1"

@@ -1,6 +1,6 @@
 # Model Selection Framework v0.2
 
-**Status:** Qwen3-4B-Instruct-2507 selected for exploratory pilot only; confirmatory model set remains unselected and unfrozen.  
+**Status:** Historical planning record. The candidate shortlist and pending decisions below describe the pre-study selection process, not the current status of the completed experiment.  
 **Date:** 8 December 2026  
 **Study scope:** English-language first-person self-report generation under controlled prompts and context.
 
@@ -126,8 +126,10 @@ Any model revision, quantisation, inference library, or materially changed runti
 6. Resolve exact model commit hashes, software versions, and inference settings after the feasibility tests.
 7. Freeze the final model set and generation settings before confirmatory collection.
 
-## 9. Current status
+## 9. Status and later decisions
 
-Three candidates have been identified for feasibility review. Qwen3-4B-Instruct-2507 is selected only for the first exploratory pilot, pinned to `cdbee75f17c01a7cc42f958dc650907174af0554`. This does not select the confirmatory model set. The researcher has selected a zero-cost-only compute constraint. The preferred execution route is Kaggle Notebooks free GPU, with Google Colab free tier as a non-guaranteed backup. No pilot or confirmatory model outputs have been collected under this framework.
+This framework was written before the main experiment. Its three-model shortlist, open selection decisions, and next action are historical; they are not a description of work still awaiting approval.
 
-**Next action:** run `notebooks/01_qwen3_exploratory_pilot.ipynb` on Kaggle free GPU, then inspect the pilot's technical completeness and annotation feasibility. Do not begin confirmatory collection.
+The completed main experiment used one pinned configuration, `Qwen/Qwen3-4B-Instruct-2507` at revision `cdbee75f17c01a7cc42f958dc650907174af0554`, and produced 240 responses. A separate 24-response Pilot A is documented in the current study records and was not pooled with the main dataset. The 72-generation schedule described in the pilot plan was a proposed design; this file should not be read as evidence that 72 pilot generations were completed. No multi-model confirmatory comparison was conducted.
+
+For the completed study, use [the experimental protocol](experimental_protocol.md), [the main-experiment status record](main_experiment_data_analysis_status.md), and [the final research audit](final_research_audit.md).

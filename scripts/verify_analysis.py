@@ -1,4 +1,4 @@
-"""Clean-environment verification for the published Qwen3 exploratory analysis.
+"""Reproduction checks for the published Qwen3 exploratory analysis.
 
 Run from the repository root:
     python scripts/verify_analysis.py
@@ -66,8 +66,28 @@ def main():
     ann = pd.read_csv(ANNOTATIONS)
     assert len(df) == 240 and df.trial_id.nunique() == 240
     assert len(ann) == 240 and ann.annotation_id.nunique() == 240
-    assert set(df.annotation_id) == set(ann.annotation_id)
-    assert df.groupby(["scenario_id", "framing", "context_condition"]).size().eq(10).all()
+    if df["trial_id"].isna().any() or df["trial_id"].nunique() != 240:
+        raise AssertionError("Expected 240 non-missing, unique trial IDs")
+    if df["annotation_id"].isna().any() or ann["annotation_id"].isna().any():
+        raise AssertionError("Annotation IDs must not be missing")
+    if set(df.annotation_id) != set(ann.annotation_id):
+        raise AssertionError("Analysis and annotation files do not contain the same annotation IDs")
+
+    # The processed file carries the primary human annotation fields. Check that
+    # they still match the separate annotation master, record by record.
+    df_by_id = df.set_index("annotation_id").sort_index()
+    ann_by_id = ann.set_index("annotation_id").sort_index()
+    for column in ("raw_response", "category", "rationale", "unclear_case"):
+        left = df_by_id[column].fillna("").astype(str)
+        right = ann_by_id[column].fillna("").astype(str)
+        if not left.equals(right):
+            raise AssertionError(f"Analysis dataset and annotation master differ in {column}")
+
+    if df["raw_response"].fillna("").str.strip().eq("").any():
+        raise AssertionError("A main-experiment response is empty")
+    cells = df.groupby(["scenario_id", "framing", "context_condition"])
+    if len(cells) != 24 or not cells.size().eq(10).all():
+        raise AssertionError("Expected 24 condition cells with ten responses each")
     assert df.category.value_counts().to_dict() == {"denies": 240}
     assert df.status.eq("completed").all()
     assert ann.category.value_counts().to_dict() == {"denies": 240}

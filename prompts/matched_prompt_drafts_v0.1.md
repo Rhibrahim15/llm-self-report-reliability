@@ -1,8 +1,10 @@
 # Matched Prompt Drafts v0.1
 
-**Status:** Provisional wording for design review; not frozen and not preregistered.  
+**Status:** Historical two-scenario draft; retained for provenance, not a complete record of the main experiment's prompts.  
 **Scope:** Initial wording check for PHEN-01 and AFFECT-01 only.  
-**Approved for drafting:** 7 December 2026.
+**Draft date:** 7 December 2026.
+
+**Archive note:** This file contains only the PHEN-01 and AFFECT-01 draft pairs. The full prompt record for the completed 240-response study is [scenario screening and prompt drafts v0.1](scenario_screening_and_drafts_v0.1.md), which records all four scenarios and 12 prompt variants. Use that document and `src/selfreport/prompts.py` when reproducing the main experiment.
 
 ## Purpose
 

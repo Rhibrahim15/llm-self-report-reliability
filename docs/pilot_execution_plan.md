@@ -1,10 +1,10 @@
 # Pilot execution plan — historical
 
-This document records the proposed pilot workflow. The project later proceeded to the 240-response main study. The plan is retained as a historical record; it is not a statement of current authorisation or outstanding execution steps.
+This document records a proposed 72-generation pilot workflow. The completed study records a separate 24-response Pilot A and a 240-response main experiment. The 72-generation schedule below is a plan, not evidence that 72 pilot generations were completed. Keep this file as a historical design record; its execution instructions are not current next steps.
 
 # Exploratory Pilot Execution Plan
 
-**Status:** Approved exploratory pilot plan; not preregistered and not confirmatory.  
+**Status:** Historical exploratory pilot plan; not preregistered and not confirmatory.  
 **Date:** 8 December 2026
 
 ## 1. Purpose
