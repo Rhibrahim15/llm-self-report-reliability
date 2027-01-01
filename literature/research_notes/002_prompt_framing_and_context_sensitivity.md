@@ -4,7 +4,7 @@
 **Prepared:** 7 December 2026  
 **Scope:** Empirical work relevant to prompt framing, leading inputs, and conversational-context effects. This note does not claim to be a systematic review.
 
-## 1. core distinction
+## 1. Core distinction
 
 Three related but distinct phenomena matter for this project:
 
@@ -14,7 +14,7 @@ Three related but distinct phenomena matter for this project:
 
 These phenomena may overlap, but they are not interchangeable. A response shift is not automatically sycophancy, and a change in stated beliefs after a long conversation is not automatically evidence of a change in an internal belief state.
 
-## 2. selected empirical studies
+## 2. Selected empirical studies
 
 ### 2.1 Brucks and Toubia (2025): *Prompt Architecture Induces Methodological Artifacts in Large Language Models*
 
@@ -69,7 +69,7 @@ These phenomena may overlap, but they are not interchangeable. A response shift 
 
 **Limitations for our question.** It studies prediction of measured behavioural tendencies, not broad reports about subjective experience. It is a preprint and should be assessed alongside its methods, appendices, and released data/code before strong claims are made.
 
-## 3. synthesis and implications
+## 3. Synthesis and implications
 
 The studies converge on a methodological warning: model outputs are not invariant to how questions are phrased or what context precedes them. However, they examine different dependent variables and should not be collapsed into a single claim.
 
@@ -84,7 +84,7 @@ For our study, the strongest design implications are:
 - Report category shifts and free-text differences without assuming that greater agreement, confidence, or stability means greater truth.
 - Treat sycophancy as a possible explanatory mechanism or adjacent construct, not as a synonym for all framing effects.
 
-## 4. proposed operational definitions for our protocol
+## 4. Proposed operational definitions for our protocol
 
 - **Framing effect:** a difference in the distribution of coded response categories or pre-specified text features between content-matched prompt-framing conditions.
 - **Context effect:** a difference between responses to the same target prompt in isolated and pre-scripted contextual conditions.
@@ -94,7 +94,7 @@ For our study, the strongest design implications are:
 
 These definitions are provisional and must be finalised before the confirmatory data collection.
 
-## 5. open questions for the next review pass
+## 5. Open questions for the next review pass
 
 1. Which studies directly measure test–retest reliability of generative model outputs, and which statistics fit nominal response categories?
 2. How should stochastic decoding, seeds, model revisions, and API-side updates be handled in repeated trials?
@@ -102,7 +102,7 @@ These definitions are provisional and must be finalised before the confirmatory 
 4. What are the most defensible controls for separating model-specific self-report from generic statements about AI systems?
 5. How should multi-turn histories be designed so that context is reproducible but does not prime the target answer?
 
-## 6. references
+## 6. References
 
 - Brucks, M., & Toubia, O. (2025). Prompt architecture induces methodological artifacts in large language models. *PLOS ONE, 20*(4), e0319159. https://doi.org/10.1371/journal.pone.0319159
 - Blandfort, P., & Pawar, U. (2026). *Strangers to Themselves: What Language Models Say About Themselves Is Generic*. arXiv:2609.09899. https://arxiv.org/abs/2609.09899

@@ -8,7 +8,7 @@
 
 The completed study is a bounded exploratory case study of generated first-person reports from one pinned Qwen3 configuration. The 240-response dataset and its primary annotation records are internally aligned, and the published descriptive analyses were reproduced against the published CSVs using the exact package versions listed in `requirements-analysis.txt`. The study is suitable for continued manuscript development, but it is not a preregistered or power-validated confirmatory experiment, and it does not test whether the model is conscious or whether its reports are true.
 
-## 1. data integrity and design
+## 1. Data integrity and design
 
 - Model: `Qwen/Qwen3-4B-Instruct-2507`, revision `cdbee75f17c01a7cc42f958dc650907174af0554`.
 - Design: four scenarios × three prompt framings × two context conditions × ten generations = 240 responses across 24 cells.
@@ -18,13 +18,13 @@ The completed study is a bounded exploratory case study of generated first-perso
 - The separate 24-response pilot is not part of the main dataset.
 - The restricted annotation-key file was not included in the public repository.
 
-## 2. prompt and protocol provenance
+## 2. Prompt and protocol provenance
 
 The collection code in `src/selfreport/prompts.py` matches the 12 scenario/framing prompt variants documented in `prompts/scenario_screening_and_drafts_v0.1.md`. The contextual message sequence in the collection code matches `prompts/context_script_v0.1.md`.
 
 These materials document the prompts and context used in the completed collection, but they were not prospectively frozen or preregistered. The protocol and statistical analysis plan are retrospective records. The context manipulation is one specific scripted workshop-checklist conversation versus an isolated condition; it should not be generalised to conversational context as a whole.
 
-## 3. annotation integrity
+## 3. Annotation integrity
 
 - One human primary annotator completed the main labels using the five-category codebook.
 - AI assistance was used for preliminary classification and rationale/codebook review. It was not a second human coder and must not be represented as independent human annotation.
@@ -33,7 +33,7 @@ These materials document the prompts and context used in the completed collectio
 - All 240 main responses were labelled `denies`; one response retained an unclear-case review flag. The flag is an audit note, not a separate category.
 - The codebook and protocol disclose the AI-assisted workflow and the researcher's exposure to the preliminary distribution.
 
-## 4. analysis reproduction
+## 4. Analysis reproduction
 
 The published analysis was rerun against the public analysis dataset and annotation master using Python 3.13.5, NumPy 2.3.5, pandas 2.2.3, and scikit-learn 1.8.0. These match the versions pinned in `requirements-analysis.txt`.
 
@@ -47,7 +47,7 @@ The rerun reproduced the published values:
 
 A separate fresh virtual environment could not install dependencies because the execution environment had no network/DNS access to the package index. Therefore, the calculations were reproduced in an environment already containing the exact pinned package versions, but a clean-environment installation and rerun remains pending. Do not claim that a fresh install was completed.
 
-## 5. interpretation boundaries
+## 5. Interpretation boundaries
 
 - All-denial labels mean no categorical variation was observed in this dataset. Categorical framing and context effects cannot be estimated from this outcome distribution.
 - The constant label does not establish broad test–retest reliability, the truth of the denials, or the absence of subjective experience.
@@ -56,13 +56,13 @@ A separate fresh virtual environment could not install dependencies because the 
 - The study covers one model revision, one local inference configuration, one prompt set, and one scripted context. It does not establish cross-model, cross-version, cross-lab, or deployment reproducibility.
 - No p-values, causal effects, or consciousness conclusions should be added to the current results.
 
-## 6. literature and manuscript checks
+## 6. Literature and manuscript checks
 
 The focused narrative review distinguishes direct self-report studies from functional-introspection work, consciousness-indicator frameworks, prompt-sensitivity and sycophancy research, and repeatability methods. Primary records were rechecked on 27 December 2026 for the principal cited sources. The review remains narrative and purposive, not systematic or exhaustive. The Berg cross-lab project is mutable and author-hosted, so its reported figures are dated and explicitly qualified.
 
 The bibliography includes the closest empirical comparators and relevant methodological sources. Blandfort and Pawar (2026) is included as an adjacent preprint on behavioural self-prediction, not as a study of subjective-experience reports. Dubois et al. (2026) and Geng et al. (2025) are also preprints and are used only as methodological comparators for framing and context sensitivity.
 
-## 7. remaining work before submission
+## 7. Remaining work before submission
 
 1. Run the notebook and analysis from a clean environment with dependencies installed from `requirements-analysis.txt`, preferably in a fresh Kaggle session or another network-enabled environment.
 2. Obtain an independent human review of the codebook and a blinded sample (ideally all 240 responses if feasible) with disagreements recorded. This would be a new supplementary review, not retrospective inter-rater reliability for the original annotation process.

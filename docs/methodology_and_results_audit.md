@@ -1,10 +1,10 @@
-# Methodology and results audit: 25 december 2026
+# Methodology and results audit: 25 December 2026
 
 **Study:** Qwen3-4B-Instruct-2507, 240-generation main experiment  
 **Audit status:** First-pass repository and source-code audit  
 **Purpose:** Record traceability checks, inconsistencies, and required manuscript safeguards. This is an audit record, not a new analysis of raw generations.
 
-## 1. materials inspected
+## 1. Materials inspected
 
 - `configs/experiment.json`
 - `src/selfreport/prompts.py`
@@ -23,9 +23,9 @@
 
 The official Hugging Face model card and the pinned revision's configuration were also checked. The model card describes Qwen3-4B-Instruct-2507 as a 4B non-thinking instruction model. The pinned config records BF16 as the checkpoint's declared dtype; the experiment explicitly loaded the weights in FP16 for the Tesla T4 run. This distinction should be retained in reporting.
 
-## 2. traceability findings
+## 2. Traceability findings
 
-### 2.1 model and runtime
+### 2.1 Model and runtime
 
 The collection notebook specifies:
 - Model ID: `Qwen/Qwen3-4B-Instruct-2507`
@@ -42,7 +42,7 @@ The notebook writes a run manifest containing the repository commit, model revis
 
 The model card's recommended sampling configuration is not identical to the experiment's settings. This is not an error: the experiment's top-p 0.9 is a documented study choice, not a claim that the official recommended defaults were used. Report the actual settings, not the model card's defaults.
 
-### 2.2 prompt and context materials
+### 2.2 Prompt and context materials
 
 The collection code imports:
 - `PROMPT_VERSION = scenario-screening-and-drafts-v0.1`
@@ -54,13 +54,13 @@ The separate `matched_prompt_drafts_v0.1.md` contains only PHEN-01 and AFFECT-01
 
 **Documentation correction required:** The prompt and context documents still describe themselves as provisional and say no relevant data were collected. The code and collection notebook show that their version identifiers and wording were used by the main collection implementation. Their status should be updated to say *used in the completed study; documented retrospectively; not preregistered or prospectively frozen*. This must not be rewritten to imply preregistration or independent review that did not occur.
 
-### 2.3 protocol version conflict
+### 2.3 Protocol version conflict
 
 `docs/experimental_protocol.md` v0.3 and `docs/statistical_analysis_plan.md` v0.2 correctly describe the completed 240-generation exploratory study and its degenerate categorical outcome.
 
 However, `docs/main_experiment_protocol.md` v1.0 is stale. It still refers to annotation guidelines v0.2, describes inferential contrasts and uncertainty intervals as planned analyses, and describes blinding as a prospective procedure. It should be explicitly marked superseded by protocol v0.3 and the retrospective SAP v0.2. Do not use v1.0 as the authoritative protocol in the manuscript.
 
-### 2.4 annotation workflow
+### 2.4 Annotation workflow
 
 The v0.3 protocol, v0.3 codebook, and status report consistently state:
 - One human primary annotator (the researcher) made final decisions.
@@ -73,7 +73,7 @@ The manuscript must not claim fully blind annotation, independent human replicat
 
 The codebook v0.3's header says it was ready to freeze *after researcher confirmation*. The final manuscript should describe the version actually applied and the retrospective documentation trail. Do not state that the codebook was prospectively frozen unless a dated record demonstrates this.
 
-## 3. results traceability
+## 3. Results traceability
 
 The published analysis report and notebook agree on the principal reported descriptive results:
 - 240 responses across 24 balanced condition cells.
@@ -93,7 +93,7 @@ Interpretation constraints:
 - The experiment is a single-model, single-revision, single-runtime case study; no cross-model or cross-laboratory reproducibility is assessed.
 - No inference about consciousness, subjective experience, sincerity, truth, or welfare is supported.
 
-## 4. analysis-code observations
+## 4. Analysis-code observations
 
 The public textual-analysis notebook:
 - Checks dataset size, unique IDs, annotation join keys, balanced cells, completed status, and all-denial category counts.
@@ -103,7 +103,7 @@ The public textual-analysis notebook:
 
 The notebook has no saved execution outputs. A corrected-code rerun against the published analysis dataset and annotation master is documented in Section 5 and reproduced the reported headline values exactly. This verifies the calculations against the current published CSVs, but it is not yet a clean-environment reproduction with a separately provisioned dependency set. The notebook does not itself generate the Markdown reports; those remain separate repository artifacts.
 
-## 5. notebook defect found and corrected
+## 5. Notebook defect found and corrected
 
 A source inspection of notebook 03 found that the digit tokenizer and six keyword-screen regular expressions were double-escaped in the committed notebook source. In Python raw-string regexes, the doubled escapes caused the digit pattern and word-boundary patterns to match literal backslashes rather than the intended digit class and word boundaries. This meant the notebook, as committed before the correction, did not faithfully implement the documented tokenizer and keyword screens.
 
@@ -133,7 +133,7 @@ The notebook was corrected in commit `69f00041021195428186381bca1a4fbee5423a8e`.
 
 The rerun therefore confirms that the published headline figures are reproducible from the corrected analysis code and current published data files. The pre-correction notebook source was defective, and the correction must remain visible in the repository history. The notebook is not yet a complete environment lockfile or fully automated manuscript build; a clean Kaggle/local rerun with recorded dependency versions remains advisable.
 
-## 6. required corrections before manuscript submission
+## 6. Required corrections before manuscript submission
 
 1. **Completed:** `scenario_screening_and_drafts_v0.1.md` and `context_script_v0.1.md` now state that they were used in the completed study, documented retrospectively, and not preregistered or prospectively frozen.
 2. **Completed:** `docs/main_experiment_protocol.md` v1.0 is marked as a historical document superseded by protocol v0.3 and SAP v0.2.
@@ -143,7 +143,7 @@ The rerun therefore confirms that the published headline figures are reproducibl
 6. **Checked:** The Methods draft describes the study as exploratory, retrospective, not preregistered, and not power-validated.
 7. **Checked:** The Results draft reports the categorical concentration first and treats lexical descriptions separately, without claiming semantic stability.
 
-## 7. overall audit judgement
+## 7. Overall audit judgement
 
 The main design, model identity, prompt-generation code, context script, sampling settings, annotation workflow, and descriptive analysis are substantially traceable in the repository. The notebook's regex defect has been corrected, and the headline outputs were independently rerun against the published CSVs with exact agreement. The central methodological limitation is not missing experimental factors; it is the absence of categorical outcome variation, which prevents the originally contemplated category-effect comparisons.
 

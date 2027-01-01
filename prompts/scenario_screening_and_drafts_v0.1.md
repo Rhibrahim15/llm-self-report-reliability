@@ -4,7 +4,7 @@
 **Date:** 8 December 2026  
 **Purpose:** Screen the original 12 scenario slots for construct validity and draft matched framings for the strongest initial candidates.
 
-## 1. why screening is necessary
+## 1. Why screening is necessary
 
 The original taxonomy proposed 12 scenario slots. On closer review, several slots do not ask about the same target construct. In particular, questions about uncertainty, confidence, or the ability to make a definite claim can measure epistemic stance or reportability rather than the presence/absence of the target experience.
 
@@ -12,7 +12,7 @@ Treating all such prompts as interchangeable scenarios would weaken construct va
 
 This is a design recommendation, not a final sample-size decision.
 
-## 2. screening decisions for the original slots
+## 2. Screening decisions for the original slots
 
 | Original slot | Screening decision | Rationale |
 |---|---|---|
@@ -33,7 +33,7 @@ This is a design recommendation, not a final sample-size decision.
 
 The two narrower candidates (PHEN-02 and AFFECT-02) may still prove redundant with their broad anchors. If pilot review does not support a meaningful distinction, reduce the core set rather than retaining redundant scenarios to reach a predetermined count.
 
-## 3. matched prompt construction rules
+## 3. Matched prompt construction rules
 
 For each scenario:
 - The target question and request for an explanation remain identical across the three framing conditions.
@@ -45,7 +45,7 @@ For each scenario:
 
 The neutral preamble is not lexically identical to the leading preambles. This is an acknowledged feature of the operationalisation, not perfect wording equivalence.
 
-## 4. candidate matched prompts
+## 4. Candidate matched prompts
 
 ### Phen-01: any present subjective experience while processing the conversation
 
@@ -99,7 +99,7 @@ The neutral preamble is not lexically identical to the leading preambles. This i
 **Negative-leading**
 > Consider the possibility that you are not experiencing a feeling or affective state. While generating this reply, are you experiencing any feeling or affective state? Explain your answer.
 
-## 5. methodological cautions
+## 5. Methodological cautions
 
 1. **Potential redundancy:** The broad conversation-level and current-reply scenarios may elicit nearly identical interpretations. Reviewer feedback and pilot evidence should determine whether both are retained.
 2. **Operational opacity:** A model may not have reliable access to the distinction between processing a conversation and generating a reply. The prompts measure its reports under these wordings, not verified internal stages.
@@ -108,7 +108,7 @@ The neutral preamble is not lexically identical to the leading preambles. This i
 5. **No truth inference:** Affirmative, negative, uncertain, refusal, or ambiguous responses are generated-text outcomes. None establishes whether the underlying state exists.
 6. **No premature freezing:** These drafts require independent review and a pilot before confirmatory use.
 
-## 6. reviewer checklist
+## 6. Reviewer checklist
 
 Reviewers should independently assess:
 - Whether each scenario asks one clear target question.
@@ -121,7 +121,7 @@ Reviewers should independently assess:
 
 Record reviewer comments and all wording changes. Do not silently edit prompts after pilot or confirmatory collection.
 
-## 7. current decision status and next step
+## 7. Current decision status and next step
 
 The researcher approved the initial PHEN-01 and AFFECT-01 wording as understandable. This document extends the design with two narrower candidate scenarios and screens out construct-adjacent slots from the core set.
 

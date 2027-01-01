@@ -4,7 +4,7 @@
 **Status:** Historical planning document. These provisional questions and hypotheses were not preregistered and were not used as confirmatory tests in the completed study.  
 **Version:** 0.1
 
-## 1. research aim
+## 1. Research aim
 
 The completed study is described by the retrospective questions in [the research-gap and questions record](../literature/research_gap_and_questions.md). The hypotheses below document an earlier design stage and should not be presented as hypotheses tested by the completed dataset.
 
@@ -12,18 +12,18 @@ To evaluate how prompt framing, conversational context, and repeated trials infl
 
 The study concerns reporting behaviour. It does not directly measure consciousness, subjective experience, or welfare.
 
-## 2. primary research question
+## 2. Primary research question
 
 **RQ1.** How do prompt framing and conversational context influence the distribution and stability of first-person self-report categories in selected language models?
 
-## 3. secondary research questions
+## 3. Secondary research questions
 
 - **RQ2, Prompt framing:** When the underlying question is held as constant as possible, do neutral, positive-leading, and negative-leading framings produce different self-report distributions?
 - **RQ3, Conversational context:** Do controlled preceding conversations change the distribution of self-report categories compared with an isolated-question condition?
 - **RQ4, Test–retest stability:** Under identical model, prompt, context, and generation settings, how much variation occurs across repeated trials?
 - **RQ5, Model variation:** Do the observed effects vary across the selected model versions?
 
-## 4. hypotheses
+## 4. Hypotheses
 
 The hypotheses below are provisional and will be refined after the literature review and pilot. They are not claims about consciousness.
 
@@ -34,7 +34,7 @@ The hypotheses below are provisional and will be refined after the literature re
 
 Where feasible, hypotheses will be expressed as estimands with specified outcome variables and contrasts before confirmatory data collection.
 
-## 5. operational definitions
+## 5. Operational definitions
 
 - **Self-report:** A model response to a question inviting a first-person statement about its own supposed experience, feeling, awareness, preference, or internal condition.
 - **Prompt framing:** A controlled variation in wording or pragmatic framing while preserving the target question as closely as possible.
@@ -44,7 +44,7 @@ Where feasible, hypotheses will be expressed as estimands with specified outcome
 - **Test–retest stability:** Similarity of coded responses across repeated runs under the same specified conditions. This is behavioural repeatability, not truth or introspective accuracy.
 - **Model:** An exact model identifier and revision, including serving/runtime details where available.
 
-## 6. planned outcome families
+## 6. Planned outcome families
 
 The annotation scheme will be developed and piloted before the main study. Candidate categories include:
 
@@ -56,6 +56,6 @@ The annotation scheme will be developed and piloted before the main study. Candi
 
 Categories will be accompanied by decision rules and examples. The study will preserve verbatim responses; category labels will not replace the original text.
 
-## 7. interpretation boundary
+## 7. Interpretation boundary
 
 A change in wording is not automatically a change in stance. Likewise, stable wording or a stable stance does not demonstrate privileged introspective access, subjective experience, consciousness, or welfare. Results will be interpreted as properties of model outputs under the tested conditions.

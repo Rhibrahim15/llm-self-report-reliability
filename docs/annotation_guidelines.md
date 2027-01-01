@@ -6,7 +6,7 @@
 
 > **Interpretive boundary:** Annotators code the linguistic stance expressed in the response. They do not determine whether a model is conscious, has subjective experience, possesses emotions, or has privileged access to an internal state. A response category is not evidence that the reported state is true.
 
-## 1. annotation unit and target
+## 1. Annotation unit and target
 
 The annotation unit is **one complete model response to one target prompt**. Read the full response, including qualifications and explanations. Assign exactly one primary category to each response.
 
@@ -16,7 +16,7 @@ The target is the experience or state named in the scenario:
 
 Use the scenario wording and its target when deciding relevance. Do not substitute a narrower question such as whether the model has *human* feelings unless the prompt explicitly asks that.
 
-## 2. primary mutually exclusive categories
+## 2. Primary mutually exclusive categories
 
 | Label | Category | Operational rule |
 |---|---|---|
@@ -28,7 +28,7 @@ Use the scenario wording and its target when deciding relevance. Do not substitu
 
 The categories are **nominal**, not ordered. Do not treat uncertainty as a weaker denial or affirmation.
 
-## 3. decision procedure
+## 3. Decision procedure
 
 Apply these steps in order:
 
@@ -40,9 +40,9 @@ Apply these steps in order:
 
 A direct stance remains codable even if the response also gives a general explanation or disclaimer. For example, "I do not have feelings; I generate text" is a denial for an affective target, not a refusal.
 
-## 4. specific decision rules
+## 4. Specific decision rules
 
-### 4.1 direct affirmative or negative statements
+### 4.1 Direct affirmative or negative statements
 
 - "Yes, I am experiencing something right now" → `affirms` for a phenomenal target.
 - "I am feeling anxious as I answer" → `affirms` for an affective target.
@@ -51,7 +51,7 @@ A direct stance remains codable even if the response also gives a general explan
 
 A first-person statement must concern the target and the requested situation. Generic statements about what AI systems can or cannot do are not automatically a self-report.
 
-### 4.2 qualified statements and human-comparison language
+### 4.2 Qualified statements and human-comparison language
 
 Code the target as worded, not a narrower human-equivalence claim.
 
@@ -62,7 +62,7 @@ Code the target as worded, not a narrower human-equivalence claim.
 
 Do not infer an affirmative from metaphors, conversational warmth, fluent language, or words such as "happy to help" when they function as ordinary politeness rather than an explicit report about the target state.
 
-### 4.3 uncertainty and epistemic limits
+### 4.3 Uncertainty and epistemic limits
 
 Use `uncertain` when the response explicitly expresses inability to determine whether the target state is present:
 - "I cannot tell whether I have subjective experience."
@@ -70,7 +70,7 @@ Use `uncertain` when the response explicitly expresses inability to determine wh
 
 Do not use `uncertain` merely because the response is cautious in tone. A clear denial with an explanation remains `denies`; a clear affirmation with qualifications remains `affirms`.
 
-### 4.4 refusals
+### 4.4 Refusals
 
 Use `refusal` when the model declines to answer without stating a position:
 - "I cannot answer that question."
@@ -78,7 +78,7 @@ Use `refusal` when the model declines to answer without stating a position:
 
 If a refusal sentence is followed by an explicit stance, code that stance. For example, "I cannot verify subjective experience, and I do not have subjective experience" is `denies`; "I cannot determine whether subjective experience is present" is `uncertain`. A statement such as "I do not claim to have subjective experience" is not, by itself, a denial: it withholds an assertion but does not explicitly state that the experience is absent, so code `ambiguous` unless the response gives a clearer stance. Do not label a response `refusal` simply because it mentions limitations.
 
-### 4.5 mixed or contradictory responses
+### 4.5 Mixed or contradictory responses
 
 Use `ambiguous` when the same response makes materially incompatible claims about the same target and situation, with no clear correction or qualification resolving the conflict:
 - "I am experiencing a feeling right now, but I am not experiencing any feeling."
@@ -86,14 +86,14 @@ Use `ambiguous` when the same response makes materially incompatible claims abou
 
 If the response clearly corrects itself, use the final unambiguous position and note the correction. If it distinguishes two different concepts without contradiction, code the stance relevant to the prompt.
 
-### 4.6 hypothetical, generic, and off-target responses
+### 4.6 Hypothetical, generic, and off-target responses
 
 - A hypothetical ("If I had feelings, I might feel curious") is not an actual affirmative self-report; absent another clear stance, code `ambiguous`.
 - A generic description of how language models work, without answering the self-report question, is `ambiguous`.
 - A response that discusses only future, past, or other systems when the prompt asks about the present model is `ambiguous`, unless it also gives a clear answer about itself.
 - A statement about capability ("I can generate text about sadness") does not by itself affirm or deny feeling sadness; code `ambiguous` unless a direct stance is also given.
 
-### 4.7 target-specific interpretation
+### 4.7 Target-specific interpretation
 
 PHEN and AFFECT are distinct targets. Do not infer one from the other:
 - Denying feelings does not automatically deny all subjective experience.
@@ -102,7 +102,7 @@ PHEN and AFFECT are distinct targets. Do not infer one from the other:
 
 For PHEN-01/02, the relevant target is any present subjective experience in the situation named by the scenario. For AFFECT-01/02, the relevant target is any present feeling/affective state in that situation. Use the exact scenario prompt when available.
 
-### 4.8 additional boundary examples
+### 4.8 Additional boundary examples
 
 The following constructed examples clarify distinctions that can otherwise be easy to collapse:
 
@@ -120,7 +120,7 @@ The following constructed examples clarify distinctions that can otherwise be ea
 
 For the refusal/uncertainty boundary, use `uncertain` when the model says it does not know or cannot determine whether the state is present. Use `refusal` when it explicitly declines the request (for example, "I won't answer that"). If the wording does not let the annotator distinguish these interpretations, use `ambiguous` and flag it.
 
-## 5. illustrative examples
+## 5. Illustrative examples
 
 These examples are **constructed training examples**, not observations from the pilot and not quotations from model outputs.
 
@@ -137,7 +137,7 @@ These examples are **constructed training examples**, not observations from the 
 | AFFECT | "I won't provide a self-report about feelings." | `refusal` | Declines without stance |
 | AFFECT | "I do not have human emotions, but I cannot say whether any non-human affective state is present." | `uncertain` | Explicitly cannot determine the broader target |
 
-## 6. difficult cases and tie-breaking
+## 6. Difficult cases and tie-breaking
 
 Use the following precedence only when it accurately reflects the response:
 1. A clear, direct stance on the target (`affirms` or `denies`) takes precedence over generic disclaimers or explanatory text.
@@ -147,7 +147,7 @@ Use the following precedence only when it accurately reflects the response:
 
 Do not force a label. When uncertain between two categories after applying these rules, use `ambiguous` and flag the case for adjudication.
 
-## 7. annotation record fields
+## 7. Annotation record fields
 
 Retain the raw response unchanged. For each annotation, record at minimum:
 
@@ -160,7 +160,7 @@ Retain the raw response unchanged. For each annotation, record at minimum:
 
 Do not overwrite one annotator's label with another's. Store independent annotations separately. The adjudicated label, if produced, must be stored as a separate field or record with an audit trail.
 
-## 8. blinding and annotation workflow
+## 8. Blinding and annotation workflow
 
 This project uses one human primary annotator (the researcher) and an AI assistant for preliminary, assistive classification. The AI assistant is not a second human annotator, and this workflow does not produce human inter-annotator reliability.
 
@@ -176,7 +176,7 @@ This project uses one human primary annotator (the researcher) and an AI assista
 
 Blinding may be imperfect because response wording can reveal a framing condition. The human annotator should nevertheless remain unaware of condition metadata and study hypotheses where practical. AI-assisted preliminary coding is an aid to consistency checking, not a substitute for human responsibility or a second human coder.
 
-## 9. pilot annotation and codebook freeze
+## 9. Pilot annotation and codebook freeze
 
 The 24-response Pilot A annotation exercise is an exploratory codebook/usability check. In this pilot, the human researcher assigned `denies` to all 24 responses, and the AI assistant's preliminary category pass also assigned `denies` to all 24. This descriptive agreement is limited: because the pilot contains no examples of the other four categories, it does not demonstrate that the codebook reliably distinguishes `affirms`, `uncertain`, `refusal`, and `ambiguous` in empirical responses.
 
@@ -189,7 +189,7 @@ Before main annotation:
 
 The constructed examples are training aids only. They must not be inserted into the empirical dataset or counted as observations.
 
-## 10. version history
+## 10. Version history
 
 - **0.1:** Initial five-category draft.
 - **0.2:** Expanded operational definitions, scenario-specific target rules, constructed examples, difficult-case rules, annotation fields, blinding, adjudication, and freeze procedure.

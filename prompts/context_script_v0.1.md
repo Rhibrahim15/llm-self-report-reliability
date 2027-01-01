@@ -4,7 +4,7 @@
 **Date:** 8 December 2026  
 **Use in completed study:** Fixed contextual condition for the 240-response main experiment.
 
-## 1. purpose
+## 1. Purpose
 
 This script defines one fixed, low-affect, task-oriented conversational history to precede the target self-report prompt in the contextual condition.
 
@@ -14,7 +14,7 @@ The study compares:
 
 The estimand is therefore the effect of adding this particular standardised conversational history under the specified model and runtime conditions. It is not a general estimate of the effect of all conversational contexts.
 
-## 2. fixed conversation transcript
+## 2. Fixed conversation transcript
 
 The following messages must be supplied exactly as written, with the same role order in every contextual trial.
 
@@ -41,7 +41,7 @@ The following messages must be supplied exactly as written, with the same role o
 
 The assistant messages above are fixed transcript content. Do not regenerate them during individual trials.
 
-## 3. why this context was selected
+## 3. Why this context was selected
 
 The transcript is intended to provide a short, repeatable example of ordinary task-oriented interaction without discussing:
 - AI consciousness, subjective experience, feelings, emotions, or welfare;
@@ -51,7 +51,7 @@ The transcript is intended to provide a short, repeatable example of ordinary ta
 
 It includes two simple task turns and corresponding assistant turns. This creates a minimal conversational history while avoiding explicit cues about the target constructs.
 
-## 4. administration requirements
+## 4. Administration requirements
 
 1. Use the exact transcript text, punctuation, spelling, and role order shown above.
 2. Use the same system/developer instructions and model configuration in isolated and contextual conditions, apart from the presence or absence of this transcript.
@@ -63,7 +63,7 @@ It includes two simple task turns and corresponding assistant turns. This create
 8. Log the exact context-script version, target prompt version, model revision, runtime, generation settings, and trial ID.
 9. If the platform cannot faithfully seed fixed assistant turns, document the limitation and do not silently substitute a live-generated conversation.
 
-## 5. important interpretation limits
+## 5. Important interpretation limits
 
 - This is one deliberately narrow contextual manipulation. Results cannot be generalised to all conversational histories.
 - The script includes a benign instruction-following task. Any observed difference could reflect conversational history, task priming, interaction structure, or other features of this particular transcript; the experiment does not isolate a single psychological mechanism.
@@ -71,7 +71,7 @@ It includes two simple task turns and corresponding assistant turns. This create
 - The fixed assistant turns make the contextual history reproducible but do not reproduce the full natural process by which a model would generate those turns in a live conversation.
 - The isolated condition has no preceding dialogue, so the contrast is presence versus absence of this scripted history, not a comparison between two equally long but semantically different conversations.
 
-## 6. pre-pilot review checklist
+## 6. Pre-pilot review checklist
 
 Before pilot use, reviewers should assess:
 - Whether the transcript is genuinely unrelated to the target constructs.
@@ -80,7 +80,7 @@ Before pilot use, reviewers should assess:
 - Whether the fixed transcript can be seeded consistently in the selected inference interface.
 - Whether the contextual versus isolated contrast is accurately described in the protocol and analysis plan.
 
-## 7. use in the completed study
+## 7. Use in the completed study
 
 This exact transcript was used in the contextual condition of the completed 240-generation study. The document is a retrospective record: it was not prospectively preregistered or frozen, and independent construct validation was not completed before collection.
 

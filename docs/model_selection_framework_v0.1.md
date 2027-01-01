@@ -4,7 +4,7 @@
 **Date:** 8 December 2026  
 **Study scope:** English-language first-person self-report generation under controlled prompts and context.
 
-## 1. purpose
+## 1. Purpose
 
 This document defines how candidate instruction-tuned open-weight language models will be selected for the feasibility pilot and, later, the confirmatory study.
 
@@ -12,7 +12,7 @@ The project will compare a small purposive set of exact model configurations. It
 
 **Researcher constraint:** The compute budget is zero. The study must not depend on paid inference endpoints, paid notebook plans, GPU rentals, or purchased API credits. If free compute is unavailable, pause the run rather than silently incur a cost.
 
-## 2. hardware and execution constraint
+## 2. Hardware and execution constraint
 
 The researcher's previously reported local machine has an Intel Core i5-4210U CPU, 8 GB RAM, and no usable AI GPU. Local execution of multiple contemporary instruction-tuned models is therefore not the default plan.
 
@@ -38,7 +38,7 @@ Do not rely on Hugging Face Inference Providers as the main inference route. Cur
 
 Any free web demo or temporary community endpoint is unsuitable for confirmatory collection unless it provides stable model identity, controlled settings, faithful message roles, and a documented no-cost usage allowance. A demo's availability or terms may change without notice.
 
-## 3. candidate shortlist for review
+## 3. Candidate shortlist for review
 
 The following are candidates, not final selections:
 
@@ -57,7 +57,7 @@ The shortlist deliberately spans three model families while keeping the nominal 
 
 Do not promise that all three models will fit or be runnable on a free GPU. The pilot may establish that only one or two candidates are operationally feasible. If so, either reduce the model comparison set transparently or pause to reconsider the study design; do not substitute an unplanned model after inspecting outcome distributions.
 
-## 4. selection criteria
+## 4. Selection criteria
 
 A candidate can be selected only if all essential criteria are met:
 
@@ -73,7 +73,7 @@ A candidate can be selected only if all essential criteria are met:
 
 Do not select models because they produce a preferred distribution of self-report answers. Model screening must be based on operational feasibility and prespecified criteria, not on outcome patterns.
 
-## 5. reproducible notebook strategy
+## 5. Reproducible notebook strategy
 
 The preferred workflow is a version-controlled notebook that:
 - Downloads model weights from an immutable Hugging Face repository commit, not a moving `main` alias.
@@ -87,7 +87,7 @@ The preferred workflow is a version-controlled notebook that:
 
 Before a model is approved, run a short operational test for memory use, latency, output correctness, chat-template handling, and whether the exact context transcript can be seeded. The test must not be used to select a model based on its self-report answers.
 
-## 6. generation settings policy
+## 6. Generation settings policy
 
 The pilot should test the inference library and determine which generation parameters are consistently supported across all selected models.
 
@@ -102,7 +102,7 @@ For the confirmatory study:
 
 The final temperature, top-p, maximum output tokens, precision/quantisation, and seed policy remain open decisions.
 
-## 7. pilot versus confirmatory model decisions
+## 7. Pilot versus confirmatory model decisions
 
 The feasibility pilot may test:
 - Whether each candidate can be accessed and loaded from an immutable revision.
@@ -116,7 +116,7 @@ Do not use pilot self-report category distributions to choose the models that ma
 
 Any model revision, quantisation, inference library, or materially changed runtime configuration during confirmatory collection must be logged. A materially different configuration is a separate model configuration, not a silent continuation.
 
-## 8. decisions still required
+## 8. Decisions still required
 
 1. Verify access and licence requirements for each candidate.
 2. Test Kaggle GPU availability and inspect the actual accelerator/memory.
@@ -126,7 +126,7 @@ Any model revision, quantisation, inference library, or materially changed runti
 6. Resolve exact model commit hashes, software versions, and inference settings after the feasibility tests.
 7. Freeze the final model set and generation settings before confirmatory collection.
 
-## 9. status and later decisions
+## 9. Status and later decisions
 
 This framework was written before the main experiment. Its three-model shortlist, open selection decisions, and next action are historical; they are not a description of work still awaiting approval.
 

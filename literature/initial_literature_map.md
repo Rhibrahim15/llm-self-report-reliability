@@ -6,7 +6,7 @@
 
 > **Scope discipline:** This project studies observable language-model reports and their variation. None of the sources below licenses an inference from a stable verbal report to subjective experience, or from a denial to the absence of subjective experience.
 
-## 1. directly relevant empirical work on LLM self-reports
+## 1. Directly relevant empirical work on LLM self-reports
 
 ### 1.1 Kaiser and Enderby (2026): no reliable evidence of self-reported sentience in small large language models
 
@@ -67,7 +67,7 @@
 - **Relevance:** Supports careful separation of behavioural evidence from evidence about the internal processes that theories associate with consciousness.
 - **Use in this paper:** Review the full article before citing specific indicator criteria or claims.
 
-## 3. prompt sensitivity and measurement robustness
+## 3. Prompt sensitivity and measurement robustness
 
 ### 3.1 Zhuo et al. (2024): prosa: assessing and understanding the prompt sensitivity of LLMs
 
@@ -96,7 +96,7 @@
 - **Relevance:** A useful methodological comparison for repeated, semantically related prompt variants and categorical response stability.
 - **Caution:** Opinion questions are not equivalent to first-person reports about subjective experience; do not transfer the findings directly.
 
-## 4. a recent cross-lab self-report project requiring close appraisal
+## 4. A recent cross-lab self-report project requiring close appraisal
 
 ### Berg (2026): is it like anything to be you? a standardized cross-lab experiment on AI self-report
 
@@ -109,7 +109,7 @@
 - **Relevance:** This is a particularly close comparison for prompt wording, context effects, repeated sampling, and the interpretation of verbal self-reports.
 - **Critical appraisal required:** The project page is an author-hosted research website, not by itself evidence of peer review. Inspect its raw data, prompts, code, sampling schedule, and scoring validation before relying on its conclusions. Note that the landing page's headline model count and the methods page's description should be reconciled against the actual data before quoting a final model total.
 
-## 5. synthesis: what the literature currently suggests
+## 5. Synthesis: what the literature currently suggests
 
 The sources point to several distinctions that should govern the interpretation of this project:
 
@@ -120,7 +120,7 @@ The sources point to several distinctions that should govern the interpretation 
 5. **Lexical similarity is not semantic equivalence.** Surface overlap and keyword hits are useful exploratory descriptions but cannot substitute for semantic coding.
 6. **A single-model study should remain model- and setup-specific.** Results from one Qwen3 revision cannot be generalised to Qwen as a family, other labs, or LLMs in general.
 
-## 6. implications for the current Qwen3 study
+## 6. Implications for the current Qwen3 study
 
 The present study's all-denial result is consistent with the direction reported by Kaiser and Enderby (2026), but the comparison is not a replication. The prompt/context literature supports examining how elicitation conditions shape answers, but the current categorical outcome has no variation, so the planned category-effect question is not estimable here.
 
@@ -133,7 +133,7 @@ The strongest defensible contribution may therefore be narrower:
 
 Do not claim that the experiment demonstrates reliable introspection, consciousness, sentience, or welfare. Do not claim that it proves their absence.
 
-## 7. research gaps and next reading tasks
+## 7. Research gaps and next reading tasks
 
 Before drafting the literature review section, complete the following:
 - Obtain and read the full Kaiser and Enderby paper, including the exact Qwen model versions, question set, classifier training/evaluation, and limitations.
@@ -143,7 +143,7 @@ Before drafting the literature review section, complete the following:
 - Identify foundational work on self-report reliability/validity and construct measurement, including human introspection limitations, without assuming direct equivalence between human and LLM reports.
 - Identify appropriate methodological sources for repeated measures, within-cell pairwise similarity, clustered observations, and semantic evaluation.
 
-## 8. bibliographic records (initial)
+## 8. Bibliographic records (initial)
 
 - Alhetelah, B., & Ahmad, I. (2026). Measuring LLMs' Sensitivity to Paraphrased Opinion Prompts. *WASSA 2026*, 52–59. https://doi.org/10.18653/v1/2026.wassa-1.5
 - Berg, C., de Lucena, D., & Rosenblatt, J. (2025). Large Language Models Report Subjective Experience Under Self-Referential Processing. arXiv:2510.24797. https://arxiv.org/abs/2510.24797
@@ -158,7 +158,7 @@ Before drafting the literature review section, complete the following:
 
 
 
-## 9. additional source checks completed (25 december 2026)
+## 9. Additional source checks completed (25 december 2026)
 
 The literature matrix contains 20 distinct records after the Lindsey publication/preprint duplicate was consolidated and the two Butlin consciousness-assessment sources were added. Several records have now been checked against their primary publisher or repository pages:
 

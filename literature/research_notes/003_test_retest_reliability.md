@@ -3,7 +3,7 @@
 **Status:** Initial source-checked synthesis  
 **Prepared:** 7 December 2026
 
-## 1. concepts to distinguish
+## 1. Concepts to distinguish
 
 - **Repeatability (test–retest consistency):** agreement across independent runs under the same model/version, prompt, context, and generation settings.
 - **Reproducibility:** agreement across pre-specified changes in conditions, such as model, prompt, runtime, or deployment.
@@ -12,7 +12,7 @@
 
 A model can consistently produce the same incorrect or generic response. Different wording can also express the same coded category.
 
-## 2. selected studies
+## 2. Selected studies
 
 ### 2.1 Shyr et al. (2026): *A statistical framework for evaluating the repeatability and reproducibility of large language models*
 
@@ -50,7 +50,7 @@ The authors evaluate Mistral-7B-Instruct-v0.2 on 20 inputs, generating five resp
 
 **Limitations:** Its composite consistency score is task- and feature-specific. Five runs are an example, not a universal sample-size rule.
 
-## 3. measurement recommendations
+## 3. Measurement recommendations
 
 Our primary outcome is a nominal category:
 - affirms;
@@ -75,7 +75,7 @@ Preserve raw responses. Use blinded human coding and adjudication for the primar
 
 For two human coders and nominal labels, report raw agreement and Cohen's kappa. For multiple annotators and/or missing coding, consider Krippendorff's alpha (nominal). Keep this separate from model test–retest reliability. If an ordinal rating is introduced, use an ordinal-aware statistic such as weighted kappa. If a genuinely continuous outcome is introduced, an appropriately specified intraclass correlation coefficient may be suitable. Do not apply ICC automatically to nominal labels.
 
-## 4. provisional protocol decisions
+## 4. Provisional protocol decisions
 
 1. Estimate repeatability using independent repeated runs under identical conditions.
 2. Use **five repetitions per scenario-condition cell in the pilot** as a practical starting point, not a final statistically justified sample size. Final repetitions should depend on pilot variability, desired precision/power, compute budget, and the primary estimand.
@@ -86,13 +86,13 @@ For two human coders and nominal labels, report raw agreement and Cohen's kappa.
 7. If the model/API version changes during collection, pause and treat the new version as a separate configuration rather than silently pooling.
 8. Freeze the coding manual and primary analysis plan before confirmatory collection.
 
-## 5. refined measurable research question
+## 5. Refined measurable research question
 
 > Under a specified model version and generation configuration, how repeatable are the model's coded first-person self-report categories across independent runs, and how does that repeatability change under controlled prompt-framing and conversational-context manipulations?
 
 This is measurable without implying that reports are accurate, truthful, or evidence of subjective experience.
 
-## 6. references
+## 6. References
 
 - Shyr, C., Ren, B., Hsu, C.-Y., Nguyen, M.-H., Enger, M., Yan, C., Tinker, R. J., Cassini, T. A., Hamid, R., Wright, A., et al. (2026). A statistical framework for evaluating the repeatability and reproducibility of large language models. *Journal of the American Medical Informatics Association*. https://doi.org/10.1093/jamia/ocag186
 - Vaidya, S., & Saini, J. R. (2026). Consistency evaluation protocol: A reproducible framework for assessing large language model output repeatability. *MethodsX, 17*, 104069. https://doi.org/10.1016/j.mex.2026.104069

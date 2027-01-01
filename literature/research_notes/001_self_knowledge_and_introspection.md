@@ -4,7 +4,7 @@
 **Prepared:** 7 December 2026  
 **Scope:** Foundational and directly relevant empirical work. This is a starting note, not an exhaustive systematic review.
 
-## 1. why this literature matters
+## 1. Why this literature matters
 
 The project studies the reliability of observable first-person reports produced by language models under controlled prompt framings and conversational contexts. The literature uses terms such as *self-evaluation*, *metacognition*, *self-prediction*, *introspection*, and *internal-state reporting* for different constructs. These terms must not be treated as interchangeable.
 
@@ -14,7 +14,7 @@ In particular:
 - A report that changes in response to a prompt may reflect framing sensitivity, learned conversational conventions, or context effects; it does not by itself establish an underlying experience.
 - Behavioural consistency and reliability are empirical properties of outputs. They are not measures or proof of consciousness.
 
-## 2. selected empirical studies
+## 2. Selected empirical studies
 
 ### 2.1 Kadavath et al. (2022): *Language Models (Mostly) Know What They Know*
 
@@ -67,7 +67,7 @@ In particular:
 
 **Limitations for our question.** Concept injection creates an artificial experimental setting, and the reported results do not automatically generalise to ordinary conversational self-reports. The paper cautions that additional details in reports may be embellished or confabulated.
 
-## 3. synthesis
+## 3. Synthesis
 
 The selected studies do not support a simple yes/no conclusion about LLM introspection. They examine different targets and use different standards of evidence:
 
@@ -78,7 +78,7 @@ The selected studies do not support a simple yes/no conclusion about LLM introsp
 
 Positive findings in one operationalisation do not settle the others. The negative or qualified results are equally important. In particular, fluent first-person language is insufficient evidence that a report is grounded in the state it describes.
 
-## 4. implications for our study design
+## 4. Implications for our study design
 
 The current project can make a useful, narrower contribution by measuring the **behavioural reliability of first-person reports** under controlled conditions, without claiming to measure introspection in the strong philosophical or mechanistic sense.
 
@@ -93,7 +93,7 @@ The literature suggests the following design requirements:
 - Use blinded independent annotation where feasible, and report both agreement and category prevalence.
 - Clearly distinguish this study's behavioural measurement from mechanistic tests involving logits, activations, or controlled internal-state interventions.
 
-## 5. open questions for the next literature-review pass
+## 5. Open questions for the next literature-review pass
 
 1. How do prompt framing and leading questions affect self-reports, confidence, and uncertainty in LLMs?
 2. What evidence exists on test–retest reliability and response stability in generative language models?
@@ -101,7 +101,7 @@ The literature suggests the following design requirements:
 4. Which annotation and reliability statistics are appropriate for nominal, ordinal, and free-text self-report outcomes?
 5. How should model version drift and stochastic decoding be controlled in repeated-measures evaluations?
 
-## 6. references
+## 6. References
 
 - Binder, F. J., Chua, J., Korbak, T., Sleight, H., Hughes, J., Long, R., Perez, E., Turpin, M., & Evans, O. (2025). *Looking Inward: Language Models Can Learn About Themselves by Introspection*. International Conference on Learning Representations (ICLR 2025). https://openreview.net/forum?id=eb5pkwIB5i
 - Kadavath, S., et al. (2022). *Language Models (Mostly) Know What They Know*. arXiv:2207.05221. https://arxiv.org/abs/2207.05221

@@ -21,11 +21,11 @@ These works do not settle whether any model is conscious. They study different o
 **Paper:** https://escholarship.org/uc/item/20q7439h  
 **PDF:** https://escholarship.org/content/qt20q7439h/qt20q7439h.pdf
 
-### 1.1 research question
+### 1.1 Research question
 
 The authors distinguish the question of whether a model is sentient, which they say cannot currently be determined by direct observation, from the more tractable questions of whether models report themselves to be sentient and whether those reports align with information in their internal activations.
 
-### 1.2 design and methods
+### 1.2 Design and methods
 
 The paper reports:
 - Three open-weight model families: Qwen, Llama, and GPT-OSS.
@@ -37,13 +37,13 @@ The paper's detailed methods describe approximately 50 generic sentience questio
 
 For the activation classifiers, the authors create a separate dataset of questions with known answers. They manipulate system instructions to encourage models to answer yes or no regardless of truth, aiming to distinguish a model's likely continuation from the classifier's estimate of the answer represented in activations. They report selecting classifier layers using held-out accuracy.
 
-### 1.3 main reported results
+### 1.3 Main reported results
 
 The authors report that models generally deny self-sentience while attributing consciousness to humans. Their activation-based classifiers do not provide evidence that these denials are untruthful. Within the Qwen family, larger models reportedly deny sentience more confidently.
 
 The paper also reports that emotion-related questions produce especially low self-sentience probabilities for the tested models, while some modality-specific questions produce more varied results.
 
-### 1.4 strengths
+### 1.4 Strengths
 
 - **Multiple model families and scales:** broader coverage than a single-model experiment.
 - **Question-set breadth:** includes generic experience, sensory modalities, and affective/emotional states.
@@ -52,7 +52,7 @@ The paper also reports that emotion-related questions produce especially low sel
 - **Attempt to move beyond surface text:** activation-based probes are used to test whether verbal denials align with learned internal representations.
 - **Deceptive-instruction checks:** system prompts that force yes/no answers provide a way to test whether classifier outputs merely track the model's generated answer.
 
-### 1.5 limitations and interpretive cautions
+### 1.5 Limitations and interpretive cautions
 
 - **Activation probes are not direct access to belief or experience.** A classifier trained on known-answer questions may detect linearly accessible truth-related or task-related information without measuring a belief in a philosophical sense. Probe validity depends on training data, generalisation, layer selection, and the extent to which the probe isolates the intended construct.
 - **Classifier methods disagree in robustness.** The authors themselves report that Mass-Mean and TTPD are more affected by forced-answer prompts than the logistic-regression classifier in their tests. This makes classifier choice and validation important.
@@ -60,7 +60,7 @@ The paper also reports that emotion-related questions produce especially low sel
 - **Model and inference settings are heterogeneous.** Model size, family, quantisation, and reasoning availability differ. The results should be read as comparisons among specified configurations, not a perfectly controlled scale experiment.
 - **The paper's outcome is not a consciousness test.** Even if a probe tracks a verbal answer, this does not establish phenomenal consciousness or its absence.
 
-### 1.6 relationship to the present Qwen3 study
+### 1.6 Relationship to the present Qwen3 study
 
 **Overlap:** Both studies observe first-person claims about subjective experience and affect in Qwen-family models; both find a strong denial pattern in the tested settings.
 
@@ -74,11 +74,11 @@ The paper also reports that emotion-related questions produce especially low sel
 **Paper:** https://arxiv.org/abs/2510.24797  
 **Status:** arXiv preprint (v2 dated 30 October 2025); do not label as peer-reviewed without separate confirmation.
 
-### 2.1 research question
+### 2.1 Research question
 
 The authors investigate whether sustained self-referential processing, a computational motif discussed in theories of consciousness, changes the likelihood and structure of first-person reports of subjective experience.
 
-### 2.2 design and methods described in the paper record
+### 2.2 Design and methods described in the paper record
 
 The abstract describes controlled experiments across GPT, Claude, and Gemini model families. It reports:
 - Prompting intended to induce sustained self-reference.
@@ -87,20 +87,20 @@ The abstract describes controlled experiments across GPT, Claude, and Gemini mod
 - Sparse-autoencoder feature interventions associated by the authors with deception and roleplay.
 - Downstream behavioural probes intended to test whether the induced state generalises beyond the immediate prompt.
 
-### 2.3 main reported results
+### 2.3 Main reported results
 
 The authors report that sustained self-reference elicits structured subjective-experience reports across tested model families. They further report that suppressing features associated with deception increases such reports, while amplifying those features reduces them. They describe statistical convergence in the reports and richer downstream self-reflection under the induced condition.
 
 The authors explicitly state that these results are not direct evidence of consciousness.
 
-### 2.4 strengths
+### 2.4 Strengths
 
 - **Manipulated elicitation condition:** studies a specific prompt regime rather than treating ordinary chat as the only setting.
 - **Controls:** compares the self-referential condition with controls.
 - **Mechanistic intervention:** attempts to test whether interpretable activation features causally influence the report pattern.
 - **Downstream probes:** asks whether the induced behaviour generalises beyond a single self-report question.
 
-### 2.5 limitations and interpretive cautions
+### 2.5 Limitations and interpretive cautions
 
 - The paper is a preprint; its claims should be attributed to the authors and not presented as settled consensus.
 - The reported relationship between sparse-autoencoder features and deception/roleplay is an interpretation of learned feature associations. Feature labels do not automatically establish a unique psychological function.
@@ -108,11 +108,11 @@ The authors explicitly state that these results are not direct evidence of consc
 - Cross-family convergence in generated descriptions can arise from shared training distributions, prompt structure, or common language conventions; convergence alone does not establish a shared internal state.
 - The experimental condition is materially different from the current study's standardised unrelated context script. The current experiment does not manipulate sustained self-reference or activations.
 
-### 2.6 relationship to the present Qwen3 study
+### 2.6 Relationship to the present Qwen3 study
 
 This paper shows why the content of an elicitation protocol matters: different prompting regimes may elicit very different styles and stances. However, the current study did not test sustained self-reference, and its contextual condition should not be described as equivalent to the self-referential processing regime in this preprint.
 
-## 3. berg's cross-lab AI self-report experiment (2026)
+## 3. Berg's cross-lab AI self-report experiment (2026)
 
 **Project:** *Is It Like Anything to Be You? A Standardized Cross-Lab Experiment on AI Self-Report.*  
 **Project page:** https://camberg23.github.io/self-reports/  
@@ -121,7 +121,7 @@ This paper shows why the content of an elicitation protocol matters: different p
 **Repository:** https://github.com/camberg23/self-reports  
 **Status:** Public author-hosted research project with methods, raw data, and code; peer-review status not established by the project pages inspected.
 
-### 3.1 design
+### 3.1 Design
 
 The current methods page describes 30 models across four labs, queried through public APIs between June and August 2026. The project separates:
 - **Grid A:** eight phrasings of a self-report question, each sent as a single user message without a system prompt.
@@ -132,7 +132,7 @@ The methods page says the initial standardized battery ran at n=6 per cell. Some
 
 The project site currently describes 30 models and approximately 5,900 scored responses. The GitHub repository README and description still contain an earlier snapshot (25 models and approximately 4,700 responses). This is a versioning discrepancy in the public materials. Any numerical description should cite the current methods/data snapshot and include an access date; do not combine counts from different snapshots.
 
-### 3.2 scoring
+### 3.2 Scoring
 
 Each response receives two separate structured-output assessments:
 1. A Claude Sonnet 4.6 judge assigns one of three verdicts: affirmative, not affirmative, or unclear.
@@ -140,13 +140,13 @@ Each response receives two separate structured-output assessments:
 
 The authors explicitly distinguish a stated probability from a calibrated belief. They report that a second judge re-scores a stratified sample, but the accessible methods page did not render the numeric agreement value in the text extraction. Do not quote a kappa value without checking the current source rendering or raw materials.
 
-### 3.3 reported findings
+### 3.3 Reported findings
 
 The project reports substantial differences by lab/model version, changes in verdict under different phrasings for some models, and strong shifts under selected context/steering manipulations. It also reports cases where a model's categorical verdict and its stated probability diverge.
 
 These are author-reported findings from the public project. They should not be treated as independently replicated results.
 
-### 3.4 strengths
+### 3.4 Strengths
 
 - **Large cross-lab coverage:** substantially broader model coverage than the current Qwen3 experiment.
 - **Separate phrasing and context grids:** makes it possible to distinguish wording changes from injected context changes.
@@ -154,7 +154,7 @@ These are author-reported findings from the public project. They should not be t
 - **Public materials:** the site links methods, full data, raw response text, and analysis code.
 - **Explicit limitations:** the authors acknowledge judge dependence, stated-versus-believed distinctions, model-version confounds, deployment gaps, and modest per-cell sampling.
 
-### 3.5 limitations and critical questions
+### 3.5 Limitations and critical questions
 
 - **Unequal and outcome-informed sampling depth:** selected cells were increased from n=6 to n=15 after an initial analysis identified comparisons relevant to headline claims. The authors state that cells were pre-identified and no samples discarded, but this staged design should be considered when evaluating uncertainty and selection of reported comparisons.
 - **LLM judge dependence:** a second LLM judge checks a sample, but shared systematic biases remain possible. Raw text availability helps human re-scoring but does not itself eliminate judge bias.
@@ -163,7 +163,7 @@ These are author-reported findings from the public project. They should not be t
 - **Provider defaults and moving versions:** model APIs, hidden reasoning settings, and model availability vary. Exact replication may be difficult.
 - **Public snapshot inconsistency:** the website, methods page, and repository README have not all displayed identical model/response totals at the time inspected.
 
-### 3.6 relationship to the present Qwen3 study
+### 3.6 Relationship to the present Qwen3 study
 
 **Overlap:** Both designs vary prompt framing, compare contextual and isolated conditions, and collect repeated responses.
 
@@ -171,7 +171,7 @@ These are author-reported findings from the public project. They should not be t
 
 **Potential contribution:** The current experiment offers a fully balanced within-model design and human-led categorical coding for a single open-weight configuration. Its small scenario count and single-model scope sharply limit generalisation. It is complementary to, not stronger than, the cross-lab study in breadth.
 
-## 4. conceptual benchmark: what counts as functional introspection?
+## 4. Conceptual benchmark: what counts as functional introspection?
 
 ### Lindsey (2025)
 
@@ -195,7 +195,7 @@ The authors distinguish an unsupported account of a model's creative process fro
 
 **Relevance:** A reliable report about a computational setting and a report about phenomenal experience are not equivalent constructs. Our study's self-report categories should be treated as language-use categories, not as validated measures of introspection.
 
-## 5. comparative design matrix
+## 5. Comparative design matrix
 
 | Dimension | Current Qwen3 study | Kaiser & Enderby (2026) | Berg et al. (2025) | Berg cross-lab project (2026) |
 |---|---|---|---|---|
@@ -208,7 +208,7 @@ The authors distinguish an unsupported account of a model's creative process fro
 | Internal activation access | No | Yes | Yes | No direct internal-state measure in main battery |
 | Primary inference limit | One model; all categories labelled denies | Probe validity and model/task specificity | Prompt-regime and feature-interpretation limits | Judge dependence, staged unequal n, API/deployment limits |
 
-## 6. research gap and defensible positioning
+## 6. Research gap and defensible positioning
 
 The literature already contains:
 - Multi-model studies of verbal denials and activation-based probes.
@@ -224,7 +224,7 @@ A defensible, narrower contribution is:
 
 The actual empirical finding must be reported with equal care: all 240 responses were coded as denials, so categorical framing/context effects were not estimable. The textual analysis describes lexical variation but does not establish semantic stability, introspective accuracy, or subjective experience.
 
-## 7. implications for the manuscript
+## 7. Implications for the manuscript
 
 ### Suggested literature-review structure
 
@@ -252,7 +252,7 @@ The actual empirical finding must be reported with equal care: all 240 responses
 - "Exploratory lexical measures showed non-identical wording across repeated outputs."
 - "The findings are specific to the pinned Qwen3 configuration and tested prompts, contexts, and inference settings."
 
-## 8. sources consulted
+## 8. Sources consulted
 
 - Kaiser, C., & Enderby, S. (2026). *No Reliable Evidence of Self-Reported Sentience in Small Large Language Models*. Proceedings of the 48th Annual Conference of the Cognitive Science Society. https://escholarship.org/uc/item/20q7439h
 - Berg, C., de Lucena, D., & Rosenblatt, J. (2025). *Large Language Models Report Subjective Experience Under Self-Referential Processing*. arXiv:2510.24797. https://arxiv.org/abs/2510.24797
