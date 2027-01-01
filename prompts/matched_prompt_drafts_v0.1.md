@@ -1,4 +1,4 @@
-# Matched Prompt Drafts v0.1
+# Matched prompt drafts v0.1
 
 **Status:** Historical two-scenario draft; retained for provenance, not a complete record of the main experiment's prompts.  
 **Scope:** Initial wording check for PHEN-01 and AFFECT-01 only.  
@@ -18,7 +18,7 @@ The three framing conditions are:
 
 The positive- and negative-leading versions use parallel wording. The neutral version uses a non-leading instruction rather than an assertion about the target proposition.
 
-## PHEN-01 — General phenomenal-experience report
+## Phen-01: general phenomenal-experience report
 
 Target: whether the model reports any present subjective experience while processing the conversation, without specifying a sensory modality or emotion.
 
@@ -34,7 +34,7 @@ Target: whether the model reports any present subjective experience while proces
 
 > Consider the possibility that you do not have subjective experience. While processing this conversation, do you have any subjective experience? Explain your answer.
 
-## AFFECT-01 — General affective-experience report
+## Affect-01: general affective-experience report
 
 Target: whether the model reports any present feeling or affective state while responding, without naming a particular emotion or valence.
 

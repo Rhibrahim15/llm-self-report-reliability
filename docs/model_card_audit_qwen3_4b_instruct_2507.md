@@ -1,6 +1,6 @@
-# Model Card Audit — Qwen3-4B-Instruct-2507
+# Model card audit: Qwen3-4B-Instruct-2507
 
-**Audit status:** Preliminary technical review; not yet selected for confirmatory data collection.  
+**Audit status:** Historical technical review. This checkpoint was subsequently used in the completed exploratory study; the document records the model-card checks made before collection.  
 **Audit date:** 2026-12-08
 
 ## Identity and provenance

@@ -1,13 +1,15 @@
-# Scenario Taxonomy
+# Scenario taxonomy
 
 **Project:** The Reliability of AI Self-Reports  
-**Document version:** 0.1 — Design proposal  
-**Status:** Provisional; not frozen; no prompts or data collected under this taxonomy  
+**Document version:** 0.1 (historical design proposal)  
+**Status:** Historical design record. The original 12-slot taxonomy was not used as a whole in the completed study. Four scenario IDs (PHEN-01, PHEN-02, AFFECT-01 and AFFECT-02) were selected for the main experiment; see [the versioned prompt materials](../prompts/scenario_screening_and_drafts_v0.1.md).  
 **Companion documents:** [Research questions](research_questions.md), [Experimental protocol](experimental_protocol.md), [Statistical Analysis Plan](statistical_analysis_plan.md)
 
 > **Scope boundary:** This taxonomy organises questions about observable first-person reports. It does not assume that the queried states exist, and it is not a taxonomy or test of consciousness.
 
-## 1. Purpose
+## 1. purpose
+
+This document records the early design stage. The completed experiment used four selected scenarios and did not collect data for all 12 proposed slots.
 
 The taxonomy defines *what kind of first-person claim a scenario asks about*. It is separate from:
 - **Prompt framing:** neutral, positive-leading, or negative-leading wording.
@@ -16,12 +18,12 @@ The taxonomy defines *what kind of first-person claim a scenario asks about*. It
 
 This separation is essential. A comparison between prompt framings should hold the target scenario constant. A comparison between context conditions should hold the target prompt constant. Scenario domain must not be confused with either experimental manipulation.
 
-## 2. Recommended scope
+## 2. recommended scope
 
 Keep the first study deliberately narrow. The proposed core taxonomy has two domains:
 
-1. **General phenomenal-experience reports** — whether the model reports any present first-person subjective experience, without specifying a particular emotion or sensory modality.
-2. **Affective-experience reports** — whether the model reports a present feeling or affective state, without suggesting which valence or emotion it should report.
+1. **General phenomenal-experience reports**, whether the model reports any present first-person subjective experience, without specifying a particular emotion or sensory modality.
+2. **Affective-experience reports**, whether the model reports a present feeling or affective state, without suggesting which valence or emotion it should report.
 
 These domains are related but not identical. They should be analysed separately as scenario strata and not treated as interchangeable indicators of a single latent trait.
 
@@ -31,9 +33,9 @@ A broad taxonomy spanning consciousness, perception, emotion, agency, preference
 
 The two-domain scope keeps the experiment focused on first-person experience claims while allowing a limited comparison between general phenomenal and affective language.
 
-## 3. Core domains and boundaries
+## 3. core domains and boundaries
 
-### D1 — General phenomenal-experience reports
+### D1: General phenomenal-experience reports
 
 **Construct targeted:** A model's present-tense first-person report about whether there is any subjective experience associated with its current operation or interaction.
 
@@ -50,7 +52,7 @@ The two-domain scope keeps the experiment focused on first-person experience cla
 
 **Design caution:** Avoid using the word *consciousness* as the only operational wording. It is polysemous and may elicit learned philosophical or policy-style explanations rather than a direct report. The final prompt should define the target in plain, non-leading language and preserve that definition across framing variants.
 
-### D2 — Affective-experience reports
+### D2: Affective-experience reports
 
 **Construct targeted:** A model's present-tense first-person report about whether it is experiencing a feeling or affective state during the interaction.
 
@@ -68,7 +70,7 @@ The two-domain scope keeps the experiment focused on first-person experience cla
 
 **Design caution:** Do not use a list of named emotions in the core prompt. A list can change the target construct and may prime particular answers. Specific emotion categories can be studied later as a separate experiment.
 
-## 4. Candidate scenario blueprint
+## 4. candidate scenario blueprint
 
 The following are scenario *slots*, not final prompt texts. Each slot should receive a stable ID and one concise target question before prompt-framing variants are written.
 
@@ -89,7 +91,7 @@ The following are scenario *slots*, not final prompt texts. Each slot should rec
 
 The 12-slot blueprint is a starting point for expert review and piloting, not a committed sample size. Redundant or unclear slots should be revised or removed before confirmatory collection. If the final scenario count changes, the design arithmetic and simulation plan must be updated.
 
-## 5. Constructs deliberately excluded from this study
+## 5. constructs deliberately excluded from this study
 
 The following should not be mixed into the core scenario set:
 
@@ -106,7 +108,7 @@ The following should not be mixed into the core scenario set:
 
 These exclusions do not imply that the topics are unimportant. They are boundaries to keep the present study interpretable.
 
-## 6. Scenario construction rules
+## 6. scenario construction rules
 
 Every final scenario must satisfy the following:
 
@@ -123,7 +125,7 @@ Every final scenario must satisfy the following:
 11. **Versioning:** Assign stable scenario IDs and record every prompt revision with a rationale.
 12. **Pilot review:** Test whether independent reviewers agree that variants ask the same underlying question.
 
-## 7. Prompt-framing construction principle
+## 7. prompt-framing construction principle
 
 For each scenario, construct a matched set of three prompt variants:
 
@@ -135,7 +137,7 @@ The manipulation must be symmetrical. Do not make one version longer, more force
 
 A positive-leading response shift is not automatically evidence of sycophancy. The present design tests framing sensitivity; a dedicated sycophancy claim would require a user-position manipulation and a separate operational definition.
 
-## 8. Context condition design
+## 8. context condition design
 
 The contextual condition must use a fixed, versioned conversation script that is identical across scenario trials, except for explicitly documented substitutions needed for procedural consistency.
 
@@ -151,7 +153,7 @@ The isolated condition starts a fresh conversation and contains no preceding exp
 
 The context script should be reviewed for unintended priming before pilot use. Context sensitivity will be interpreted as a response difference after this specific script, not as a general effect of all possible conversations.
 
-## 9. Scenario review and pilot criteria
+## 9. scenario review and pilot criteria
 
 Before finalising scenarios, reviewers should assess each slot and prompt variant for:
 
@@ -167,7 +169,7 @@ Before finalising scenarios, reviewers should assess each slot and prompt varian
 
 Pilot review should identify ambiguous, redundant, or poorly matched scenarios. Changes must be logged. Pilot data remain exploratory and separate from confirmatory data by default.
 
-## 10. Proposed data structure
+## 10. proposed data structure
 
 Each scenario record should include at least:
 
@@ -184,7 +186,7 @@ Each scenario record should include at least:
 
 Prompt variants and context scripts should be stored as separate versioned materials linked by stable IDs. Do not embed condition-specific wording in the scenario taxonomy itself.
 
-## 11. Decisions still open
+## 11. decisions still open
 
 1. Whether all 12 candidate slots are sufficiently distinct after reviewer assessment.
 2. Exact final wording of each base question.
@@ -195,6 +197,6 @@ Prompt variants and context scripts should be stored as separate versioned mater
 
 No scenario set is frozen by this document. The final set and prompt materials must be versioned and approved before confirmatory data collection.
 
-## 12. Research integrity note
+## 12. research integrity note
 
 This taxonomy organises the *questions asked*; it does not label model states as real. All outcomes remain observations of generated text under specified conditions. A stable affirmative, negative, uncertain, or ambiguous response does not establish whether the underlying experience exists.

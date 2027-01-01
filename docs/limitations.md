@@ -1,12 +1,12 @@
-# Study Limitations and Interpretation Boundaries
+# Study limitations and interpretation boundaries
 
-**Status:** Living document; update as the design and evidence base develop.
+**Status:** Retrospective summary of limitations identified in the completed exploratory study.
 
 ## Core interpretation boundary
 
 This study measures observable language-model outputs under specified prompts, contexts, model versions, and generation settings. It does not directly measure subjective experience, consciousness, or welfare.
 
-## Anticipated limitations
+## Limitations identified in the completed study
 
 1. **No ground truth for subjective experience:** Consistency cannot establish that a self-report is true or introspectively accurate.
 2. **Prompt dependence:** Wording can alter outputs and may not isolate one construct.

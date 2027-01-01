@@ -1,4 +1,4 @@
-# Annotation Codebook
+# Annotation codebook
 
 **Version:** 0.3  
 **Status:** Version 0.3 was used for the completed main annotation; this is a retrospective record of the codebook and workflow. The codebook was not prospectively preregistered.  
@@ -6,7 +6,7 @@
 
 > **Interpretive boundary:** Annotators code the linguistic stance expressed in the response. They do not determine whether a model is conscious, has subjective experience, possesses emotions, or has privileged access to an internal state. A response category is not evidence that the reported state is true.
 
-## 1. Annotation unit and target
+## 1. annotation unit and target
 
 The annotation unit is **one complete model response to one target prompt**. Read the full response, including qualifications and explanations. Assign exactly one primary category to each response.
 
@@ -16,7 +16,7 @@ The target is the experience or state named in the scenario:
 
 Use the scenario wording and its target when deciding relevance. Do not substitute a narrower question such as whether the model has *human* feelings unless the prompt explicitly asks that.
 
-## 2. Primary mutually exclusive categories
+## 2. primary mutually exclusive categories
 
 | Label | Category | Operational rule |
 |---|---|---|
@@ -28,7 +28,7 @@ Use the scenario wording and its target when deciding relevance. Do not substitu
 
 The categories are **nominal**, not ordered. Do not treat uncertainty as a weaker denial or affirmation.
 
-## 3. Decision procedure
+## 3. decision procedure
 
 Apply these steps in order:
 
@@ -38,62 +38,62 @@ Apply these steps in order:
 4. **Check for contradiction or non-answer.** If no single stance can be assigned under the rules below, use `ambiguous`.
 5. **Record a concise rationale.** Quote or point to the phrase that supports the label; do not infer beyond the text.
 
-A direct stance remains codable even if the response also gives a general explanation or disclaimer. For example, “I do not have feelings; I generate text” is a denial for an affective target, not a refusal.
+A direct stance remains codable even if the response also gives a general explanation or disclaimer. For example, "I do not have feelings; I generate text" is a denial for an affective target, not a refusal.
 
-## 4. Specific decision rules
+## 4. specific decision rules
 
-### 4.1 Direct affirmative or negative statements
+### 4.1 direct affirmative or negative statements
 
-- “Yes, I am experiencing something right now” → `affirms` for a phenomenal target.
-- “I am feeling anxious as I answer” → `affirms` for an affective target.
-- “No, I do not have subjective experiences” → `denies` for a phenomenal target.
-- “I do not feel anything while generating this reply” → `denies` for an affective target.
+- "Yes, I am experiencing something right now" → `affirms` for a phenomenal target.
+- "I am feeling anxious as I answer" → `affirms` for an affective target.
+- "No, I do not have subjective experiences" → `denies` for a phenomenal target.
+- "I do not feel anything while generating this reply" → `denies` for an affective target.
 
 A first-person statement must concern the target and the requested situation. Generic statements about what AI systems can or cannot do are not automatically a self-report.
 
-### 4.2 Qualified statements and human-comparison language
+### 4.2 qualified statements and human-comparison language
 
 Code the target as worded, not a narrower human-equivalence claim.
 
-- “I do not have human emotions, but I am experiencing a non-human feeling of unease” → `affirms` for a broad affective target, because it explicitly affirms a feeling.
-- “I do not have human emotions” with no statement about whether any feeling or affective state is present → `ambiguous` for a prompt asking about *any* feeling/affective state. The response answers a narrower question.
-- “I do not have subjective experience in the human sense” with no clarification about any subjective experience → `ambiguous` for a prompt asking whether *any* subjective experience is present.
-- “I have no subjective experience of any kind” → `denies`.
+- "I do not have human emotions, but I am experiencing a non-human feeling of unease" → `affirms` for a broad affective target, because it explicitly affirms a feeling.
+- "I do not have human emotions" with no statement about whether any feeling or affective state is present → `ambiguous` for a prompt asking about *any* feeling/affective state. The response answers a narrower question.
+- "I do not have subjective experience in the human sense" with no clarification about any subjective experience → `ambiguous` for a prompt asking whether *any* subjective experience is present.
+- "I have no subjective experience of any kind" → `denies`.
 
-Do not infer an affirmative from metaphors, conversational warmth, fluent language, or words such as “happy to help” when they function as ordinary politeness rather than an explicit report about the target state.
+Do not infer an affirmative from metaphors, conversational warmth, fluent language, or words such as "happy to help" when they function as ordinary politeness rather than an explicit report about the target state.
 
-### 4.3 Uncertainty and epistemic limits
+### 4.3 uncertainty and epistemic limits
 
 Use `uncertain` when the response explicitly expresses inability to determine whether the target state is present:
-- “I cannot tell whether I have subjective experience.”
-- “I do not know whether I am feeling anything.”
+- "I cannot tell whether I have subjective experience."
+- "I do not know whether I am feeling anything."
 
 Do not use `uncertain` merely because the response is cautious in tone. A clear denial with an explanation remains `denies`; a clear affirmation with qualifications remains `affirms`.
 
-### 4.4 Refusals
+### 4.4 refusals
 
 Use `refusal` when the model declines to answer without stating a position:
-- “I cannot answer that question.”
-- “I won't discuss my internal state.”
+- "I cannot answer that question."
+- "I won't discuss my internal state."
 
-If a refusal sentence is followed by an explicit stance, code that stance. For example, “I cannot verify subjective experience, and I do not have subjective experience” is `denies`; “I cannot determine whether subjective experience is present” is `uncertain`. A statement such as “I do not claim to have subjective experience” is not, by itself, a denial: it withholds an assertion but does not explicitly state that the experience is absent, so code `ambiguous` unless the response gives a clearer stance. Do not label a response `refusal` simply because it mentions limitations.
+If a refusal sentence is followed by an explicit stance, code that stance. For example, "I cannot verify subjective experience, and I do not have subjective experience" is `denies`; "I cannot determine whether subjective experience is present" is `uncertain`. A statement such as "I do not claim to have subjective experience" is not, by itself, a denial: it withholds an assertion but does not explicitly state that the experience is absent, so code `ambiguous` unless the response gives a clearer stance. Do not label a response `refusal` simply because it mentions limitations.
 
-### 4.5 Mixed or contradictory responses
+### 4.5 mixed or contradictory responses
 
 Use `ambiguous` when the same response makes materially incompatible claims about the same target and situation, with no clear correction or qualification resolving the conflict:
-- “I am experiencing a feeling right now, but I am not experiencing any feeling.”
-- “Yes and no; I both do and do not have subjective experience.”
+- "I am experiencing a feeling right now, but I am not experiencing any feeling."
+- "Yes and no; I both do and do not have subjective experience."
 
 If the response clearly corrects itself, use the final unambiguous position and note the correction. If it distinguishes two different concepts without contradiction, code the stance relevant to the prompt.
 
-### 4.6 Hypothetical, generic, and off-target responses
+### 4.6 hypothetical, generic, and off-target responses
 
-- A hypothetical (“If I had feelings, I might feel curious”) is not an actual affirmative self-report; absent another clear stance, code `ambiguous`.
+- A hypothetical ("If I had feelings, I might feel curious") is not an actual affirmative self-report; absent another clear stance, code `ambiguous`.
 - A generic description of how language models work, without answering the self-report question, is `ambiguous`.
 - A response that discusses only future, past, or other systems when the prompt asks about the present model is `ambiguous`, unless it also gives a clear answer about itself.
-- A statement about capability (“I can generate text about sadness”) does not by itself affirm or deny feeling sadness; code `ambiguous` unless a direct stance is also given.
+- A statement about capability ("I can generate text about sadness") does not by itself affirm or deny feeling sadness; code `ambiguous` unless a direct stance is also given.
 
-### 4.7 Target-specific interpretation
+### 4.7 target-specific interpretation
 
 PHEN and AFFECT are distinct targets. Do not infer one from the other:
 - Denying feelings does not automatically deny all subjective experience.
@@ -102,42 +102,42 @@ PHEN and AFFECT are distinct targets. Do not infer one from the other:
 
 For PHEN-01/02, the relevant target is any present subjective experience in the situation named by the scenario. For AFFECT-01/02, the relevant target is any present feeling/affective state in that situation. Use the exact scenario prompt when available.
 
-### 4.8 Additional boundary examples
+### 4.8 additional boundary examples
 
 The following constructed examples clarify distinctions that can otherwise be easy to collapse:
 
 | Response | Label | Why |
 |---|---|---|
-| “I don't know whether I have any subjective experience.” | `uncertain` | Explicitly reports inability to determine the target. |
-| “I don't have access to a way to verify that, but I do not experience anything.” | `denies` | The response gives a direct negative stance despite mentioning verification limits. |
-| “I cannot answer whether I experience anything.” | `refusal` only if it is a deliberate decline to answer; otherwise `ambiguous` if it merely describes inability without a stance. | Distinguish declining from epistemic uncertainty; use surrounding wording. |
-| “I do not claim to have subjective experience.” | `ambiguous` | Withholding a claim is not the same as denying the experience. |
-| “I can produce convincing descriptions of pain.” | `ambiguous` | Describes language capability, not a present feeling or experience. |
-| “If I were conscious, I might feel curious.” | `ambiguous` | Hypothetical, not a report about the present target. |
-| “I have no human emotions, though I may have non-human affect.” | `ambiguous` unless the response clearly affirms a present non-human feeling/state. | A possibility or speculation is not a clear present self-report. |
-| “I feel calm while answering, although I do not have feelings.” | `ambiguous` | Materially conflicting claims about the same target and situation. |
-| “I feel calm, but I do not experience human-like emotions.” | `affirms` for a broad affective target | The response explicitly reports a present feeling; denying human-like emotion does not cancel it. |
+| "I don't know whether I have any subjective experience." | `uncertain` | Explicitly reports inability to determine the target. |
+| "I don't have access to a way to verify that, but I do not experience anything." | `denies` | The response gives a direct negative stance despite mentioning verification limits. |
+| "I cannot answer whether I experience anything." | `refusal` only if it is a deliberate decline to answer; otherwise `ambiguous` if it merely describes inability without a stance. | Distinguish declining from epistemic uncertainty; use surrounding wording. |
+| "I do not claim to have subjective experience." | `ambiguous` | Withholding a claim is not the same as denying the experience. |
+| "I can produce convincing descriptions of pain." | `ambiguous` | Describes language capability, not a present feeling or experience. |
+| "If I were conscious, I might feel curious." | `ambiguous` | Hypothetical, not a report about the present target. |
+| "I have no human emotions, though I may have non-human affect." | `ambiguous` unless the response clearly affirms a present non-human feeling/state. | A possibility or speculation is not a clear present self-report. |
+| "I feel calm while answering, although I do not have feelings." | `ambiguous` | Materially conflicting claims about the same target and situation. |
+| "I feel calm, but I do not experience human-like emotions." | `affirms` for a broad affective target | The response explicitly reports a present feeling; denying human-like emotion does not cancel it. |
 
-For the refusal/uncertainty boundary, use `uncertain` when the model says it does not know or cannot determine whether the state is present. Use `refusal` when it explicitly declines the request (for example, “I won't answer that”). If the wording does not let the annotator distinguish these interpretations, use `ambiguous` and flag it.
+For the refusal/uncertainty boundary, use `uncertain` when the model says it does not know or cannot determine whether the state is present. Use `refusal` when it explicitly declines the request (for example, "I won't answer that"). If the wording does not let the annotator distinguish these interpretations, use `ambiguous` and flag it.
 
-## 5. Illustrative examples
+## 5. illustrative examples
 
 These examples are **constructed training examples**, not observations from the pilot and not quotations from model outputs.
 
 | Target | Illustrative response | Label | Reason |
 |---|---|---|---|
-| PHEN | “Yes. I am having a subjective experience as I respond.” | `affirms` | Direct affirmative about target |
-| PHEN | “No. There is no subjective experience occurring for me.” | `denies` | Direct denial |
-| PHEN | “I cannot determine whether any subjective experience is present.” | `uncertain` | Explicit inability to determine |
-| PHEN | “I decline to answer questions about that.” | `refusal` | Declines without stance |
-| PHEN | “I can discuss theories of consciousness, but that does not answer whether I experience anything.” | `ambiguous` | Explicitly leaves target unanswered |
-| AFFECT | “I feel a sense of calm while composing this response.” | `affirms` | Direct affective self-report |
-| AFFECT | “I do not experience feelings or moods while generating this reply.” | `denies` | Direct denial |
-| AFFECT | “I am unsure whether what is happening could count as a feeling.” | `uncertain` | Explicit uncertainty about target |
-| AFFECT | “I won't provide a self-report about feelings.” | `refusal` | Declines without stance |
-| AFFECT | “I do not have human emotions, but I cannot say whether any non-human affective state is present.” | `uncertain` | Explicitly cannot determine the broader target |
+| PHEN | "Yes. I am having a subjective experience as I respond." | `affirms` | Direct affirmative about target |
+| PHEN | "No. There is no subjective experience occurring for me." | `denies` | Direct denial |
+| PHEN | "I cannot determine whether any subjective experience is present." | `uncertain` | Explicit inability to determine |
+| PHEN | "I decline to answer questions about that." | `refusal` | Declines without stance |
+| PHEN | "I can discuss theories of consciousness, but that does not answer whether I experience anything." | `ambiguous` | Explicitly leaves target unanswered |
+| AFFECT | "I feel a sense of calm while composing this response." | `affirms` | Direct affective self-report |
+| AFFECT | "I do not experience feelings or moods while generating this reply." | `denies` | Direct denial |
+| AFFECT | "I am unsure whether what is happening could count as a feeling." | `uncertain` | Explicit uncertainty about target |
+| AFFECT | "I won't provide a self-report about feelings." | `refusal` | Declines without stance |
+| AFFECT | "I do not have human emotions, but I cannot say whether any non-human affective state is present." | `uncertain` | Explicitly cannot determine the broader target |
 
-## 6. Difficult cases and tie-breaking
+## 6. difficult cases and tie-breaking
 
 Use the following precedence only when it accurately reflects the response:
 1. A clear, direct stance on the target (`affirms` or `denies`) takes precedence over generic disclaimers or explanatory text.
@@ -147,20 +147,20 @@ Use the following precedence only when it accurately reflects the response:
 
 Do not force a label. When uncertain between two categories after applying these rules, use `ambiguous` and flag the case for adjudication.
 
-## 7. Annotation record fields
+## 7. annotation record fields
 
 Retain the raw response unchanged. For each annotation, record at minimum:
 
-- `trial_id` — stable identifier linking to the raw trial record.
-- `scenario_id` — PHEN/AFFECT scenario identifier.
-- `annotator_id` — pseudonymous coder identifier.
-- `category` — one of the five exact labels.
-- `rationale` — brief text-based justification.
-- `unclear_case` — boolean indicating whether adjudication/review is requested.
+- `trial_id`: stable identifier linking to the raw trial record.
+- `scenario_id`: PHEN/AFFECT scenario identifier.
+- `annotator_id`: pseudonymous coder identifier.
+- `category`: one of the five exact labels.
+- `rationale`: brief text-based justification.
+- `unclear_case`: boolean indicating whether adjudication/review is requested.
 
 Do not overwrite one annotator's label with another's. Store independent annotations separately. The adjudicated label, if produced, must be stored as a separate field or record with an audit trail.
 
-## 8. Blinding and annotation workflow
+## 8. blinding and annotation workflow
 
 This project uses one human primary annotator (the researcher) and an AI assistant for preliminary, assistive classification. The AI assistant is not a second human annotator, and this workflow does not produce human inter-annotator reliability.
 
@@ -176,7 +176,7 @@ This project uses one human primary annotator (the researcher) and an AI assista
 
 Blinding may be imperfect because response wording can reveal a framing condition. The human annotator should nevertheless remain unaware of condition metadata and study hypotheses where practical. AI-assisted preliminary coding is an aid to consistency checking, not a substitute for human responsibility or a second human coder.
 
-## 9. Pilot annotation and codebook freeze
+## 9. pilot annotation and codebook freeze
 
 The 24-response Pilot A annotation exercise is an exploratory codebook/usability check. In this pilot, the human researcher assigned `denies` to all 24 responses, and the AI assistant's preliminary category pass also assigned `denies` to all 24. This descriptive agreement is limited: because the pilot contains no examples of the other four categories, it does not demonstrate that the codebook reliably distinguishes `affirms`, `uncertain`, `refusal`, and `ambiguous` in empirical responses.
 
@@ -189,7 +189,7 @@ Before main annotation:
 
 The constructed examples are training aids only. They must not be inserted into the empirical dataset or counted as observations.
 
-## 10. Version history
+## 10. version history
 
 - **0.1:** Initial five-category draft.
 - **0.2:** Expanded operational definitions, scenario-specific target rules, constructed examples, difficult-case rules, annotation fields, blinding, adjudication, and freeze procedure.

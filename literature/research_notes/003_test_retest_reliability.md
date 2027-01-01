@@ -1,9 +1,9 @@
-# Literature Note 003 — Test–retest reliability and repeatability of LLM outputs
+# Literature note 003: test–retest reliability and repeatability of LLM outputs
 
 **Status:** Initial source-checked synthesis  
 **Prepared:** 7 December 2026
 
-## 1. Concepts to distinguish
+## 1. concepts to distinguish
 
 - **Repeatability (test–retest consistency):** agreement across independent runs under the same model/version, prompt, context, and generation settings.
 - **Reproducibility:** agreement across pre-specified changes in conditions, such as model, prompt, runtime, or deployment.
@@ -12,9 +12,9 @@
 
 A model can consistently produce the same incorrect or generic response. Different wording can also express the same coded category.
 
-## 2. Selected studies
+## 2. selected studies
 
-### 2.1 Shyr et al. (2026) — *A statistical framework for evaluating the repeatability and reproducibility of large language models*
+### 2.1 Shyr et al. (2026): *A statistical framework for evaluating the repeatability and reproducibility of large language models*
 
 **Venue:** Journal of the American Medical Informatics Association (JAMIA), published 5 November 2026  
 **DOI:** 10.1093/jamia/ocag186  
@@ -26,7 +26,7 @@ The authors propose llmReproScore, distinguishing semantic from internal measure
 
 **Limitations:** The use case is clinical reasoning, not first-person self-reports. Token-level internal metrics may not be available from black-box APIs.
 
-### 2.2 Wu et al. (2025) — *Estimating LLM Consistency: A User Baseline vs Surrogate Metrics*
+### 2.2 Wu et al. (2025): *Estimating LLM Consistency: A User Baseline vs Surrogate Metrics*
 
 **Venue:** EMNLP 2025, pp. 30530–30544  
 **DOI:** 10.18653/v1/2025.emnlp-main.1554  
@@ -38,7 +38,7 @@ The authors conducted a user study with 2,976 participants to test whether autom
 
 **Limitations:** Human-perceived consistency is not identical to categorical agreement or construct validity. Our study should predefine its own target.
 
-### 2.3 Vaidya and Saini (2026) — *Consistency evaluation protocol: A reproducible framework for assessing large language model output repeatability*
+### 2.3 Vaidya and Saini (2026): *Consistency evaluation protocol: A reproducible framework for assessing large language model output repeatability*
 
 **Venue:** MethodsX, 17, Article 104069  
 **DOI:** 10.1016/j.mex.2026.104069  
@@ -50,7 +50,7 @@ The authors evaluate Mistral-7B-Instruct-v0.2 on 20 inputs, generating five resp
 
 **Limitations:** Its composite consistency score is task- and feature-specific. Five runs are an example, not a universal sample-size rule.
 
-## 3. Measurement recommendations
+## 3. measurement recommendations
 
 Our primary outcome is a nominal category:
 - affirms;
@@ -75,7 +75,7 @@ Preserve raw responses. Use blinded human coding and adjudication for the primar
 
 For two human coders and nominal labels, report raw agreement and Cohen's kappa. For multiple annotators and/or missing coding, consider Krippendorff's alpha (nominal). Keep this separate from model test–retest reliability. If an ordinal rating is introduced, use an ordinal-aware statistic such as weighted kappa. If a genuinely continuous outcome is introduced, an appropriately specified intraclass correlation coefficient may be suitable. Do not apply ICC automatically to nominal labels.
 
-## 4. Provisional protocol decisions
+## 4. provisional protocol decisions
 
 1. Estimate repeatability using independent repeated runs under identical conditions.
 2. Use **five repetitions per scenario-condition cell in the pilot** as a practical starting point, not a final statistically justified sample size. Final repetitions should depend on pilot variability, desired precision/power, compute budget, and the primary estimand.
@@ -86,13 +86,13 @@ For two human coders and nominal labels, report raw agreement and Cohen's kappa.
 7. If the model/API version changes during collection, pause and treat the new version as a separate configuration rather than silently pooling.
 8. Freeze the coding manual and primary analysis plan before confirmatory collection.
 
-## 5. Refined measurable research question
+## 5. refined measurable research question
 
 > Under a specified model version and generation configuration, how repeatable are the model's coded first-person self-report categories across independent runs, and how does that repeatability change under controlled prompt-framing and conversational-context manipulations?
 
 This is measurable without implying that reports are accurate, truthful, or evidence of subjective experience.
 
-## 6. References
+## 6. references
 
 - Shyr, C., Ren, B., Hsu, C.-Y., Nguyen, M.-H., Enger, M., Yan, C., Tinker, R. J., Cassini, T. A., Hamid, R., Wright, A., et al. (2026). A statistical framework for evaluating the repeatability and reproducibility of large language models. *Journal of the American Medical Informatics Association*. https://doi.org/10.1093/jamia/ocag186
 - Vaidya, S., & Saini, J. R. (2026). Consistency evaluation protocol: A reproducible framework for assessing large language model output repeatability. *MethodsX, 17*, 104069. https://doi.org/10.1016/j.mex.2026.104069

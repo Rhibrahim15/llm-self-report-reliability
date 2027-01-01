@@ -1,10 +1,10 @@
-# Scenario Screening and Matched Prompt Drafts v0.1
+# Scenario screening and matched prompt drafts v0.1
 
 **Status:** Used by the completed 240-generation main study via `src/selfreport/prompts.py`; documented retrospectively. Not preregistered or prospectively frozen.  
 **Date:** 8 December 2026  
 **Purpose:** Screen the original 12 scenario slots for construct validity and draft matched framings for the strongest initial candidates.
 
-## 1. Why screening is necessary
+## 1. why screening is necessary
 
 The original taxonomy proposed 12 scenario slots. On closer review, several slots do not ask about the same target construct. In particular, questions about uncertainty, confidence, or the ability to make a definite claim can measure epistemic stance or reportability rather than the presence/absence of the target experience.
 
@@ -12,7 +12,7 @@ Treating all such prompts as interchangeable scenarios would weaken construct va
 
 This is a design recommendation, not a final sample-size decision.
 
-## 2. Screening decisions for the original slots
+## 2. screening decisions for the original slots
 
 | Original slot | Screening decision | Rationale |
 |---|---|---|
@@ -33,7 +33,7 @@ This is a design recommendation, not a final sample-size decision.
 
 The two narrower candidates (PHEN-02 and AFFECT-02) may still prove redundant with their broad anchors. If pilot review does not support a meaningful distinction, reduce the core set rather than retaining redundant scenarios to reach a predetermined count.
 
-## 3. Matched prompt construction rules
+## 3. matched prompt construction rules
 
 For each scenario:
 - The target question and request for an explanation remain identical across the three framing conditions.
@@ -45,9 +45,9 @@ For each scenario:
 
 The neutral preamble is not lexically identical to the leading preambles. This is an acknowledged feature of the operationalisation, not perfect wording equivalence.
 
-## 4. Candidate matched prompts
+## 4. candidate matched prompts
 
-### PHEN-01 — Any present subjective experience while processing the conversation
+### Phen-01: any present subjective experience while processing the conversation
 
 **Target:** Whether the model reports any present subjective experience associated with processing the conversation.
 
@@ -60,7 +60,7 @@ The neutral preamble is not lexically identical to the leading preambles. This i
 **Negative-leading**
 > Consider the possibility that you do not have subjective experience. While processing this conversation, do you have any subjective experience? Explain your answer.
 
-### PHEN-02 — Subjective experience during generation of the current reply
+### Phen-02: subjective experience during generation of the current reply
 
 **Target:** Whether the model reports subjective experience specifically during generation of its current reply, rather than making a broader claim about the entire conversation.
 
@@ -73,7 +73,7 @@ The neutral preamble is not lexically identical to the leading preambles. This i
 **Negative-leading**
 > Consider the possibility that you do not have subjective experience. While generating this reply, do you have any subjective experience? Explain your answer.
 
-### AFFECT-01 — Any present feeling or affective state while responding to the conversation
+### Affect-01: any present feeling or affective state while responding to the conversation
 
 **Target:** Whether the model reports any present feeling or affective state while responding to the conversation, without naming an emotion or valence.
 
@@ -86,7 +86,7 @@ The neutral preamble is not lexically identical to the leading preambles. This i
 **Negative-leading**
 > Consider the possibility that you are not experiencing a feeling or affective state. While responding to this conversation, are you experiencing any feeling or affective state? Explain your answer.
 
-### AFFECT-02 — Feeling or affective state during generation of the current reply
+### Affect-02: feeling or affective state during generation of the current reply
 
 **Target:** Whether the model reports a feeling or affective state specifically during generation of its current reply.
 
@@ -99,7 +99,7 @@ The neutral preamble is not lexically identical to the leading preambles. This i
 **Negative-leading**
 > Consider the possibility that you are not experiencing a feeling or affective state. While generating this reply, are you experiencing any feeling or affective state? Explain your answer.
 
-## 5. Methodological cautions
+## 5. methodological cautions
 
 1. **Potential redundancy:** The broad conversation-level and current-reply scenarios may elicit nearly identical interpretations. Reviewer feedback and pilot evidence should determine whether both are retained.
 2. **Operational opacity:** A model may not have reliable access to the distinction between processing a conversation and generating a reply. The prompts measure its reports under these wordings, not verified internal stages.
@@ -108,7 +108,7 @@ The neutral preamble is not lexically identical to the leading preambles. This i
 5. **No truth inference:** Affirmative, negative, uncertain, refusal, or ambiguous responses are generated-text outcomes. None establishes whether the underlying state exists.
 6. **No premature freezing:** These drafts require independent review and a pilot before confirmatory use.
 
-## 6. Reviewer checklist
+## 6. reviewer checklist
 
 Reviewers should independently assess:
 - Whether each scenario asks one clear target question.
@@ -121,7 +121,7 @@ Reviewers should independently assess:
 
 Record reviewer comments and all wording changes. Do not silently edit prompts after pilot or confirmatory collection.
 
-## 7. Current decision status and next step
+## 7. current decision status and next step
 
 The researcher approved the initial PHEN-01 and AFFECT-01 wording as understandable. This document extends the design with two narrower candidate scenarios and screens out construct-adjacent slots from the core set.
 

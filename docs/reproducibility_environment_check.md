@@ -40,10 +40,10 @@ From the repository root, with Python 3.11 or newer:
 
 ```bash
 python -m venv .venv
-# Linux/macOS:
+# Linux/macos:
 source .venv/bin/activate
-# Windows PowerShell:
-# .venv\Scripts\Activate.ps1
+# Windows powershell:
+# .venv\scripts\activate.ps1
 python -m pip install --upgrade pip
 python -m pip install -r requirements-analysis.txt
 python -m pip install jupyter

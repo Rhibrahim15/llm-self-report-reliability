@@ -1,4 +1,4 @@
-# Main Experiment Data and Analysis Status
+# Main experiment data and analysis status
 
 **Status date:** 2026-12-25  
 **Study:** Qwen3 main experiment  

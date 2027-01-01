@@ -1,6 +1,6 @@
-# Related Work
+# Related work
 
-## 1. Scope and terminology
+## 1. scope and terminology
 
 This study examines **generated first-person self-reports**: responses in which a language model is asked to describe whether it has subjective experience or affective states. The observable object is the model's text under specified prompting and sampling conditions. It is not the model's private experience, the truth of its claims, or a direct measure of consciousness.
 
@@ -8,7 +8,7 @@ This distinction matters because at least four questions are often conflated: (1
 
 This is a focused narrative review of directly relevant work and methodological comparators, not a systematic review. Source selection was purposive: studies were included because they investigate AI self-reports, functional introspection, consciousness-assessment frameworks, prompt sensitivity, sycophancy, or repeatability and reproducibility. Bibliographic records and links are maintained in [the literature matrix](../literature/literature_matrix.csv). The review should not be represented as exhaustive.
 
-## 2. Empirical studies of AI self-reports
+## 2. empirical studies of AI self-reports
 
 Kaiser and Enderby (2026) provide a close empirical comparator. They query open-weight models from the Qwen, Llama, and GPT-OSS families with approximately 130 questions about subjective experience and compare verbal answers with three activation-based classification approaches. They report that the tested models consistently deny being sentient and that their classifiers provide no clear evidence that those denials are untruthful. Their design therefore goes beyond collecting verbal answers: it attempts to test whether output-level denials align with activation-based estimates trained to detect answer-related information. However, those classifiers are still operational measures whose interpretation depends on training data, model access, and validation; they are not direct measurements of subjective experience. The current study is narrower in model scope and does not use activation probes. It differs by examining one pinned Qwen3-4B-Instruct-2507 configuration across explicitly varied scenario targets, prompt framings, and conversational contexts, with repeated generations in each condition. The all-denial pattern observed here is directionally consistent with their report, but the studies are not replications because their model versions, questions, sampling, and measurement procedures differ.
 
@@ -20,7 +20,7 @@ Blandfort and Pawar (2026) provide a related but distinct behavioural comparison
 
 Together, these studies show that model self-reports can be investigated empirically, but that conclusions depend on the elicitation regime and measurement method. They also establish that the present study is not the first investigation of LLM self-reports or their variation. Its contribution must instead be framed as a bounded, transparent repeated-generation case study of one specified model configuration.
 
-## 3. Functional introspection is not equivalent to subjective experience
+## 3. functional introspection is not equivalent to subjective experience
 
 The term *introspection* requires care. Comşa and Shanahan (2025) argue that an LLM report may count as minimally introspective when it accurately reports an internal parameter or mechanism through a causal process connecting that internal state to the report. Such functional access need not imply consciousness. Conversely, a fluent explanation of the model's own behaviour may be generated from general learned patterns without being causally grounded in the relevant internal state.
 
@@ -28,21 +28,21 @@ Lindsey's work on emergent introspective awareness similarly uses controlled int
 
 The current experiment does not manipulate or directly measure internal activations, nor does it compare a model's self-report against ground-truth internal variables. It therefore measures linguistic stance, not validated introspection. A denial is coded as a denial because of what the response says, not because the study has established that the model has privileged access to an underlying state. Likewise, textual consistency cannot establish that the report is sincere, accurate, or introspective.
 
-## 4. Consciousness assessment requires more than verbal behaviour
+## 4. consciousness assessment requires more than verbal behaviour
 
 Butlin et al. (2023) derive proposed indicators of consciousness from prominent neuroscientific theories, including recurrent processing, global workspace, higher-order theories, predictive processing, and attention schema theory. Their framework emphasises evaluating computational and architectural properties suggested by theories, rather than treating human-like verbal behaviour as sufficient evidence. Their 2026 review, *Identifying Indicators of Consciousness in AI Systems*, further argues that indicators derived from existing or future neuroscientific theories can inform assessments of AI systems, while acknowledging substantial uncertainty in consciousness science.
 
 These frameworks are relevant to the motivation for studying AI self-reports, but they do not make self-report reliability a consciousness test. The present study does not evaluate recurrent processing, global-workspace availability, higher-order representations, or other theory-derived indicators. Nor can the presence of a verbal denial establish the absence of consciousness, any more than an affirmative report would establish its presence. The appropriate role of this experiment is narrower: to characterise one class of observable behavioural evidence and make its limitations explicit.
 
-## 5. Prompt framing, sycophancy, and context as measurement conditions
+## 5. prompt framing, sycophancy, and context as measurement conditions
 
 Prompt wording is not a neutral wrapper around a fixed measurement. Zhuo et al. (2024) document task- and model-dependent prompt sensitivity and show that prompt changes can affect measured performance. Hua et al. (2025) add an important measurement warning: some apparent sensitivity can arise from evaluation procedures that treat semantically equivalent answers as different. Their analysis supports distinguishing changes in wording from changes in meaning and cautions against interpreting surface-level variation as construct-level variation.
 
-Research on sycophancy adds a more specific reason to control framing. Brucks and Toubia (2025) report systematic effects of prompt architecture—including order, labels, framing, and justification—across full-factorial similarity-evaluation experiments. Dubois et al. (2026) examine question versus non-question form, expressed certainty, and first-person versus user-perspective framing, reporting that these features can affect sycophantic responding. These studies do not test subjective-experience self-reports, but they demonstrate that seemingly small framing choices can change model outputs and may confound interpretation if they are not controlled.
+Research on sycophancy adds a more specific reason to control framing. Brucks and Toubia (2025) report systematic effects of prompt architecture, including order, labels, framing, and justification, across full-factorial similarity-evaluation experiments. Dubois et al. (2026) examine question versus non-question form, expressed certainty, and first-person versus user-perspective framing, reporting that these features can affect sycophantic responding. These studies do not test subjective-experience self-reports, but they demonstrate that seemingly small framing choices can change model outputs and may confound interpretation if they are not controlled.
 
 Context may also change a model's stated position. Geng et al. (2025), for example, investigate how accumulated conversational and reading context affects language-model positions and behaviour in other domains. The relevance here is methodological rather than construct-specific: a response to a question in isolation may not be comparable to a response after a standardised conversation history. The present study therefore includes isolated and contextual conditions. However, because all 240 main-experiment responses received the same categorical label, the data do not permit estimation of framing or context effects on categorical stance. The design includes these factors, but the realised outcome does not contain the variation required to estimate their categorical effects.
 
-## 6. Repeatability, reproducibility, and the meaning of consistency
+## 6. repeatability, reproducibility, and the meaning of consistency
 
 Consistency is not a single property. Shyr et al. (2026) distinguish semantic and internal repeatability from semantic and internal reproducibility, and propose metrics for evaluating these dimensions. Their clinical reasoning application also illustrates why repeatability should not be equated with accuracy: a response pattern can be repeatable without being correct. Vaidya and Saini (2026) provide a practical repeated-generation protocol combining embedding-based semantic similarity with structural features such as response length and lexical diversity. These methods are useful comparators, but their composite scores are task- and metric-dependent and are not direct measures of self-report validity.
 
@@ -50,7 +50,7 @@ Wu et al. (2025) further show that automated consistency metrics do not necessar
 
 The distinction between repeatability and reproducibility also constrains the interpretation of this design. The experiment repeats generations under cells defined by one pinned model revision and fixed local inference settings. It can describe variation across repeated outputs under those conditions. It does not test reproducibility across independent laboratories, hardware, inference stacks, model revisions, or deployment environments. Those broader forms of reproducibility require separate replication.
 
-## 7. Positioning and contribution of the present study
+## 7. positioning and contribution of the present study
 
 The present study evaluates one pinned open-weight model configuration, Qwen3-4B-Instruct-2507, across four scenario targets, three prompt framings, and two context conditions. Ten generations were collected in each of the 24 cells, yielding 240 responses. The primary outcome is a five-category human annotation of linguistic stance: affirmation, denial, uncertainty, refusal, or ambiguity. Exploratory textual analysis describes response length, within-cell lexical similarity, and keyword-assisted dimensions.
 

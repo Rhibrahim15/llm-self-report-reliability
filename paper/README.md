@@ -1,4 +1,4 @@
-# LaTeX manuscript
+# Latex manuscript
 
 This directory contains the typeset research manuscript and its reproducible source.
 

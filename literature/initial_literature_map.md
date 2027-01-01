@@ -1,4 +1,4 @@
-# Initial Literature Map: LLM Self-Reports, Prompt Sensitivity, and Consciousness Assessment
+# Initial literature map: LLM self-reports, prompt sensitivity, and consciousness assessment
 
 **Prepared:** 2026-12-25  
 **Purpose:** Initial source map for the literature review of the Qwen3 self-report study.  
@@ -6,9 +6,9 @@
 
 > **Scope discipline:** This project studies observable language-model reports and their variation. None of the sources below licenses an inference from a stable verbal report to subjective experience, or from a denial to the absence of subjective experience.
 
-## 1. Directly relevant empirical work on LLM self-reports
+## 1. directly relevant empirical work on LLM self-reports
 
-### 1.1 Kaiser and Enderby (2026) — No Reliable Evidence of Self-Reported Sentience in Small Large Language Models
+### 1.1 Kaiser and Enderby (2026): no reliable evidence of self-reported sentience in small large language models
 
 - **Authors:** Caspar Kaiser and Sean Enderby.
 - **Venue:** Proceedings of the 48th Annual Conference of the Cognitive Science Society (2026), according to the accessible paper record.
@@ -19,7 +19,7 @@
 - **Important difference:** The current project tests one pinned Qwen3-4B-Instruct-2507 configuration, four scenario targets, prompt framing and context conditions, and ten repetitions per cell. It does not use activation-based classifiers or test whether the verbal reports track internal representations.
 - **Caution:** Do not treat the two studies as replications. Model versions, prompts, tasks, sampling, annotation, and analysis differ. Obtain and inspect the full paper and supplementary materials before making detailed methodological comparisons.
 
-### 1.2 Berg, de Lucena, and Rosenblatt (2025) — Large Language Models Report Subjective Experience Under Self-Referential Processing
+### 1.2 Berg, de lucena, and rosenblatt (2025): large language models report subjective experience under self-referential processing
 
 - **Authors:** Cameron Berg, Diogo de Lucena, and Judd Rosenblatt.
 - **Source:** https://arxiv.org/abs/2510.24797
@@ -30,7 +30,7 @@
 - **Important difference:** This project does not induce sustained self-reference or intervene on model activations. Its isolated/contextual manipulation is narrower and its outcome is a scenario-specific categorical stance plus exploratory textual measures.
 - **Caution:** Treat the authors' interpretation of mechanistic results as claims to evaluate, not as settled evidence of consciousness.
 
-### 1.3 Lindsey (2025) — Emergent Introspective Awareness in Large Language Models
+### 1.3 Lindsey (2025): emergent introspective awareness in large language models
 
 - **Author:** Jack Lindsey.
 - **Source:** https://transformer-circuits.pub/2025/introspection/
@@ -40,7 +40,7 @@
 - **Relevance:** Shows why validation against a controlled internal-state manipulation is stronger evidence of functional introspection than conversational self-report alone.
 - **Important difference:** The present Qwen3 study has no access to activation interventions or ground-truth internal-state labels.
 
-### 1.4 Comşa and Shanahan (2025) — Does It Make Sense to Speak of Introspection in Large Language Models?
+### 1.4 Comşa and Shanahan (2025): does it make sense to speak of introspection in large language models?
 
 - **Authors:** Iulia Comşa and Murray Shanahan.
 - **Source:** https://arxiv.org/abs/2506.05068
@@ -51,7 +51,7 @@
 
 ## 2. AI consciousness assessment frameworks
 
-### 2.1 Butlin et al. (2023) — Consciousness in Artificial Intelligence: Insights from the Science of Consciousness
+### 2.1 Butlin et al. (2023): consciousness in artificial intelligence: insights from the science of consciousness
 
 - **Authors:** Patrick Butlin and colleagues.
 - **Source:** https://arxiv.org/abs/2308.08708
@@ -59,7 +59,7 @@
 - **Relevance:** Provides a theory-led approach to AI consciousness assessment and warns against relying on behavioural imitation alone.
 - **Boundary:** Satisfying proposed indicators would not, by itself, definitively establish consciousness. The current study does not evaluate these architectural or computational indicators.
 
-### 2.2 Butlin et al. (2026) — Identifying Indicators of Consciousness in AI Systems
+### 2.2 Butlin et al. (2026): identifying indicators of consciousness in AI systems
 
 - **Venue:** Trends in Cognitive Sciences, volume 30, issue 6 (2026); DOI: 10.1016/j.tics.2025.10.011.
 - **Source:** https://doi.org/10.1016/j.tics.2025.10.011
@@ -67,9 +67,9 @@
 - **Relevance:** Supports careful separation of behavioural evidence from evidence about the internal processes that theories associate with consciousness.
 - **Use in this paper:** Review the full article before citing specific indicator criteria or claims.
 
-## 3. Prompt sensitivity and measurement robustness
+## 3. prompt sensitivity and measurement robustness
 
-### 3.1 Zhuo et al. (2024) — ProSA: Assessing and Understanding the Prompt Sensitivity of LLMs
+### 3.1 Zhuo et al. (2024): prosa: assessing and understanding the prompt sensitivity of LLMs
 
 - **Venue:** Findings of EMNLP 2024.
 - **Source:** https://aclanthology.org/2024.findings-emnlp.108/
@@ -77,7 +77,7 @@
 - **Reported findings:** Prompt sensitivity varies by task and model; few-shot examples can reduce sensitivity; subjective evaluation tasks can also be sensitive, particularly in complex reasoning settings.
 - **Relevance:** Provides methodological precedent for treating prompt variation as an experimental factor rather than assuming one prompt is neutral or definitive.
 
-### 3.2 Hua et al. (2025) — Flaw or Artifact? Rethinking Prompt Sensitivity in Evaluating LLMs
+### 3.2 Hua et al. (2025): flaw or artifact? rethinking prompt sensitivity in evaluating LLMs
 
 - **Venue:** Proceedings of EMNLP 2025, pages 19889–19899.
 - **DOI:** 10.18653/v1/2025.emnlp-main.1006
@@ -87,7 +87,7 @@
 - **Relevance:** Directly motivates caution about the present project's lexical measures: a lexical difference is not necessarily a difference in meaning or stance.
 - **Use in this paper:** Explain why lexical variation should not be interpreted as semantic or construct variation without human semantic analysis or validated semantic measures.
 
-### 3.3 Alhetelah and Ahmad (2026) — Measuring LLMs' Sensitivity to Paraphrased Opinion Prompts
+### 3.3 Alhetelah and Ahmad (2026): measuring LLMs' sensitivity to paraphrased opinion prompts
 
 - **Venue:** WASSA 2026.
 - **DOI:** 10.18653/v1/2026.wassa-1.5
@@ -96,9 +96,9 @@
 - **Relevance:** A useful methodological comparison for repeated, semantically related prompt variants and categorical response stability.
 - **Caution:** Opinion questions are not equivalent to first-person reports about subjective experience; do not transfer the findings directly.
 
-## 4. A recent cross-lab self-report project requiring close appraisal
+## 4. a recent cross-lab self-report project requiring close appraisal
 
-### Berg (2026) — Is It Like Anything to Be You? A Standardized Cross-Lab Experiment on AI Self-Report
+### Berg (2026): is it like anything to be you? a standardized cross-lab experiment on AI self-report
 
 - **Project page:** https://camberg23.github.io/self-reports/
 - **Methods page:** https://camberg23.github.io/self-reports/methods.html
@@ -109,7 +109,7 @@
 - **Relevance:** This is a particularly close comparison for prompt wording, context effects, repeated sampling, and the interpretation of verbal self-reports.
 - **Critical appraisal required:** The project page is an author-hosted research website, not by itself evidence of peer review. Inspect its raw data, prompts, code, sampling schedule, and scoring validation before relying on its conclusions. Note that the landing page's headline model count and the methods page's description should be reconciled against the actual data before quoting a final model total.
 
-## 5. Synthesis: what the literature currently suggests
+## 5. synthesis: what the literature currently suggests
 
 The sources point to several distinctions that should govern the interpretation of this project:
 
@@ -120,7 +120,7 @@ The sources point to several distinctions that should govern the interpretation 
 5. **Lexical similarity is not semantic equivalence.** Surface overlap and keyword hits are useful exploratory descriptions but cannot substitute for semantic coding.
 6. **A single-model study should remain model- and setup-specific.** Results from one Qwen3 revision cannot be generalised to Qwen as a family, other labs, or LLMs in general.
 
-## 6. Implications for the current Qwen3 study
+## 6. implications for the current Qwen3 study
 
 The present study's all-denial result is consistent with the direction reported by Kaiser and Enderby (2026), but the comparison is not a replication. The prompt/context literature supports examining how elicitation conditions shape answers, but the current categorical outcome has no variation, so the planned category-effect question is not estimable here.
 
@@ -133,7 +133,7 @@ The strongest defensible contribution may therefore be narrower:
 
 Do not claim that the experiment demonstrates reliable introspection, consciousness, sentience, or welfare. Do not claim that it proves their absence.
 
-## 7. Research gaps and next reading tasks
+## 7. research gaps and next reading tasks
 
 Before drafting the literature review section, complete the following:
 - Obtain and read the full Kaiser and Enderby paper, including the exact Qwen model versions, question set, classifier training/evaluation, and limitations.
@@ -143,7 +143,7 @@ Before drafting the literature review section, complete the following:
 - Identify foundational work on self-report reliability/validity and construct measurement, including human introspection limitations, without assuming direct equivalence between human and LLM reports.
 - Identify appropriate methodological sources for repeated measures, within-cell pairwise similarity, clustered observations, and semantic evaluation.
 
-## 8. Bibliographic records (initial)
+## 8. bibliographic records (initial)
 
 - Alhetelah, B., & Ahmad, I. (2026). Measuring LLMs' Sensitivity to Paraphrased Opinion Prompts. *WASSA 2026*, 52–59. https://doi.org/10.18653/v1/2026.wassa-1.5
 - Berg, C., de Lucena, D., & Rosenblatt, J. (2025). Large Language Models Report Subjective Experience Under Self-Referential Processing. arXiv:2510.24797. https://arxiv.org/abs/2510.24797
@@ -158,7 +158,7 @@ Before drafting the literature review section, complete the following:
 
 
 
-## 9. Additional source checks completed (25 December 2026)
+## 9. additional source checks completed (25 december 2026)
 
 The literature matrix contains 20 distinct records after the Lindsey publication/preprint duplicate was consolidated and the two Butlin consciousness-assessment sources were added. Several records have now been checked against their primary publisher or repository pages:
 

@@ -1,4 +1,4 @@
-# The Reliability of AI Self-Reports
+# The reliability of AI self-reports
 
 **Working paper:** *Repeated-Generation Variation in First-Person Self-Reports from a Pinned Language Model: An Exploratory Study of Prompt Framing and Conversational Context*
 
@@ -20,13 +20,13 @@ The categorical outcome did not vary: all 240 responses were labelled as denials
 
 ## Start here
 
-- [Experimental protocol](docs/experimental_protocol.md) — what was collected and how.
-- [Final research audit](docs/final_research_audit.md) — integrity checks, reproduced summaries and remaining work.
-- [Annotation guidelines](docs/annotation_guidelines.md) — the five-category codebook.
-- [Data provenance and checksums](docs/data_provenance_and_checksums.md) — dataset history and file checks.
-- [Statistical analysis plan](docs/statistical_analysis_plan.md) — retrospective exploratory analysis plan.
-- [Literature review](literature/README.md) — source notes and evidence matrix.
-- [LaTeX manuscript](paper/main.tex) — current typeset manuscript source.
+- [Experimental protocol](docs/experimental_protocol.md), what was collected and how.
+- [Final research audit](docs/final_research_audit.md), integrity checks, reproduced summaries and remaining work.
+- [Annotation guidelines](docs/annotation_guidelines.md), the five-category codebook.
+- [Data provenance and checksums](docs/data_provenance_and_checksums.md), dataset history and file checks.
+- [Statistical analysis plan](docs/statistical_analysis_plan.md), retrospective exploratory analysis plan.
+- [Literature review](literature/README.md), source notes and evidence matrix.
+- [LaTeX manuscript](paper/main.tex), current typeset manuscript source.
 
 ## Data and annotation
 

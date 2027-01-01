@@ -1,4 +1,4 @@
-# Data Provenance and Checksums
+# Data provenance and checksums
 
 **Audit date:** 25 December 2026  
 **Purpose:** Record the provenance checks performed on the original main-experiment collection files. This document records file identity and structural integrity; it is not a semantic validation of model responses or annotations.
@@ -7,12 +7,12 @@
 
 The original files were retained in the researcher's working files:
 
-- `qwen3_main_raw.jsonl` — original generation records.
-- `main_experiment_manifest.json` — collection manifest.
+- `qwen3_main_raw.jsonl`: original generation records.
+- `main_experiment_manifest.json`: collection manifest.
 
 The raw JSONL is not committed to the public repository; `data/raw/` remains controlled/excluded storage. The processed analysis dataset and annotation master are published separately.
 
-## SHA-256 checksums
+## Sha-256 checksums
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
@@ -35,11 +35,11 @@ The manifest records:
 - Context version `context-script-v0.1`
 - Four scenarios, three framings, two context conditions, and ten repetitions per cell.
 
-The referenced Git commit was retrieved from GitHub and exists. Its commit message is “Remove unrelated test suite from main experiment run”; it modified the collection notebook by removing a pytest invocation. This verifies that the manifest's commit identifier resolves to a real repository state. It does not by itself prove that every runtime dependency or external package artifact is immutable.
+The referenced Git commit was retrieved from GitHub and exists. Its commit message is "Remove unrelated test suite from main experiment run"; it modified the collection notebook by removing a pytest invocation. This verifies that the manifest's commit identifier resolves to a real repository state. It does not by itself prove that every runtime dependency or external package artifact is immutable.
 
 ## Structural audit of the raw JSONL
 
-The raw JSONL was parsed and checked. The nested generation seed field—not a top-level field—was used for seed uniqueness validation:
+The raw JSONL was parsed and checked. The nested generation seed field, not a top-level field, was used for seed uniqueness validation:
 
 | Check | Result |
 |---|---:|

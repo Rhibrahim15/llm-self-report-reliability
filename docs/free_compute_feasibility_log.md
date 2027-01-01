@@ -1,6 +1,6 @@
-# Free Compute Feasibility Log
+# Free compute feasibility log
 
-## Run 001 — Kaggle GPU, scaffold, model loading, and first inference
+## Run 001: Kaggle GPU, scaffold, model loading, and first inference
 
 **Recorded date:** 2026-12-08  
 **Environment:** Kaggle Notebook  
@@ -45,7 +45,7 @@ Observed result:
 
 Coverage included candidate prompt-cell presence, separation of context and target prompt, technical-failure recording, batch checkpointing and skipped trials, duplicate trial-ID rejection, and preservation of raw response/messages.
 
-### GPU precision smoke test
+### GPU Precision smoke test
 
 A 512 × 512 FP16 matrix multiplication completed successfully on the Tesla T4.
 
@@ -173,11 +173,6 @@ The 512-token check was cap-limited. The subsequent 1,024-token check generated 
 
 GPU allocation and free memory are session-dependent. Record each new runtime separately. For reproducibility, preserve the exact model revision, tokenizer revision, library versions, dtype, context limit, generation settings, and hardware details.
 
-### Next gate
+### Historical status
 
-1. Conduct a small multi-prompt technical check with varied prompt lengths and a sufficiently high output cap; record EOS/finish behaviour and any truncation.
-2. Record prompt length, output length, elapsed time, peak allocated/reserved memory, and technical errors.
-3. Decide and document the inference configuration before any pilot.
-4. Keep any pilot data separate from confirmatory data. Do not start confirmatory collection until prompts, annotation procedure, exclusions, sample size, and analysis plan are frozen.
-
-**Status:** Kaggle GPU and scaffold checks passed; pinned Qwen3-4B model loaded in FP16; first inference, six-generation non-study technical repeatability check, and one natural-completion check succeeded. Broader runtime reliability and research-pilot readiness remain untested.
+The feasibility checks recorded above supported the later decision to run the pinned model on a Kaggle Tesla T4. The subsequent pilot and 240-response main experiment are documented separately. The original next-gate checklist is retained in the project history; it is not a current execution plan. See the [final research audit](final_research_audit.md) for outstanding work.

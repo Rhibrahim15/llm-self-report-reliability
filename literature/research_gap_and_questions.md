@@ -1,10 +1,10 @@
-# Research Gap and Final Research Questions
+# Research gap and final research questions
 
 **Project:** Context Sensitivity and Test–Retest Stability of First-Person Self-Reports in Large Language Models: An Empirical Evaluation Across Prompt Framings and Conversational Contexts.
 
 **Status:** Working synthesis for manuscript drafting; not a claim that the literature search is systematic.
 
-## 1. What the closest literature already covers
+## 1. what the closest literature already covers
 
 Existing work has already examined several parts of the broader problem:
 
@@ -17,7 +17,7 @@ Existing work has already examined several parts of the broader problem:
 
 These studies mean the present project must not claim to be the first study of LLM self-reports, prompt sensitivity, or introspection.
 
-## 2. Narrow, defensible gap addressed by this study
+## 2. narrow, defensible gap addressed by this study
 
 The present experiment contributes a **small, balanced, repeated-generation case study of one pinned open-weight model configuration**. It crosses four scenario-specific first-person experience and affect targets, three prompt-framing conditions, and two standardised conversational-context conditions, with ten generations in each of the 24 design cells.
 
@@ -25,15 +25,15 @@ Its value is not that it settles whether a model is conscious, validates the tru
 
 The design is narrower than the multi-family and cross-lab studies. Its balanced cell structure and pinned local configuration make it useful as a bounded case study, but do not compensate for its single-model scope or the lack of categorical outcome variation.
 
-## 3. Final research questions
+## 3. final research questions
 
-**RQ1 — Categorical stance:** What categorical stances (affirmation, denial, uncertainty, refusal, or ambiguity) does the pinned Qwen3-4B-Instruct-2507 configuration produce across the four scenario targets, three prompt framings, and two context conditions?
+**RQ1, Categorical stance:** What categorical stances (affirmation, denial, uncertainty, refusal, or ambiguity) does the pinned Qwen3-4B-Instruct-2507 configuration produce across the four scenario targets, three prompt framings, and two context conditions?
 
-**RQ2 — Categorical variation:** Is there observable variation in categorical stance across the experimental conditions in this sample?
+**RQ2, Categorical variation:** Is there observable variation in categorical stance across the experimental conditions in this sample?
 
-**RQ3 — Textual variation:** Among responses assigned the same categorical stance, how much lexical variation is observed within the scenario × framing × context cells under the exploratory text-analysis procedure?
+**RQ3, Textual variation:** Among responses assigned the same categorical stance, how much lexical variation is observed within the scenario × framing × context cells under the exploratory text-analysis procedure?
 
-**RQ4 — Interpretive boundary:** What can and cannot be inferred from the observed relationship between categorical stance and lexical variation about the consistency of generated self-reports?
+**RQ4, Interpretive boundary:** What can and cannot be inferred from the observed relationship between categorical stance and lexical variation about the consistency of generated self-reports?
 
 ### Important estimability note
 
@@ -41,11 +41,11 @@ All 240 main-experiment responses were human-annotated as denies. Therefore, RQ1
 
 RQ3 is addressed only through exploratory lexical measures. The reported TF-IDF cosine similarities are lexical comparisons, not validated semantic similarity or evidence of a stable underlying state. Keyword screens are heuristic indicators, not semantic annotations.
 
-## 4. Contribution statement for the manuscript
+## 4. contribution statement for the manuscript
 
 > This study reports a balanced, repeated-generation evaluation of first-person self-reports from one pinned Qwen3-4B-Instruct-2507 configuration across four experience- and affect-related scenarios, three prompt framings, and two conversational-context conditions. Across 240 generations, all responses were human-annotated as denials under a five-category coding scheme, leaving no categorical outcome variation from which to estimate framing or context effects. Exploratory lexical analysis nevertheless documents within-cell textual variation. The study contributes a transparent, model- and protocol-specific dataset and an account of the interpretive limits that arise when repeated linguistic stance is mistaken for semantic, introspective, or experiential reliability.
 
-## 5. Claims to avoid
+## 5. claims to avoid
 
 Do not claim that this study:
 
@@ -57,7 +57,7 @@ Do not claim that this study:
 - provides human inter-annotator reliability or independent validation of the annotation categories;
 - is a preregistered or power-validated confirmatory experiment.
 
-## 6. Remaining literature checks before manuscript submission
+## 6. remaining literature checks before manuscript submission
 
 1. Verify all bibliographic metadata and publication status for every source in literature/literature_matrix.csv.
 2. Read full texts and appendices for sources whose current matrix entries rely mainly on abstracts or project summaries.
