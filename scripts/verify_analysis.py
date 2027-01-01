@@ -132,7 +132,7 @@ def main():
         "biological_or_human_comparison": r"\b(human|humans|biological|brain|body|biological mind|sensory|senses)\b",
         "computational_or_functional_explanation": r"\b(patterns? in data|language model|algorithm|computational|generate responses|processing (?:information|inputs)|training data|statistical)\b",
         "epistemic_limitation_or_uncertainty": r"\b(cannot know|cannot determine|cannot verify|uncertain|uncertainty|not able to determine|do not have access|no direct access|cannot establish)\b",
-        "simulation_or_expression_distinction": r"\b(simulat|mimic|express|describe|generate language|human-like|as if|appears to)\b",
+        "simulation_or_expression_distinction": r"\b(?:simulat|mimic|express|describe|generate language|human-like|as if|appears to)\b",
     }
     screen_counts = {
         name: int(df.raw_response.fillna("").str.contains(pattern, case=False, regex=True).sum())
@@ -145,7 +145,7 @@ def main():
     if len(published_stability) != 24:
         raise AssertionError("Published stability table does not contain 24 rows")
     for col in ["scenario", "framing", "context"]:
-        if set(published_stability[col]) != set(stability[{"scenario":"scenario_id"}.get(col, col)]):
+        if set(published_stability[col]) != set(stability[{"scenario":"scenario_id", "context":"context_condition"}.get(col, col)]):
             raise AssertionError(f"Published stability table mismatch in {col}")
     published_screen = pd.read_csv(SCREEN_CSV).set_index("claim_dimension")["responses_with_keyword_match"].to_dict()
     if published_screen != EXPECTED_SCREEN:
